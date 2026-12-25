@@ -41,7 +41,10 @@ sources:
 
   # --- Плагины / VST ---
   - name: KVR Audio
-    url: https://www.kvraudio.com/rss/kvr_news.rss
+    url: https://www.kvraudio.com/rss/kvr_news_top.rss
+    filter: all
+  - name: KVR Audio (free)
+    url: https://www.kvraudio.com/rss/kvr_news_free.rss
     filter: all
   - name: Rekkerd
     url: https://rekkerd.org/feed/

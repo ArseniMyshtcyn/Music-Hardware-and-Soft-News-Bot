@@ -547,10 +547,22 @@ def run_once(dry_run: bool = False, force: bool = False) -> None:
                         headers={"User-Agent": USER_AGENT, "Accept-Language": "en"})
 
     items: list[dict] = []
-    for src in cfg["sources"]:
-        items += fetch_feed(http, src)
-
+    known = set(state.get("sources", []))
+    first_time = not state.get("bootstrapped")
     now = time.time()
+    for src in cfg["sources"]:
+        got = fetch_feed(http, src)
+        items += got
+        # Новый источник в sources.yaml: молча запоминаем его текущие записи,
+        # чтобы он не вывалил в канал всё, что вышло за последние сутки
+        if got and src["name"] not in known:
+            if not first_time:
+                for i in got:
+                    state["seen"][i["id"]] = now
+                log.info("Новый источник %s: запомнил %d записей без публикации", src["name"], len(got))
+            known.add(src["name"])
+    state["sources"] = sorted(known)
+
     fresh = [i for i in items
              if i["id"] not in state["seen"] and now - i["ts"] < MAX_AGE_HOURS * 3600]
 
