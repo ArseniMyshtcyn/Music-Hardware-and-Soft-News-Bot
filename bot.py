@@ -537,10 +537,12 @@ class VK:
 
 # ----------------------------------------------------------------------------- main loop
 
-def run_once(dry_run: bool = False, force: bool = False) -> None:
+def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
+    """test=N — тестовый прогон: опубликовать N самых свежих новостей и подборку скидок,
+    даже если они уже были помечены как просмотренные (расписание это не сбивает)."""
     global DRY_RUN
     DRY_RUN = dry_run
-    force = force or dry_run
+    force = force or dry_run or bool(test)
     cfg = yaml.safe_load(SOURCES_FILE.read_text("utf-8"))
     state = load_state()
     http = httpx.Client(timeout=20, follow_redirects=True,
@@ -564,7 +566,7 @@ def run_once(dry_run: bool = False, force: bool = False) -> None:
     state["sources"] = sorted(known)
 
     fresh = [i for i in items
-             if i["id"] not in state["seen"] and now - i["ts"] < MAX_AGE_HOURS * 3600]
+             if (test or i["id"] not in state["seen"]) and now - i["ts"] < MAX_AGE_HOURS * 3600]
 
     # Первый запуск: запоминаем всё, что уже есть, чтобы не вывалить в канал сотню старых постов
     if not state.get("bootstrapped") and not force:
@@ -577,16 +579,22 @@ def run_once(dry_run: bool = False, force: bool = False) -> None:
 
     state.setdefault("deals", [])
     state.setdefault("last_digest", "")
-    candidates = []
+    candidates, test_deals = [], []
     for i in fresh:
         kind = classify(i, cfg.get("keywords", []), cfg.get("blocklist", []))
         if kind == "news":
             candidates.append(i)
             continue
         if kind == "deal":
-            add_deal(state, i)
+            if test:
+                test_deals.append(i)
+            else:
+                add_deal(state, i)
         state["seen"][i["id"]] = now
-    candidates.sort(key=lambda i: i["ts"])          # публикуем в хронологическом порядке
+    if test:   # для теста — самые свежие
+        candidates.sort(key=lambda i: i["ts"], reverse=True)
+    else:
+        candidates.sort(key=lambda i: i["ts"])      # публикуем в хронологическом порядке
     log.info("Новых записей: %d, после фильтра: %d", len(fresh), len(candidates))
 
     ai = None
@@ -599,11 +607,20 @@ def run_once(dry_run: bool = False, force: bool = False) -> None:
     tg = Telegram(TELEGRAM_TOKEN, TELEGRAM_CHANNEL, dry_run)
     if VK_TOKEN and VK_GROUP_ID:
         tg.mirrors.append(VK(VK_TOKEN, VK_GROUP_ID, dry_run))
-    maybe_post_digest(state, tg, ai)      # утром подборка скидок выходит первым постом
+    if test:
+        if test_deals:
+            deals = sorted(test_deals, key=lambda d: d["ts"], reverse=True)[:12]
+            deals = [{**d, "summary": d["summary"][:400]} for d in deals]
+            lines = digest_lines(ai, deals)
+            if lines:
+                tg.post(build_digest(lines, datetime.now(ZoneInfo(TIMEZONE))), None, preview=False)
+    else:
+        maybe_post_digest(state, tg, ai)  # утром подборка скидок выходит первым постом
     posted = ai_calls = 0
+    limit = test or MAX_POSTS_PER_RUN
 
     for item in candidates:
-        if posted >= MAX_POSTS_PER_RUN or (ai and ai_calls >= MAX_AI_CALLS_PER_RUN):
+        if posted >= limit or (ai and ai_calls >= MAX_AI_CALLS_PER_RUN):
             break  # остальное останется на следующий запуск
         if is_duplicate(state, "", item["title"]):
             log.info("Дубль: %s", item["title"])
@@ -667,7 +684,8 @@ def main() -> None:
 
     while True:
         try:
-            run_once(dry_run=args.dry_run, force=args.no_bootstrap)
+            run_once(dry_run=args.dry_run, force=args.no_bootstrap,
+                     test=int(os.getenv("TEST_POSTS", "0") or 0))
         except Exception:  # noqa: BLE001
             log.exception("Сбой прохода")
         if not args.loop:
