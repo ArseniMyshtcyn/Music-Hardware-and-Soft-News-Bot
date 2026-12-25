@@ -1,0 +1,45 @@
+name: synth-news
+
+on:
+  schedule:
+    # По Парижу (зимой UTC+1): 8:17, 11:17, 14:17, 17:17, 20:17, 23:17. Ночью не запускается —
+    # ночные новости выходят пачкой в 8:17. Летом всё сдвигается на час позже.
+    - cron: "17 7,10,13,16,19,22 * * *"
+  workflow_dispatch:          # кнопка «Run workflow» для ручного запуска
+
+permissions:
+  contents: write             # чтобы сохранять state.json обратно в репозиторий
+
+concurrency:
+  group: synth-news
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          VK_GROUP_ID: ${{ secrets.VK_GROUP_ID }}
+          MAX_POSTS_PER_RUN: ${{ vars.MAX_POSTS_PER_RUN || '10' }}
+          DEALS_MODE: ${{ vars.DEALS_MODE || 'digest' }}
+          DIGEST_HOUR: ${{ vars.DIGEST_HOUR || '8' }}
+        run: python bot.py
+      - name: Save state
+        run: |
+          git config user.name "synth-news-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "update state [skip ci]"
+          git push

@@ -1,0 +1,667 @@
+#!/usr/bin/env python3
+"""
+SynthNews bot — собирает новости о синтезаторах, драм-машинах, процессорах эффектов
+и плагинах из RSS профильных сайтов и публикует их постами в Telegram-канал.
+
+Запуск:
+    python bot.py              # один проход (для cron / GitHub Actions)
+    python bot.py --loop 900   # работать постоянно, проверять каждые 900 секунд
+    python bot.py --dry-run    # ничего не публиковать, только показать посты в консоли
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import logging
+import os
+import re
+import sys
+import time
+from calendar import timegm
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from difflib import SequenceMatcher
+from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+import feedparser
+import httpx
+import yaml
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent
+STATE_FILE = Path(os.getenv("STATE_FILE", ROOT / "state.json"))
+SOURCES_FILE = Path(os.getenv("SOURCES_FILE", ROOT / "sources.yaml"))
+
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_CHANNEL = os.getenv("TELEGRAM_CHANNEL", "")          # @mychannel или -100123...
+ANTHROPIC_KEY = os.getenv("ANTHROPIC_API_KEY", "")
+VK_TOKEN = os.getenv("VK_TOKEN", "")                           # необязательно: дублировать посты в группу ВК
+VK_GROUP_ID = os.getenv("VK_GROUP_ID", "").lstrip("-")
+ANTHROPIC_MODEL = os.getenv("ANTHROPIC_MODEL", "claude-haiku-5-5")
+
+MAX_POSTS_PER_RUN = int(os.getenv("MAX_POSTS_PER_RUN", "10"))   # чтобы не заспамить канал
+MAX_AI_CALLS_PER_RUN = int(os.getenv("MAX_AI_CALLS_PER_RUN", "40"))
+MAX_AGE_HOURS = float(os.getenv("MAX_AGE_HOURS", "36"))        # старее — игнорируем
+# Скидки: digest — копить и раз в день публиковать одним списком; posts — отдельными постами; off — не публиковать
+DEALS_MODE = os.getenv("DEALS_MODE", "posts" if os.getenv("INCLUDE_DEALS") == "1" else "digest")
+DIGEST_HOUR = int(os.getenv("DIGEST_HOUR", "8"))                # с какого часа утра публиковать подборку скидок
+TIMEZONE = os.getenv("TIMEZONE", "Europe/Paris")
+DIGEST_MAX_ITEMS = int(os.getenv("DIGEST_MAX_ITEMS", "25"))
+POST_DELAY_SEC = float(os.getenv("POST_DELAY_SEC", "4"))
+DEDUP_WINDOW_HOURS = 72
+STATE_KEEP_DAYS = 21
+
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+)
+
+log = logging.getLogger("synthbot")
+
+
+# ----------------------------------------------------------------------------- state
+
+def load_state() -> dict:
+    if STATE_FILE.exists():
+        try:
+            return json.loads(STATE_FILE.read_text("utf-8"))
+        except json.JSONDecodeError:
+            log.warning("state.json повреждён — начинаю заново")
+    return {"bootstrapped": False, "seen": {}, "recent": [], "deals": [], "last_digest": ""}
+
+
+DRY_RUN = False
+
+
+def save_state(state: dict) -> None:
+    if DRY_RUN:
+        return
+    now = time.time()
+    state["seen"] = {k: v for k, v in state["seen"].items()
+                     if now - v < STATE_KEEP_DAYS * 86400}
+    state["recent"] = [r for r in state["recent"]
+                       if now - r["ts"] < DEDUP_WINDOW_HOURS * 3600]
+    state["deals"] = [d for d in state.get("deals", []) if now - d["ts"] < 3 * 86400]
+    tmp = STATE_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1), "utf-8")
+    tmp.replace(STATE_FILE)
+
+
+# ----------------------------------------------------------------------------- helpers
+
+TRACKING_PARAMS = re.compile(r"^(utm_|fbclid|gclid|mc_|ref$|source$)")
+
+
+def normalize_url(url: str) -> str:
+    parts = urlsplit(url.strip())
+    query = [(k, v) for k, v in parse_qsl(parts.query) if not TRACKING_PARAMS.match(k)]
+    path = parts.path.rstrip("/") or "/"
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower().removeprefix("www."),
+                       path, urlencode(query), ""))
+
+
+def item_id(url: str) -> str:
+    return hashlib.sha1(normalize_url(url).encode()).hexdigest()[:16]
+
+
+def strip_html(text: str) -> str:
+    text = BeautifulSoup(text or "", "html.parser").get_text(" ")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def norm_title(title: str) -> str:
+    t = title.lower()
+    t = re.sub(r"[^\w\s]", " ", t)
+    stop = {"the", "a", "an", "new", "announces", "announced", "releases", "released",
+            "launches", "unveils", "introduces", "is", "now", "available", "with", "and",
+            "for", "of", "its", "gets", "update", "v", "by"}
+    return " ".join(w for w in t.split() if w not in stop)
+
+
+def is_duplicate(state: dict, key: str, title: str) -> bool:
+    """Одна и та же новость часто выходит на 3–5 сайтах. Публикуем только первую."""
+    nt = norm_title(title)
+    for r in state["recent"]:
+        if key and r.get("key") and key == r["key"]:
+            return True
+        if SequenceMatcher(None, nt, r.get("title", "")).ratio() > 0.72:
+            return True
+    return False
+
+
+def remember(state: dict, key: str, title: str) -> None:
+    state["recent"].append({"key": key, "title": norm_title(title), "ts": time.time()})
+
+
+# ----------------------------------------------------------------------------- feeds
+
+def fetch_feed(client: httpx.Client, src: dict) -> list[dict]:
+    try:
+        r = client.get(src["url"])
+        r.raise_for_status()
+    except Exception as e:  # noqa: BLE001
+        log.warning("Источник %s недоступен: %s", src["name"], e)
+        return []
+    feed = feedparser.parse(r.content)
+    items = []
+    for e in feed.entries:
+        link = e.get("link")
+        title = strip_html(e.get("title", ""))
+        if not link or not title:
+            continue
+        ts_struct = e.get("published_parsed") or e.get("updated_parsed")
+        ts = timegm(ts_struct) if ts_struct else time.time()
+        content = ""
+        if e.get("content"):
+            content = e.content[0].get("value", "")
+        content = content or e.get("summary", "")
+        items.append({
+            "source": src["name"],
+            "filter": src.get("filter", "all"),
+            "url": link,
+            "id": item_id(link),
+            "title": title,
+            "summary": strip_html(content)[:3000],
+            "image": image_from_entry(e, content),
+            "ts": ts,
+        })
+    log.info("%-24s %d записей", src["name"], len(items))
+    return items
+
+
+def image_from_entry(e, content_html: str) -> str | None:
+    for m in e.get("media_content", []) + e.get("media_thumbnail", []):
+        if m.get("url") and not m.get("url", "").endswith(".mp4"):
+            return m["url"]
+    for enc in e.get("enclosures", []):
+        if enc.get("type", "").startswith("image") and enc.get("href"):
+            return enc["href"]
+    img = BeautifulSoup(content_html or "", "html.parser").find("img")
+    if img and img.get("src", "").startswith("http"):
+        return img["src"]
+    return None
+
+
+DEAL_RE = re.compile(r"(\bsave\s+(up to\s+)?\d+\s*%|\d+\s*%\s*off\b|\bsale\b|\bdeal\b|"
+                     r"\bdiscount|black friday|cyber monday|\bbundle offer|\bintro price)", re.I)
+
+
+# Короткие распродажи («24 часа», «только сегодня»): к вечерней/утренней подборке они уже закончатся,
+# поэтому такие скидки публикуются сразу отдельным постом.
+FLASH_RE = re.compile(r"(\b24[- ]?hours?\b|\b48[- ]?hours?\b|\bflash (sale|deal)|today only|\bends today|"
+                      r"one[- ]day only|\b1[- ]day (sale|deal)|last day|ends tonight|final hours|"
+                      r"\bends (at )?midnight|for one day)", re.I)
+
+
+def classify(item: dict, keywords: list[str], blocklist: list[str]) -> str:
+    """'drop' — не по теме, 'deal' — скидка (в подборку), 'news' — отдельный пост."""
+    text = f"{item['title']} {item['summary'][:600]}".lower()
+    if any(b.lower() in text for b in blocklist):
+        return "drop"
+    if item["filter"] == "keywords" and not any(
+            re.search(rf"\b{re.escape(k.lower())}\b", text) for k in keywords):
+        return "drop"
+    # Скидки узнаём по заголовку ещё до ИИ — их много (особенно на Rekkerd), это экономит запросы.
+    # Бесплатные плагины — это не скидка, а отдельная новость.
+    if DEALS_MODE != "posts" and DEAL_RE.search(item["title"]) and "free" not in item["title"].lower():
+        if DEALS_MODE == "off":
+            return "drop"
+        if FLASH_RE.search(f"{item['title']} {item['summary'][:800]}"):
+            item["flash"] = True
+            return "news"
+        return "deal"
+    return "news"
+
+
+def add_deal(state: dict, item: dict) -> None:
+    nt = norm_title(item["title"])
+    for d in state["deals"]:
+        if d["id"] == item["id"] or SequenceMatcher(None, nt, norm_title(d["title"])).ratio() > 0.72:
+            return
+    state["deals"].append({"id": item["id"], "title": item["title"], "url": item["url"],
+                           "source": item["source"], "summary": item["summary"][:400],
+                           "ts": item["ts"]})
+
+
+def fetch_article(client: httpx.Client, url: str) -> tuple[str, str | None]:
+    """Текст статьи (для ИИ) и og:image."""
+    try:
+        r = client.get(url)
+        r.raise_for_status()
+    except Exception as e:  # noqa: BLE001
+        log.debug("Не открыл статью %s: %s", url, e)
+        return "", None
+    soup = BeautifulSoup(r.text, "html.parser")
+    og = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
+    image = og.get("content") if og and og.get("content", "").startswith("http") else None
+    for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form"]):
+        tag.decompose()
+    root = soup.find("article") or soup.find("main") or soup
+    paras = [p.get_text(" ", strip=True) for p in root.find_all(["p", "li"])]
+    text = "\n".join(p for p in paras if len(p) > 40)
+    return text[:6000], image
+
+
+# ----------------------------------------------------------------------------- AI
+
+AI_PROMPT = """Ты редактор русскоязычного Telegram-канала о музыкальном железе и плагинах:
+синтезаторы, драм-машины, грувбоксы, семплеры, eurorack, процессоры и педали эффектов;
+студийное железо — модули 500-й серии, компрессоры, эквалайзеры, преампы, канальные линейки,
+19" рэковый outboard (ревербераторы, дилеи, сумматоры, ленточные эмуляторы);
+студийные микрофоны, мониторы, студийные наушники, аудиоинтерфейсы и АЦП/ЦАП;
+а также VST/AU-плагины (инструменты и обработка).
+
+Ниже новость с сайта {source}. Проанализируй её и верни ТОЛЬКО JSON без пояснений:
+{{
+  "relevant": true/false,   // false, если это не анонс/обновление/релиз инструмента или эффекта
+                            // (интервью, некрологи, статьи-подборки, туториалы, гитары, бытовые/потребительские
+                            //  наушники и колонки, новости софта DAW без новых плагинов и т.п.)
+  "kind": "release" | "update" | "free" | "deal" | "other",
+  "category": "hardware" | "studio" | "software",   // studio = 500-я серия, компрессоры, EQ, преампы, outboard, микрофоны, мониторы, наушники, интерфейсы
+  "product_key": "производитель модель, латиницей, в нижнем регистре, напр. 'korg minilogue xd'",
+  "title": "короткий заголовок по-русски, до 90 символов, название продукта латиницей",
+  "summary": "2–4 предложения по-русски: что это, главные функции, чем интересно. Только факты из текста.",
+  "price": "цена и доступность, если указаны в тексте, иначе пустая строка",
+  "hashtags": ["3–5 тегов без #, латиница или кириллица, напр. синтезатор, драммашина, eurorack, компрессор, эквалайзер, 500series, outboard, микрофон, мониторы, наушники, аудиоинтерфейс, vst, бесплатно, neve"]
+}}
+
+Правила: ничего не выдумывай — если цены или дат нет в тексте, не пиши их.
+Без восклицательных знаков и рекламных штампов. Технические термины (VCO, VCF, MIDI, CV) оставляй как есть.
+
+Заголовок: {title}
+Текст:
+{text}
+"""
+
+
+def ai_analyze(client, item: dict, article_text: str) -> dict | None:
+    text = article_text or item["summary"]
+    prompt = AI_PROMPT.format(source=item["source"], title=item["title"], text=text[:5000])
+    try:
+        msg = client.messages.create(
+            model=ANTHROPIC_MODEL,
+            max_tokens=800,
+            messages=[{"role": "user", "content": prompt}],
+        )
+        raw = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+        m = re.search(r"\{.*\}", raw, re.S)
+        return json.loads(m.group(0)) if m else None
+    except Exception as e:  # noqa: BLE001
+        status = getattr(e, "status_code", None)
+        if status in (400, 401, 403):
+            # Закончился баланс, неверный или отозванный ключ — повтор не поможет,
+            # публикуем без пересказа, чтобы канал не замолкал
+            log.error("Claude API недоступен (%s): %s — публикую без пересказа", status, e)
+            return {"_fallback": True}
+        log.warning("Ошибка ИИ на «%s»: %s", item["title"], e)
+        return None
+
+
+# ----------------------------------------------------------------------------- formatting
+
+HW_TAGS = {
+    "drum machine": "драммашина", "groovebox": "грувбокс", "eurorack": "eurorack",
+    "sampler": "семплер", "pedal": "педаль", "sequencer": "секвенсор",
+    "compressor": "компрессор", "equalizer": "эквалайзер", " eq ": "эквалайзер",
+    "500 series": "500series", "500-series": "500series", "preamp": "преамп",
+    "rackmount": "outboard", "outboard": "outboard",
+    "microphone": "микрофон", "studio monitor": "мониторы", "monitors": "мониторы",
+    "headphone": "наушники", "audio interface": "аудиоинтерфейс", "converter": "аудиоинтерфейс",
+}
+STUDIO_WORDS = ("500 series", "500-series", "lunchbox", "compressor", "equalizer", " eq ",
+                "preamp", "channel strip", "outboard", "rackmount", "1u", "2u", "summing",
+                "microphone", "studio monitor", "monitors", "headphone", "audio interface",
+                "converter")
+
+
+def fallback_analysis(item: dict) -> dict:
+    """Пост без ИИ: оригинальный заголовок + выдержка."""
+    text = f"{item['title']} {item['summary']}".lower()
+    software = any(w in text for w in ("vst", "plugin", "plug-in", " au ", "aax", "clap", "daw", "ios app"))
+    studio = not software and any(w in text for w in STUDIO_WORDS)
+    category = "software" if software else "studio" if studio else "hardware"
+    tags = {"software": ["vst"], "studio": ["студийноежелезо"], "hardware": ["синтезатор"]}[category]
+    tags += [t for k, t in HW_TAGS.items() if k in text]
+    if "free" in text:
+        tags.append("бесплатно")
+    summary = item["summary"]
+    if len(summary) > 380:
+        summary = summary[:380].rsplit(" ", 1)[0] + "…"
+    return {
+        "relevant": True, "kind": "release",
+        "category": category,
+        "product_key": "", "title": item["title"], "summary": summary,
+        "price": "", "hashtags": tags[:5],
+    }
+
+
+def build_post(item: dict, a: dict) -> str:
+    if item.get("flash"):
+        a = {**a, "title": "Только сутки: " + a["title"].strip()} if "сутк" not in a["title"].lower() else a
+    icon = "⚡" if item.get("flash") else {"free": "🎁", "deal": "🏷", "update": "🔄"}.get(
+        a.get("kind"),
+        {"software": "💻", "studio": "🎚"}.get(a.get("category"), "🎛"))
+    e = html.escape
+    parts = [f"{icon} <b>{e(a['title'].strip())}</b>", "", e(a["summary"].strip())]
+    if a.get("price"):
+        parts += ["", f"💰 {e(a['price'].strip())}"]
+    parts += ["", f'🔗 <a href="{e(item["url"], quote=True)}">{e(item["source"])}</a>']
+    tags = []
+    for t in a.get("hashtags", [])[:5]:
+        t = re.sub(r"[^\w]", "", str(t).lower())
+        if t and t not in tags:
+            tags.append(t)
+    if tags:
+        parts += ["", " ".join(f"#{t}" for t in tags)]
+    return "\n".join(parts)
+
+
+# ----------------------------------------------------------------------------- deals digest
+
+DIGEST_PROMPT = """Ты редактор русскоязычного Telegram-канала о синтезаторах, драм-машинах, студийном железе
+(outboard, 500-я серия, микрофоны, мониторы, интерфейсы) и плагинах.
+Сегодня {today}. Ниже пронумерованный список скидок, собранных за сутки. Для каждой подходящей скидки напиши одну
+короткую строку по-русски: «Название продукта — размер скидки или цена, срок, если указан».
+Название продукта и производителя оставляй латиницей. Только факты из текста, ничего не выдумывай.
+Если в тексте указан срок и он уже прошёл к сегодняшнему дню — выброси такую скидку.
+Выброси скидки не по теме канала (гитары, бытовая техника, курсы и т.п.) и повторы одной и той же акции.
+Верни ТОЛЬКО JSON-массив: [{{"i": номер, "line": "строка"}}, ...], самые интересные — первыми.
+
+{items}
+"""
+
+MONTHS = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа",
+          "сентября", "октября", "ноября", "декабря"]
+
+
+def digest_lines(ai, deals: list[dict]) -> list[tuple[dict, str]]:
+    if ai:
+        listing = "\n\n".join(f"{n}. {d['title']} ({d['source']})\n{d['summary']}"
+                               for n, d in enumerate(deals, 1))
+        try:
+            msg = ai.messages.create(model=ANTHROPIC_MODEL, max_tokens=2500,
+                                     messages=[{"role": "user",
+                                                "content": DIGEST_PROMPT.format(
+                                                    items=listing,
+                                                    today=datetime.now(ZoneInfo(TIMEZONE)).strftime("%d.%m.%Y"))}])
+            raw = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+            m = re.search(r"\[.*\]", raw, re.S)
+            rows = json.loads(m.group(0)) if m else []
+            out = []
+            for r in rows:
+                i = int(r.get("i", 0)) - 1
+                if 0 <= i < len(deals) and r.get("line"):
+                    out.append((deals[i], str(r["line"]).strip()))
+            return out
+        except Exception as e:  # noqa: BLE001
+            log.warning("ИИ не смог собрать подборку скидок, публикую заголовки: %s", e)
+    return [(d, d["title"]) for d in deals]
+
+
+def build_digest(lines: list[tuple[dict, str]], day: datetime) -> str:
+    e = html.escape
+    head = f"🏷 <b>Скидки дня — {day.day} {MONTHS[day.month - 1]}</b>\n"
+    body, total = [], len(head) + 40
+    for n, (d, line) in enumerate(lines[:DIGEST_MAX_ITEMS]):
+        row = f'• {e(line)} — <a href="{e(d["url"], quote=True)}">{e(d["source"])}</a>'
+        if total + len(row) > 3900:       # лимит сообщения Telegram — 4096 символов
+            body.append(f"…и ещё {len(lines) - n}")
+            break
+        body.append(row)
+        total += len(row) + 1
+    return head + "\n" + "\n".join(body) + "\n\n#скидки"
+
+
+def maybe_post_digest(state: dict, tg: "Telegram", ai) -> None:
+    """Первый запуск после DIGEST_HOUR по местному времени публикует подборку скидок за сутки."""
+    if DEALS_MODE != "digest":
+        return
+    local = datetime.now(ZoneInfo(TIMEZONE))
+    today = local.date().isoformat()
+    if local.hour < DIGEST_HOUR or state.get("last_digest") == today:
+        return
+    deals = sorted(state["deals"], key=lambda d: d["ts"])
+    if deals:
+        lines = digest_lines(ai, deals)
+        if lines and not tg.post(build_digest(lines, local), None, preview=False):
+            return                         # не получилось — попробуем в следующий запуск
+        log.info("Подборка скидок: %d из %d", len(lines), len(deals))
+    state["deals"] = []
+    state["last_digest"] = today
+    save_state(state)
+
+
+# ----------------------------------------------------------------------------- telegram
+
+class Telegram:
+    def __init__(self, token: str, chat: str, dry_run: bool):
+        self.api = f"https://api.telegram.org/bot{token}"
+        self.chat = chat
+        self.dry = dry_run
+        self.http = httpx.Client(timeout=30)
+        self.sent = 0   # со звуком приходит только первый пост пачки, остальные — тихо
+        self.mirrors: list = []
+
+    def _call(self, method: str, payload: dict) -> bool:
+        for _ in range(3):
+            r = self.http.post(f"{self.api}/{method}", data=payload)
+            data = r.json()
+            if data.get("ok"):
+                return True
+            retry = data.get("parameters", {}).get("retry_after")
+            if retry:
+                log.info("Telegram просит подождать %s с", retry)
+                time.sleep(retry + 1)
+                continue
+            log.warning("Telegram %s: %s", method, data.get("description"))
+            return False
+        return False
+
+    def post(self, text: str, image: str | None, preview: bool = True,
+             link: str | None = None) -> bool:
+        ok = self._post(text, image, preview)
+        if ok:
+            self.sent += 1
+            for m in self.mirrors:      # ВК и др.: ошибка там не мешает Telegram
+                try:
+                    m.post(text, link)
+                except Exception as e:  # noqa: BLE001
+                    log.warning("%s: не удалось продублировать пост: %s", m.name, e)
+        return ok
+
+    def _post(self, text: str, image: str | None, preview: bool = True) -> bool:
+        silent = "true" if self.sent > 0 else "false"
+        if self.dry:
+            print("\n" + "=" * 70 + f"\n[фото: {image or '—'}]\n{text}\n")
+            return True
+        # Подпись к фото ограничена 1024 символами
+        if image and len(text) <= 1024:
+            if self._call("sendPhoto", {"chat_id": self.chat, "photo": image,
+                                        "caption": text, "parse_mode": "HTML",
+                                        "disable_notification": silent}):
+                return True
+        return self._call("sendMessage", {"chat_id": self.chat, "text": text,
+                                          "parse_mode": "HTML",
+                                          "disable_web_page_preview": "false" if preview else "true",
+                                          "disable_notification": silent})
+
+
+# ----------------------------------------------------------------------------- VK
+
+def html_to_plain(text: str, inline_links: bool) -> str:
+    """Пост для Telegram (HTML) → обычный текст для ВК."""
+    def link(m):
+        url, label = html.unescape(m.group(1)), m.group(2)
+        return f"{label}: {url}" if inline_links else label
+    text = re.sub(r'<a href="([^"]+)">(.*?)</a>', link, text)
+    text = re.sub(r"<[^>]+>", "", text)
+    return html.unescape(text)
+
+
+class VK:
+    """Дублирует посты на стену группы ВКонтакте. Нужен ключ с правом wall (см. README)."""
+    name = "ВКонтакте"
+
+    def __init__(self, token: str, group_id: str, dry_run: bool):
+        self.token, self.group_id, self.dry = token, group_id, dry_run
+        self.http = httpx.Client(timeout=30)
+        self.disabled = False
+
+    def post(self, text: str, link: str | None) -> None:
+        if self.disabled:
+            return
+        # Одна ссылка — прикрепляем её: ВК сам покажет превью с картинкой.
+        # Подборка скидок — ссылки остаются в тексте.
+        message = html_to_plain(text, inline_links=link is None)
+        if link:
+            message = message.replace("🔗 ", "🔗 Источник — ")
+        params = {"owner_id": f"-{self.group_id}", "from_group": 1, "message": message,
+                  "access_token": self.token, "v": "5.199"}
+        if link:
+            params["attachments"] = link
+        if self.dry:
+            print(f"[ВК] {message[:120]}… {link or ''}")
+            return
+        data = self.http.post("https://api.vk.com/method/wall.post", data=params).json()
+        if "error" in data:
+            err = data["error"]
+            log.warning("ВК отказал (%s): %s", err.get("error_code"), err.get("error_msg"))
+            if err.get("error_code") in (5, 15, 27, 28):   # ключ неверный или без прав
+                self.disabled = True   # не повторяем до следующего запуска
+        else:
+            log.info("ВК: опубликовано")
+
+
+# ----------------------------------------------------------------------------- main loop
+
+def run_once(dry_run: bool = False, force: bool = False) -> None:
+    global DRY_RUN
+    DRY_RUN = dry_run
+    force = force or dry_run
+    cfg = yaml.safe_load(SOURCES_FILE.read_text("utf-8"))
+    state = load_state()
+    http = httpx.Client(timeout=20, follow_redirects=True,
+                        headers={"User-Agent": USER_AGENT, "Accept-Language": "en"})
+
+    items: list[dict] = []
+    for src in cfg["sources"]:
+        items += fetch_feed(http, src)
+
+    now = time.time()
+    fresh = [i for i in items
+             if i["id"] not in state["seen"] and now - i["ts"] < MAX_AGE_HOURS * 3600]
+
+    # Первый запуск: запоминаем всё, что уже есть, чтобы не вывалить в канал сотню старых постов
+    if not state.get("bootstrapped") and not force:
+        for i in items:
+            state["seen"][i["id"]] = now
+        state["bootstrapped"] = True
+        save_state(state)
+        log.info("Первый запуск: запомнил %d текущих новостей. Публикация начнётся со следующих.", len(items))
+        return
+
+    state.setdefault("deals", [])
+    state.setdefault("last_digest", "")
+    candidates = []
+    for i in fresh:
+        kind = classify(i, cfg.get("keywords", []), cfg.get("blocklist", []))
+        if kind == "news":
+            candidates.append(i)
+            continue
+        if kind == "deal":
+            add_deal(state, i)
+        state["seen"][i["id"]] = now
+    candidates.sort(key=lambda i: i["ts"])          # публикуем в хронологическом порядке
+    log.info("Новых записей: %d, после фильтра: %d", len(fresh), len(candidates))
+
+    ai = None
+    if ANTHROPIC_KEY:
+        import anthropic
+        ai = anthropic.Anthropic(api_key=ANTHROPIC_KEY)
+    else:
+        log.info("ANTHROPIC_API_KEY не задан — посты будут без пересказа на русском")
+
+    tg = Telegram(TELEGRAM_TOKEN, TELEGRAM_CHANNEL, dry_run)
+    if VK_TOKEN and VK_GROUP_ID:
+        tg.mirrors.append(VK(VK_TOKEN, VK_GROUP_ID, dry_run))
+    maybe_post_digest(state, tg, ai)      # утром подборка скидок выходит первым постом
+    posted = ai_calls = 0
+
+    for item in candidates:
+        if posted >= MAX_POSTS_PER_RUN or (ai and ai_calls >= MAX_AI_CALLS_PER_RUN):
+            break  # остальное останется на следующий запуск
+        if is_duplicate(state, "", item["title"]):
+            log.info("Дубль: %s", item["title"])
+            state["seen"][item["id"]] = now
+            continue
+
+        article_text, og_image = fetch_article(http, item["url"])
+        if ai:
+            ai_calls += 1
+            a = ai_analyze(ai, item, article_text)
+            if a is None:
+                continue  # временная ошибка — попробуем в следующий раз
+            if a.get("_fallback"):
+                a = fallback_analysis(item)
+        else:
+            a = fallback_analysis(item)
+
+        state["seen"][item["id"]] = now
+        if not a.get("relevant"):
+            log.info("Не по теме: %s", item["title"])
+            continue
+        if a.get("kind") == "deal" and not item.get("flash") and FLASH_RE.search(article_text[:3000]):
+            item["flash"] = True
+        if a.get("kind") == "deal" and DEALS_MODE != "posts" and not item.get("flash"):
+            if DEALS_MODE == "digest":
+                add_deal(state, item)
+            log.info("Скидка, в подборку: %s", item["title"])
+            continue
+        key = (a.get("product_key") or "").strip().lower()
+        if is_duplicate(state, key, item["title"]):
+            log.info("Дубль (%s): %s", key, item["title"])
+            continue
+
+        text = build_post(item, a)
+        if tg.post(text, og_image or item["image"], link=item["url"]):
+            posted += 1
+            remember(state, key, item["title"])
+            log.info("Опубликовано: %s", a["title"])
+            save_state(state)
+            time.sleep(0 if dry_run else POST_DELAY_SEC)
+
+    save_state(state)
+    log.info("Готово: опубликовано %d", posted)
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--dry-run", action="store_true", help="не публиковать, а печатать посты")
+    ap.add_argument("--loop", type=int, metavar="SEC", help="работать постоянно с этим интервалом")
+    ap.add_argument("--no-bootstrap", action="store_true",
+                    help="при первом запуске сразу публиковать свежие новости")
+    ap.add_argument("-v", "--verbose", action="store_true")
+    args = ap.parse_args()
+
+    logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
+                        format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+
+    if not args.dry_run and not (TELEGRAM_TOKEN and TELEGRAM_CHANNEL):
+        sys.exit("Задайте TELEGRAM_BOT_TOKEN и TELEGRAM_CHANNEL (или запустите с --dry-run)")
+
+    while True:
+        try:
+            run_once(dry_run=args.dry_run, force=args.no_bootstrap)
+        except Exception:  # noqa: BLE001
+            log.exception("Сбой прохода")
+        if not args.loop:
+            break
+        time.sleep(args.loop)
+
+
+if __name__ == "__main__":
+    main()

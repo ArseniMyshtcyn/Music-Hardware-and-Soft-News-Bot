@@ -1,0 +1,193 @@
+# Источники новостей.
+# filter: "all"      — профильный сайт, берём почти всё (финальную проверку делает ИИ)
+#         "keywords" — общий музыкальный сайт, берём только записи с ключевыми словами
+# Чтобы отключить источник — закомментируйте его.
+
+sources:
+  # --- Железо (синты, драм-машины, eurorack, педали/процессоры) ---
+  - name: Synthtopia
+    url: https://www.synthtopia.com/feed/
+    filter: all
+  - name: Synth Anatomy
+    url: https://synthanatomy.com/feed
+    filter: all
+  - name: MATRIXSYNTH
+    url: https://www.matrixsynth.com/feeds/posts/default
+    filter: keywords        # там много объявлений о продаже б/у — оставляем только анонсы
+  - name: Gearnews
+    url: https://www.gearnews.com/feed/
+    filter: keywords        # много про гитары/микрофоны
+  - name: CDM
+    url: https://cdm.link/feed/
+    filter: all
+  - name: MusicRadar
+    url: https://www.musicradar.com/feeds.xml
+    filter: keywords        # в основном гитары — строгий фильтр
+
+  # --- Студийное железо (500-я серия, компрессоры, EQ, рэковый outboard) ---
+  - name: Sound On Sound
+    url: https://www.soundonsound.com/latest_news.xml
+    filter: all
+  - name: Production Expert
+    url: https://www.production-expert.com/production-expert-1?format=rss
+    filter: keywords        # много новостей про Pro Tools и индустрию
+  - name: Mix
+    url: https://www.mixonline.com/feed
+    filter: keywords        # в основном статьи и концертный звук
+  # Gearspace (бывший Gearslutz) — включите, если лента откроется с вашего сервера:
+  # - name: Gearspace
+  #   url: https://gearspace.com/board/external.php?type=RSS2
+  #   filter: keywords
+
+  # --- Плагины / VST ---
+  - name: KVR Audio
+    url: https://www.kvraudio.com/rss/kvr_news.rss
+    filter: all
+  - name: Rekkerd
+    url: https://rekkerd.org/feed/
+    filter: all
+  - name: Bedroom Producers Blog
+    url: https://bedroomproducersblog.com/feed/
+    filter: all
+
+# Слова, которые делают запись релевантной (регистр не важен)
+keywords:
+  - synth
+  - synthesizer
+  - drum machine
+  - groovebox
+  - sampler
+  - eurorack
+  - modular
+  - sequencer
+  - "303"
+  - "808"
+  - "909"
+  - analog
+  - polyphonic
+  - monosynth
+  - vst
+  - plugin
+  - plug-in
+  - reverb
+  - delay
+  - compressor
+  - effects pedal
+  - multi-effects
+  - moog
+  - korg
+  - roland
+  - elektron
+  - arturia
+  - sequential
+  - oberheim
+  - behringer
+  - novation
+  - teenage engineering
+  - make noise
+  - erica synths
+  - waldorf
+  - nord
+  - yamaha montage
+  - asm hydrasynth
+  - polyend
+  - strymon
+  - eventide
+  - chase bliss
+  - soma
+  # студийное железо
+  - 500 series
+  - 500-series
+  - lunchbox
+  - compressor
+  - limiter
+  - equalizer
+  - eq
+  - channel strip
+  - preamp
+  - mic pre
+  - outboard
+  - rackmount
+  - rack unit
+  - 1u
+  - 2u
+  - 19-inch
+  - summing
+  - tape machine
+  - neve
+  - rupert neve
+  - api
+  - ssl
+  - solid state logic
+  - universal audio
+  - warm audio
+  - chandler
+  - manley
+  - tube-tech
+  - elysia
+  - empirical labs
+  - heritage audio
+  - purple audio
+  - lindell
+  - black lion
+  - kush audio
+  - thermionic culture
+  - shadow hills
+  - overstayer
+  - bettermaker
+  - tegeler
+  - drawmer
+  - dbx
+  - bricasti
+  - lexicon
+  - retro instruments
+  - great river
+  - looptrotter
+  - knif audio
+  - ams neve
+  # микрофоны, мониторы, наушники, интерфейсы
+  - microphone
+  - condenser
+  - ribbon mic
+  - studio monitor
+  - monitors
+  - headphones
+  - audio interface
+  - converter
+  - ad/da
+  - neumann
+  - schoeps
+  - telefunken
+  - aea
+  - royer
+  - shure
+  - sennheiser
+  - beyerdynamic
+  - audio-technica
+  - genelec
+  - adam audio
+  - focal
+  - neumann kh
+  - kali audio
+  - yamaha hs
+  - dynaudio
+  - barefoot
+  - hedd
+  - audeze
+  - rme
+  - focusrite
+  - apogee
+  - antelope audio
+  - audient
+  - motu
+  - prism sound
+  - lynx
+
+# Слова, при которых запись отбрасывается сразу (продажа б/у, оффтоп)
+blocklist:
+  - "for sale"
+  - "on ebay"
+  - "reverb.com listing"
+  - "guitar lesson"
+  - "has died"
+  - "obituary"
