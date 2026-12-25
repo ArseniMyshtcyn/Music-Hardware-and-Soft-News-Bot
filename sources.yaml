@@ -148,6 +148,36 @@ keywords:
   - looptrotter
   - knif audio
   - ams neve
+  # MIDI-клавиатуры и контроллеры
+  - midi keyboard
+  - midi controller
+  - keyboard controller
+  - pad controller
+  - mpc
+  - launchkey
+  - launchpad
+  - keystep
+  - akai
+  - arturia keylab
+  - native instruments kontrol
+  - roli
+  - expressive e
+  - sensel
+  - mpe
+  # hi-fi наушники
+  - hi-fi
+  - hifi
+  - audiophile
+  - planar
+  - headphone amp
+  - dac
+  - hifiman
+  - sennheiser hd
+  - focal utopia
+  - stax
+  - meze
+  - dan clark
+  - rme adi
   # микрофоны, мониторы, наушники, интерфейсы
   - microphone
   - condenser
@@ -188,6 +218,13 @@ keywords:
 
 # Слова, при которых запись отбрасывается сразу (продажа б/у, оффтоп)
 blocklist:
+  - "dj controller"
+  - "dj mixer"
+  - "turntable"
+  - "cdj"
+  - "serato"
+  - "rekordbox"
+  - "traktor"
   - "for sale"
   - "on ebay"
   - "reverb.com listing"
