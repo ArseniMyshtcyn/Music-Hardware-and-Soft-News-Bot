@@ -376,19 +376,37 @@ def send_daily_stats(state: dict, tg: "Telegram") -> None:
         state["last_stats"] = today
 
 
+def parse_json_obj(raw: str) -> dict | None:
+    """Достаёт JSON-объект из ответа модели: терпит ```-обёртку и //-комментарии."""
+    m = re.search(r"\{.*\}", raw or "", re.S)
+    if not m:
+        return None
+    body = m.group(0)
+    for candidate in (body, re.sub(r"(?m)\s//[^\n\"]*$", "", body)):
+        try:
+            return json.loads(candidate)
+        except json.JSONDecodeError:
+            continue
+    return None
+
+
 def ai_analyze(client, item: dict, article_text: str) -> dict | None:
     text = article_text or item["summary"]
     prompt = AI_PROMPT.format(source=item["source"], title=item["title"], text=text[:5000])
     try:
         msg = client.messages.create(
             model=ANTHROPIC_MODEL,
-            max_tokens=800,
+            max_tokens=2500,
             messages=[{"role": "user", "content": prompt}],
         )
         count_usage(msg)
         raw = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
-        m = re.search(r"\{.*\}", raw, re.S)
-        return json.loads(m.group(0)) if m else None
+        data = parse_json_obj(raw)
+        if data is None:
+            log.warning("ИИ вернул не JSON на «%s» (stop=%s, блоки=%s): %r", item["title"],
+                        getattr(msg, "stop_reason", "?"),
+                        [getattr(b, "type", "?") for b in msg.content], raw[:300])
+        return data
     except Exception as e:  # noqa: BLE001
         status = getattr(e, "status_code", None)
         if status in (400, 401, 403):
