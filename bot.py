@@ -311,6 +311,10 @@ MIDI-клавиатуры и MIDI-контроллеры (пэды, фейдер
 }}
 
 Для железа поле importance не важно: такие новости публикуются все.
+Поля title и summary заполняй всегда, даже если relevant=false.
+Добавь поле "reason": если relevant=false — короткая причина по-русски (до 6 слов,
+например «неизвестный производитель», «хобби-проект для консоли», «видео-демо старого синта»),
+иначе пустая строка.
 Правила: ничего не выдумывай — если цены или дат нет в тексте, не пиши их.
 Без восклицательных знаков и рекламных штампов. Технические термины (VCO, VCF, MIDI, CV) оставляй как есть.
 
@@ -504,6 +508,20 @@ class Telegram:
             return False
         return False
 
+    def request(self, method: str, payload: dict) -> dict | None:
+        """Вызов Bot API с ответом (для getUpdates, getChatMember и т.п.)."""
+        if self.dry:
+            return None
+        try:
+            data = self.http.post(f"{self.api}/{method}", json=payload).json()
+        except Exception as e:  # noqa: BLE001
+            log.warning("Telegram %s: %s", method, e)
+            return None
+        if not data.get("ok"):
+            log.info("Telegram %s: %s", method, data.get("description"))
+            return None
+        return data.get("result")
+
     def post(self, text: str, image: str | None, preview: bool = True,
              link: str | None = None) -> bool:
         ok = self._post(text, image, preview)
@@ -579,6 +597,102 @@ class VK:
             log.info("ВК: опубликовано")
 
 
+# ----------------------------------------------------------------------------- отсеянное → админу в личку
+
+REVIEW_KEEP_DAYS = 3
+
+
+def remember_rejected(state: dict, item: dict, a: dict | None, reason: str, image: str | None) -> None:
+    rid = item["id"]
+    state.setdefault("rejected", {})[rid] = {
+        "id": rid, "title": item["title"], "url": item["url"], "source": item["source"],
+        "summary": item["summary"][:600], "image": image, "ts": item["ts"], "reason": reason,
+        "a": a, "reported": False, "approved": False, "at": time.time(),
+    }
+
+
+def process_updates(state: dict, tg: "Telegram") -> None:
+    """Читает, что админ написал боту или нажал: /start — регистрация, кнопки — одобрение."""
+    upd = tg.request("getUpdates", {"offset": state.get("tg_offset", 0), "timeout": 0,
+                                     "allowed_updates": ["message", "callback_query"]})
+    for u in upd or []:
+        state["tg_offset"] = u["update_id"] + 1
+        msg, cb = u.get("message"), u.get("callback_query")
+        if msg and msg.get("chat", {}).get("type") == "private":
+            uid = msg["from"]["id"]
+            if (msg.get("text") or "").startswith("/start"):
+                member = tg.request("getChatMember", {"chat_id": tg.chat, "user_id": uid})
+                if member and member.get("status") in ("creator", "administrator"):
+                    state["admin_chat"] = msg["chat"]["id"]
+                    tg.request("sendMessage", {"chat_id": uid, "text":
+                        "Готово. После каждого запуска буду присылать сюда новости, которые я отсеял. "
+                        "Нажмите номер под списком — и я опубликую эту новость при следующем запуске."})
+                    log.info("Админ подключён к отчётам")
+                else:
+                    tg.request("sendMessage", {"chat_id": uid, "text":
+                        "Этот бот публикует новости в канал. Подписывайтесь на канал 🙂"})
+        if cb and state.get("admin_chat") and cb["from"]["id"] == state["admin_chat"]:
+            rid = (cb.get("data") or "").removeprefix("pub:")
+            r = state.get("rejected", {}).get(rid)
+            if r and not r.get("approved"):
+                r["approved"] = True
+                log.info("Админ одобрил: %s", r["title"])
+            tg.request("answerCallbackQuery", {"callback_query_id": cb["id"],
+                                               "text": "Опубликую при следующем запуске"})
+
+
+def publish_approved(state: dict, tg: "Telegram", ai, http) -> int:
+    n = 0
+    for rid, r in list(state.get("rejected", {}).items()):
+        if not r.get("approved"):
+            continue
+        item = {"id": rid, "title": r["title"], "url": r["url"], "source": r["source"],
+                "summary": r["summary"], "image": r["image"], "ts": r["ts"], "filter": "all"}
+        a = r.get("a") or {}
+        if not (a.get("title") and a.get("summary")):
+            a = (ai_analyze(ai, item, fetch_article(http, r["url"])[0]) if ai else None) or {}
+            if not (a.get("title") and a.get("summary")) or a.get("_fallback"):
+                a = fallback_analysis(item)
+        if tg.post(build_post(item, a), r["image"], link=r["url"]):
+            n += 1
+            remember(state, (a.get("product_key") or "").lower(), r["title"])
+            tg.request("sendMessage", {"chat_id": state["admin_chat"], "disable_notification": True,
+                                       "text": f"✅ Опубликовал: {a.get('title') or r['title']}"})
+        del state["rejected"][rid]
+        time.sleep(POST_DELAY_SEC)
+    return n
+
+
+def send_review(state: dict, tg: "Telegram") -> None:
+    """Одно тихое сообщение админу: что отсеяно в этом запуске, с кнопками «опубликовать»."""
+    now = time.time()
+    rej = state.get("rejected", {})
+    for rid in [k for k, v in rej.items() if now - v["at"] > REVIEW_KEEP_DAYS * 86400]:
+        del rej[rid]
+    chat = state.get("admin_chat")
+    fresh = [r for r in rej.values() if not r["reported"]]
+    if not chat or not fresh:
+        return
+    e = html.escape
+    for start in range(0, len(fresh), 12):
+        chunk = fresh[start:start + 12]
+        lines = ["🗂 <b>Отсеял в этом запуске</b> — нажмите номер, чтобы опубликовать:", ""]
+        buttons = []
+        for n, r in enumerate(chunk, start + 1):
+            title = (r.get("a") or {}).get("title") or r["title"]
+            lines.append(f'{n}. <a href="{e(r["url"], quote=True)}">{e(title[:90])}</a>'
+                         f' — <i>{e(r["reason"])}</i> ({e(r["source"])})')
+            buttons.append({"text": str(n), "callback_data": f"pub:{r['id']}"})
+        keyboard = [buttons[i:i + 6] for i in range(0, len(buttons), 6)]
+        sent = tg.request("sendMessage", {
+            "chat_id": chat, "text": "\n".join(lines), "parse_mode": "HTML",
+            "disable_web_page_preview": True, "disable_notification": True,
+            "reply_markup": {"inline_keyboard": keyboard}})
+        if sent:
+            for r in chunk:
+                r["reported"] = True
+
+
 # ----------------------------------------------------------------------------- main loop
 
 def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
@@ -651,6 +765,8 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
     tg = Telegram(TELEGRAM_TOKEN, TELEGRAM_CHANNEL, dry_run)
     if VK_TOKEN and VK_GROUP_ID:
         tg.mirrors.append(VK(VK_TOKEN, VK_GROUP_ID, dry_run))
+    process_updates(state, tg)
+    approved_posted = publish_approved(state, tg, ai, http) if not test else 0
     if test:
         if test_deals:
             deals = sorted(test_deals, key=lambda d: d["ts"], reverse=True)[:12]
@@ -687,6 +803,9 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
         state["seen"][item["id"]] = now
         if not a.get("relevant"):
             log.info("Не по теме: %s", item["title"])
+            if not test:
+                remember_rejected(state, item, a, a.get("reason") or "не по теме",
+                                  og_image or item["image"])
             continue
         if a.get("kind") == "deal" and not item.get("flash") and FLASH_RE.search(article_text[:3000]):
             item["flash"] = True
@@ -718,8 +837,12 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
     for r in soft:
         if importance(r) < SOFT_MIN_IMPORTANCE:
             log.info("Софт, неважно (%s/5): %s", importance(r), r[0]["title"])
+            if not test:
+                remember_rejected(state, r[0], r[1], f"софт, важность {importance(r)}/5", r[2])
         elif len(chosen_soft) >= quota:
             log.info("Софт, лимит на сегодня/запуск: %s", r[0]["title"])
+            if not test:
+                remember_rejected(state, r[0], r[1], "софт, лимит постов", r[2])
         else:
             chosen_soft.append(r)
     queue = (hard + chosen_soft)[:limit]
@@ -740,8 +863,10 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
             save_state(state)
             time.sleep(0 if dry_run else POST_DELAY_SEC)
 
+    if not test:
+        send_review(state, tg)
     save_state(state)
-    log.info("Готово: опубликовано %d", posted)
+    log.info("Готово: опубликовано %d (+%d одобренных вами)", posted, approved_posted)
 
 
 def main() -> None:
