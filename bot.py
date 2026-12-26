@@ -55,6 +55,11 @@ POST_DELAY_SEC = float(os.getenv("POST_DELAY_SEC", "4"))
 SOFT_POSTS_PER_RUN = int(os.getenv("SOFT_POSTS_PER_RUN", "2"))
 SOFT_POSTS_PER_DAY = int(os.getenv("SOFT_POSTS_PER_DAY", "6"))
 SOFT_MIN_IMPORTANCE = int(os.getenv("SOFT_MIN_IMPORTANCE", "3"))   # из 5
+# Цена Claude Haiku 5.5, $ за миллион токенов — для подсчёта расходов
+PRICE_IN = float(os.getenv("PRICE_IN_PER_MTOK", "0.10"))
+PRICE_OUT = float(os.getenv("PRICE_OUT_PER_MTOK", "0.50"))
+MONTHLY_LIMIT_USD = float(os.getenv("MONTHLY_LIMIT_USD", "5"))
+USAGE = {"in": 0, "out": 0, "calls": 0}   # расход за текущий запуск
 DEDUP_WINDOW_HOURS = 72
 STATE_KEEP_DAYS = 21
 
@@ -334,6 +339,54 @@ MIDI-клавиатуры и MIDI-контроллеры (пэды, фейдер
 """
 
 
+def count_usage(msg) -> None:
+    u = getattr(msg, "usage", None)
+    if u:
+        USAGE["in"] += (getattr(u, "input_tokens", 0) or 0) + (getattr(u, "cache_read_input_tokens", 0) or 0) \
+            + (getattr(u, "cache_creation_input_tokens", 0) or 0)
+        USAGE["out"] += getattr(u, "output_tokens", 0) or 0
+    USAGE["calls"] += 1
+
+
+def record_usage(state: dict, posted: int) -> None:
+    """Добавляет расход этого запуска в статистику по дням (state['stats'])."""
+    day = datetime.now(ZoneInfo(TIMEZONE)).date().isoformat()
+    stats = state.setdefault("stats", {})
+    d = stats.setdefault(day, {"usd": 0.0, "calls": 0, "posts": 0})
+    d["usd"] = round(d["usd"] + USAGE["in"] / 1e6 * PRICE_IN + USAGE["out"] / 1e6 * PRICE_OUT, 6)
+    d["calls"] += USAGE["calls"]
+    d["posts"] += posted
+    for k in sorted(stats)[:-62]:          # храним ~2 месяца
+        del stats[k]
+    USAGE.update({"in": 0, "out": 0, "calls": 0})
+
+
+def send_daily_stats(state: dict, tg: "Telegram") -> None:
+    """Раз в день утром — сводка админу: посты и расход Claude API за вчера и за месяц."""
+    chat = state.get("admin_chat")
+    local = datetime.now(ZoneInfo(TIMEZONE))
+    today = local.date().isoformat()
+    if not chat or local.hour < DIGEST_HOUR or state.get("last_stats") == today:
+        return
+    stats = state.get("stats", {})
+    from datetime import timedelta
+    y = (local.date() - timedelta(days=1)).isoformat()
+    yd = stats.get(y, {"usd": 0, "calls": 0, "posts": 0})
+    month = local.strftime("%Y-%m")
+    m_usd = sum(v["usd"] for k, v in stats.items() if k.startswith(month))
+    m_posts = sum(v["posts"] for k, v in stats.items() if k.startswith(month))
+    import calendar
+    dim = calendar.monthrange(local.year, local.month)[1]
+    forecast = m_usd / local.day * dim if m_usd else yd["usd"] * dim
+    text = (f"📊 Сводка за вчера ({y[8:10]}.{y[5:7]}): постов {yd['posts']}, "
+            f"запросов к Claude {yd['calls']}, расход ≈ ${yd['usd']:.3f}\n"
+            f"С начала месяца: постов {m_posts}, расход ≈ ${m_usd:.2f} из лимита ${MONTHLY_LIMIT_USD:.0f}"
+            f" (прогноз на месяц ≈ ${forecast:.2f})\n"
+            f"Это оценка по токенам; точная сумма — в консоли Claude.")
+    if tg.request("sendMessage", {"chat_id": chat, "text": text, "disable_notification": True}):
+        state["last_stats"] = today
+
+
 def ai_analyze(client, item: dict, article_text: str) -> dict | None:
     text = article_text or item["summary"]
     prompt = AI_PROMPT.format(source=item["source"], title=item["title"], text=text[:5000])
@@ -343,6 +396,7 @@ def ai_analyze(client, item: dict, article_text: str) -> dict | None:
             max_tokens=800,
             messages=[{"role": "user", "content": prompt}],
         )
+        count_usage(msg)
         raw = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
         m = re.search(r"\{.*\}", raw, re.S)
         return json.loads(m.group(0)) if m else None
@@ -445,6 +499,7 @@ def digest_lines(ai, deals: list[dict]) -> list[tuple[dict, str]]:
                                                 "content": DIGEST_PROMPT.format(
                                                     items=listing,
                                                     today=datetime.now(ZoneInfo(TIMEZONE)).strftime("%d.%m.%Y"))}])
+            count_usage(msg)
             raw = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
             m = re.search(r"\[.*\]", raw, re.S)
             rows = json.loads(m.group(0)) if m else []
@@ -875,6 +930,9 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
 
     if not test:
         send_review(state, tg)
+    record_usage(state, posted + approved_posted)
+    if not test:
+        send_daily_stats(state, tg)
     save_state(state)
     log.info("Готово: опубликовано %d (+%d одобренных вами)", posted, approved_posted)
 
