@@ -41,7 +41,7 @@ jobs:
           TEST_POSTS: ${{ inputs.test_posts || '0' }}
           SOFT_POSTS_PER_RUN: ${{ vars.SOFT_POSTS_PER_RUN || '2' }}
           SOFT_POSTS_PER_DAY: ${{ vars.SOFT_POSTS_PER_DAY || '6' }}
-          SOFT_MIN_IMPORTANCE: ${{ vars.SOFT_MIN_IMPORTANCE || '3' }}
+          SOFT_MIN_IMPORTANCE: ${{ vars.SOFT_MIN_IMPORTANCE || '4' }}
           DIGEST_HOUR: ${{ vars.DIGEST_HOUR || '8' }}
         run: python bot.py
       - name: Save state
