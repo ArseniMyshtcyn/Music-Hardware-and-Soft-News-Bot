@@ -404,7 +404,11 @@
   "017e0d4c8f3d3e2d": 1798312922.3978171,
   "6e1f57ce2552d514": 1798312922.3978171,
   "67ca53324b3736b6": 1798315665.4365265,
-  "176a4006c9c6a978": 1798315665.4365265
+  "176a4006c9c6a978": 1798315665.4365265,
+  "a61baaaabf4afaf6": 1798323739.1985471,
+  "513d264f8a36e490": 1798323739.1985471,
+  "6272e6010e7c3437": 1798323739.1985471,
+  "d1e565e13aff5099": 1798323739.1985471
  },
  "recent": [
   {
@@ -1076,12 +1080,105 @@
    "reported": true,
    "approved": false,
    "at": 1798315684.0220175
+  },
+  "513d264f8a36e490": {
+   "id": "513d264f8a36e490",
+   "title": "Chronologies Is A Max For Live Euclidean Sequencer With Eight Long-Form Patterns",
+   "url": "https://www.synthtopia.com/content/2026/12/26/chronologies-is-a-max-for-live-euclidean-sequencer-with-eight-long-form-patterns/",
+   "source": "Synthtopia",
+   "summary": "Chronologies is a Max for Live Euclidean sequencer that generates up to eight patterns of 100 steps, making it possible to build long, evolving rhythmic cycles.… Read More Chronologies Is A Max For Live Euclidean Sequencer With Eight Long-Form Patterns",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/chronologies-max-for-live-midi-sequencer-preview.jpg",
+   "ts": 1798316343,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "chronologies max for live",
+    "title": "Chronologies — Max for Live эвклидов секвенсор с восемью паттернами до 100 шагов",
+    "summary": "Chronologies — устройство Max for Live, которое генерирует эвклидовы ритмы и воспроизводит их в Ableton Live. Поддерживается до восьми паттернов длиной до 100 шагов, что позволяет строить длинные циклы и меняющиеся последовательности. Проект, по словам автора, начинался как патч для Korg Electribe ER-1.",
+    "price": "$8 USD, доступно сейчас",
+    "importance": 2,
+    "hashtags": [
+     "max4live",
+     "секвенсор",
+     "эвклидовы ритмы",
+     "ableton",
+     "бесплатно"
+    ],
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798323750.3463657
+  },
+  "6272e6010e7c3437": {
+   "id": "6272e6010e7c3437",
+   "title": "BLEASS Releases Free Spectral Gate Plugin For Mac, Windows & Linux",
+   "url": "https://www.synthtopia.com/content/2026/12/26/bleass-releases-free-spectral-gate-plugin-for-mac-windows-linux/",
+   "source": "Synthtopia",
+   "summary": "BLEASS Spectral Gate is a free spectral-processing plugin for Mac, Windows and Linux, offering frequency-by-frequency gating, Mid/Side control, external sidechaining and creative sound-design tools too.… Read More BLEASS Releases Free Spectral Gate Plugin For Mac, Windows & Linux",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/bleass-spectral-gate-interface.png",
+   "ts": 1798316837,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "bleass spectral gate",
+    "title": "BLEASS Spectral Gate: бесплатный спектральный гейт для macOS, Windows и Linux",
+    "summary": "BLEASS Spectral Gate обрабатывает сигнал покотно по частотным полосам, а не широкополосным гейтом. Плагин подходит и для тонкой коррекции, и для шумоподавления, и для экспериментального дизайна звука: стеклянные пэды, роботизированные лиды, глитчевые ударные. Среди функций есть Automatic-режим с внешним сайдчейном, раздельная обработка Mid и Side, Freeze, Delta и Energy Compensation.",
+    "price": "бесплатно для macOS, Windows и Linux; версия для iPhone и iPad anонсирована как скоро",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "спектральныйгейт",
+     "плагин",
+     "sounddesign"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798323762.206857
+  },
+  "d1e565e13aff5099": {
+   "id": "d1e565e13aff5099",
+   "title": "OCTO8R releases free \"Starter\" packs for Knifonium and bx_oberhausen by Plugin Alliance",
+   "url": "https://www.kvraudio.com/news/octo8r-releases-free-starter-packs-for-knifonium-and-bx_oberhausen-by-plugin-alliance-70837?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70837",
+   "source": "KVR Audio (free)",
+   "summary": "OCTO8R has released the free Knifonium Starter pack and Oberhausen Starter pack. Here is what they say: Knifonium Starter is picked to capture the thick, oil-slick character this synth does better than almost anything else. Oberhausen Starter is chosen to show the range of what this synth does well. Each pack includes 25 presets : Arp - 5. Bass - 5. Lead - 5. Pad - 5. Pluck - 5. These Starter packs are just a smaller, curated selections for people who haven't heard these sounds yet and are compiled of early released packs for these synthesizers. Read More",
+   "image": "https://static.kvraudio.com/i/b/77-knifonium-starter-logo.jpg",
+   "ts": 1798321598,
+   "reason": "софт, важность 2/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "octo8r knifonium starter",
+    "title": "OCTO8R выпустила бесплатные стартовые наборы пресетов для Knifonium и bx_oberhausen",
+    "summary": "OCTO8R опубликовала два бесплатных стартовых набора пресетов: Knifonium Starter и Oberhausen Starter для синтезаторов Knifonium и bx_oberhausen от Plugin Alliance. В каждом наборе по 25 пресетов, по пять в категориях Arp, Bass, Lead, Pad и Pluck. Наборы составлены из более ранних выпусков пресетов для этих синтезаторов и предназначены для знакомства с их звучанием.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "пресеты",
+     "синтезатор",
+     "бесплатно",
+     "plugin alliance",
+     "vst"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798323762.2068863
   }
  },
  "stats": {
   "2026-12-26": {
-   "usd": 0.025892,
-   "calls": 37,
+   "usd": 0.028185,
+   "calls": 40,
    "posts": 4
   }
  },
