@@ -269,3 +269,6 @@ blocklist:
   - "guitar lesson"
   - "has died"
   - "obituary"
+  # MATRIXSYNTH перепечатывает карточки товаров из магазина Perfect Circuit — это не новости
+  - "via this listing"
+  - "perfect circuit listings"

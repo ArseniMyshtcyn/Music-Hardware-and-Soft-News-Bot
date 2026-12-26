@@ -681,7 +681,14 @@ class VK:
 REVIEW_KEEP_DAYS = 3
 
 
+# Явный мусор не показываем админу — только записываем в журнал
+NOISE_REASONS = ("нет содержания", "не новинка", "видео-демо", "подборка", "статья-подборка",
+                 "обзор", "интервью", "урок", "туториал")
+
+
 def remember_rejected(state: dict, item: dict, a: dict | None, reason: str, image: str | None) -> None:
+    if any(n in reason.lower() for n in NOISE_REASONS):
+        return
     rid = item["id"]
     state.setdefault("rejected", {})[rid] = {
         "id": rid, "title": item["title"], "url": item["url"], "source": item["source"],
