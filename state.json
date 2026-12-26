@@ -370,7 +370,11 @@
   "e860fd595e3d04b2": 1798279017.9190679,
   "428f52ec134cdfdd": 1798284807.723126,
   "e26dff56115d0e80": 1798284807.723126,
-  "d2e434407deebdb7": 1798284807.723126
+  "d2e434407deebdb7": 1798284807.723126,
+  "7565c069dbe5e2ae": 1798291612.9460495,
+  "cfd3368bc7b6dbfa": 1798291612.9460495,
+  "1c232631caf28f2b": 1798291612.9460495,
+  "946b15e15279370c": 1798291612.9460495
  },
  "recent": [
   {
@@ -402,6 +406,11 @@
    "key": "grosserd steckfeld",
    "title": "steckfeld modular synth you patch cables on handheld trimui brick rg40xx h",
    "ts": 1798284845.539209
+  },
+  {
+   "key": "rave generation mod-3",
+   "title": "rave generation mod 3 recreates tb 303 expanded acid synth features",
+   "ts": 1798291657.2412674
   }
  ],
  "deals": [],
@@ -423,6 +432,6 @@
  ],
  "soft_day": {
   "date": "2026-12-26",
-  "count": 1
+  "count": 2
  }
 }
