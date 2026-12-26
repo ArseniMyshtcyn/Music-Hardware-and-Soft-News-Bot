@@ -51,6 +51,10 @@ DIGEST_HOUR = int(os.getenv("DIGEST_HOUR", "8"))                # с каког�
 TIMEZONE = os.getenv("TIMEZONE", "Europe/Paris")
 DIGEST_MAX_ITEMS = int(os.getenv("DIGEST_MAX_ITEMS", "25"))
 POST_DELAY_SEC = float(os.getenv("POST_DELAY_SEC", "4"))
+# Софт: чтобы канал не утонул в потоке плагинов
+SOFT_POSTS_PER_RUN = int(os.getenv("SOFT_POSTS_PER_RUN", "2"))
+SOFT_POSTS_PER_DAY = int(os.getenv("SOFT_POSTS_PER_DAY", "6"))
+SOFT_MIN_IMPORTANCE = int(os.getenv("SOFT_MIN_IMPORTANCE", "3"))   # из 5
 DEDUP_WINDOW_HOURS = 72
 STATE_KEEP_DAYS = 21
 
@@ -269,6 +273,13 @@ MIDI-клавиатуры и MIDI-контроллеры (пэды, фейдер
   "title": "короткий заголовок по-русски, до 90 символов, название продукта латиницей",
   "summary": "2–4 предложения по-русски: что это, главные функции, чем интересно. Только факты из текста.",
   "price": "цена и доступность, если указаны в тексте, иначе пустая строка",
+  "importance": 1-5,        // насколько новость интересна музыкантам:
+                            // 5 — громкий анонс крупного производителя, новый флагман, большое событие;
+                            // 4 — заметный новый инструмент или эффект, крупное обновление известного продукта;
+                            // 3 — интересная новинка небольшого, но толкового разработчика, сильный бесплатный плагин;
+                            // 2 — рядовой плагин от неизвестного автора, клон/«ещё один» эффект, мелкое обновление,
+                            //     пакет пресетов, сэмплов или библиотека для Kontakt;
+                            // 1 — поделка, сгенерированный ИИ «навайбкоженный» плагин, бессодержательная новость
   "hashtags": ["3–5 тегов без #, латиница или кириллица, напр. синтезатор, драммашина, eurorack, компрессор, эквалайзер, 500series, outboard, микрофон, мониторы, наушники, аудиоинтерфейс, midi, миди-клавиатура, vst, бесплатно, neve"]
 }}
 
@@ -339,7 +350,7 @@ def fallback_analysis(item: dict) -> dict:
         "relevant": True, "kind": "release",
         "category": category,
         "product_key": "", "title": item["title"], "summary": summary,
-        "price": "", "hashtags": tags[:5],
+        "price": "", "hashtags": tags[:5], "importance": 3,
     }
 
 
@@ -354,13 +365,13 @@ def build_post(item: dict, a: dict) -> str:
     if a.get("price"):
         parts += ["", f"💰 {e(a['price'].strip())}"]
     parts += ["", f'🔗 <a href="{e(item["url"], quote=True)}">{e(item["source"])}</a>']
-    tags = []
+    tags = ["софт" if a.get("category") == "software" else "железо"]
     for t in a.get("hashtags", [])[:5]:
         t = re.sub(r"[^\w]", "", str(t).lower())
         if t and t not in tags:
             tags.append(t)
     if tags:
-        parts += ["", " ".join(f"#{t}" for t in tags)]
+        parts += ["", " ".join(f"#{t}" for t in tags[:6])]
     return "\n".join(parts)
 
 
@@ -624,8 +635,10 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
     posted = ai_calls = 0
     limit = test or MAX_POSTS_PER_RUN
 
+    # 1. Разбираем новости
+    ready = []          # (item, analysis, image, key)
     for item in candidates:
-        if posted >= limit or (ai and ai_calls >= MAX_AI_CALLS_PER_RUN):
+        if ai and ai_calls >= MAX_AI_CALLS_PER_RUN:
             break  # остальное останется на следующий запуск
         if is_duplicate(state, "", item["title"]):
             log.info("Дубль: %s", item["title"])
@@ -655,14 +668,46 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
             log.info("Скидка, в подборку: %s", item["title"])
             continue
         key = (a.get("product_key") or "").strip().lower()
-        if is_duplicate(state, key, item["title"]):
+        if is_duplicate(state, key, item["title"]) or any(key and key == r[3] for r in ready):
             log.info("Дубль (%s): %s", key, item["title"])
             continue
+        ready.append((item, a, og_image or item["image"], key))
 
+    # 2. Отбор: железо — всё, софт — только самое интересное и не больше лимита
+    def importance(r):
+        try:
+            return int(r[1].get("importance", 3))
+        except (TypeError, ValueError):
+            return 3
+    today = datetime.now(ZoneInfo(TIMEZONE)).date().isoformat()
+    day = state.get("soft_day", {})
+    soft_today = day.get("count", 0) if day.get("date") == today else 0
+    hard = [r for r in ready if r[1].get("category") != "software" or r[0].get("flash")]
+    soft = [r for r in ready if r not in hard]
+    soft.sort(key=importance, reverse=True)
+    quota = max(0, min(SOFT_POSTS_PER_RUN, SOFT_POSTS_PER_DAY - soft_today))
+    chosen_soft = []
+    for r in soft:
+        if importance(r) < SOFT_MIN_IMPORTANCE:
+            log.info("Софт, неважно (%s/5): %s", importance(r), r[0]["title"])
+        elif len(chosen_soft) >= quota:
+            log.info("Софт, лимит на сегодня/запуск: %s", r[0]["title"])
+        else:
+            chosen_soft.append(r)
+    queue = (hard + chosen_soft)[:limit]
+    for r in (hard + chosen_soft)[limit:]:          # не влезло — попробуем в следующий раз
+        state["seen"].pop(r[0]["id"], None)
+    queue.sort(key=lambda r: r[0]["ts"], reverse=bool(test))
+
+    # 3. Публикуем
+    for item, a, image, key in queue:
         text = build_post(item, a)
-        if tg.post(text, og_image or item["image"], link=item["url"]):
+        if tg.post(text, image, link=item["url"]):
             posted += 1
             remember(state, key, item["title"])
+            if (item, a, image, key) in chosen_soft:
+                soft_today += 1
+                state["soft_day"] = {"date": today, "count": soft_today}
             log.info("Опубликовано: %s", a["title"])
             save_state(state)
             time.sleep(0 if dry_run else POST_DELAY_SEC)

@@ -39,6 +39,9 @@ jobs:
           MAX_POSTS_PER_RUN: ${{ vars.MAX_POSTS_PER_RUN || '10' }}
           DEALS_MODE: ${{ vars.DEALS_MODE || 'digest' }}
           TEST_POSTS: ${{ inputs.test_posts || '0' }}
+          SOFT_POSTS_PER_RUN: ${{ vars.SOFT_POSTS_PER_RUN || '2' }}
+          SOFT_POSTS_PER_DAY: ${{ vars.SOFT_POSTS_PER_DAY || '6' }}
+          SOFT_MIN_IMPORTANCE: ${{ vars.SOFT_MIN_IMPORTANCE || '3' }}
           DIGEST_HOUR: ${{ vars.DIGEST_HOUR || '8' }}
         run: python bot.py
       - name: Save state
