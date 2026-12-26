@@ -164,17 +164,14 @@ keywords:
   - expressive e
   - sensel
   - mpe
-  # hi-fi наушники
-  - hi-fi
-  - hifi
-  - audiophile
+  # студийные наушники (hi-fi бренды тоже — ИИ решает по назначению модели)
+  - studio headphones
+  - mixing headphones
   - planar
-  - headphone amp
-  - dac
+  - audeze
   - hifiman
   - sennheiser hd
-  - focal utopia
-  - stax
+  - focal
   - meze
   - dan clark
   - rme adi
