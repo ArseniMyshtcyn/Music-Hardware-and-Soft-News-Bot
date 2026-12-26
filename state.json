@@ -402,7 +402,9 @@
   "f5e3ca8f3bd7531f": 1798312922.3978171,
   "b26d23ef8325e5bb": 1798312922.3978171,
   "017e0d4c8f3d3e2d": 1798312922.3978171,
-  "6e1f57ce2552d514": 1798312922.3978171
+  "6e1f57ce2552d514": 1798312922.3978171,
+  "67ca53324b3736b6": 1798315665.4365265,
+  "176a4006c9c6a978": 1798315665.4365265
  },
  "recent": [
   {
@@ -1012,12 +1014,74 @@
    "reported": true,
    "approved": false,
    "at": 1798312982.8706224
+  },
+  "176a4006c9c6a978": {
+   "id": "176a4006c9c6a978",
+   "title": "MIDIHIT Turns A Windows PC Into A 16-Pad Live MIDI Drum Instrument",
+   "url": "https://www.synthtopia.com/content/2026/12/26/midihit-turns-a-windows-pc-into-a-16-pad-live-midi-drum-instrument/",
+   "source": "Synthtopia",
+   "summary": "SOUNDSLANKA's MIDIHIT turns a Windows PC and MIDI controller into a 16-pad live drum instrument, with kit building, mixing tools and an optional four-Octapad mode.… Read More MIDIHIT Turns A Windows PC Into A 16-Pad Live MIDI Drum Instrument",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/midihit-app-main.jpg",
+   "ts": 1798314696,
+   "reason": "неизвестный разработчик софта",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "soundslanka midihit",
+    "title": "MIDIHIT: приложение для Windows, превращающее MIDI-пэды в 16-падовый перкуссионный инструмент",
+    "summary": "MIDIHIT от SOUNDSLANKA — автономное приложение для Windows 10/11, которое превращает Octapad, электронную ударную установку или другой MIDI-контроллер в 16-падовый инструмент для ударных и перкуссии. В нём есть слои velocity, round-robin, до 200 слотов для китов с четырьмя бесплатными, микшер с EQ, ревербератором и лимитером, плеер подложек и метроном. Бесплатная версия даёт доступ к падам 1–8, полная лицензия открывает все 16.",
+    "price": "Бесплатная загрузка, 14-дневная Full-пробная версия, Full-лицензия на год $6.99 (обычно $29.99)",
+    "importance": 2,
+    "hashtags": [
+     "софт",
+     "драмсэмплер",
+     "midi",
+     "перкуссия",
+     "windows"
+    ],
+    "reason": "неизвестный разработчик софта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798315684.0219278
+  },
+  "67ca53324b3736b6": {
+   "id": "67ca53324b3736b6",
+   "title": "Decomposer Sitala 3 Adds Velocity Layers, Round Robins & Seven Acoustic Kits",
+   "url": "https://www.synthtopia.com/content/2026/12/26/decomposer-sitala-3-adds-velocity-layers-round-robins-acoustic-kits/",
+   "source": "Synthtopia",
+   "summary": "Decomposer has released Sitala 3, a major update to its 16-pad drum sampler that adds velocity layers, round-robin samples, seven acoustic kits, a new Dirt control and expanded REAPER integration.… Read More Decomposer Sitala 3 Adds Velocity Layers, Round Robins & Seven Acoustic Kits",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/sitala-drum-sampler.png",
+   "ts": 1798314695,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "decomposer sitala 3",
+    "title": "Sitala 3: слои по велосити, round robin и семь акустических наборов",
+    "summary": "Decomposer выпустила Sitala 3, крупное обновление 16-падового драм-сэмплера. Каждый пэд теперь может содержать до четырёх слоёв по велосити, в каждом из которых до четырёх альтернативных семплов, а round robin чередует дубли одного удара. Добавлены семь фабричных кит-наборов, контроль Dirt с овердрайвом, дисторшном, биткрашем и вейвфолдингом, а также интеграция с REAPER и поддержка Linux.",
+    "price": "$25; обновление с Sitala 2 — $15, бесплатно для покупателей Sitala 2 за последний год",
+    "importance": 3,
+    "hashtags": [
+     "сэмплер",
+     "драмсэмплер",
+     "vst",
+     "reaper",
+     "ударные"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798315684.0220175
   }
  },
  "stats": {
   "2026-12-26": {
-   "usd": 0.02422,
-   "calls": 35,
+   "usd": 0.025892,
+   "calls": 37,
    "posts": 4
   }
  },
