@@ -168,6 +168,22 @@ keywords:
   - earthquaker
   - death by audio
   - old blood noise
+  # DJ-оборудование (эксперимент: интересное для лайва ИИ публикует, остальное — в отчёт)
+  - dj
+  - dj mixer
+  - dj controller
+  - turntable
+  - cdj
+  - rotary mixer
+  - allen & heath xone
+  - xone
+  - pioneer dj
+  - alphatheta
+  - rane
+  - model 1
+  - mastersounds
+  - djm
+  - rmx
   # MIDI-клавиатуры и контроллеры
   - midi keyboard
   - midi controller
@@ -247,13 +263,6 @@ keywords:
 
 # Слова, при которых запись отбрасывается сразу (продажа б/у, оффтоп)
 blocklist:
-  - "dj controller"
-  - "dj mixer"
-  - "turntable"
-  - "cdj"
-  - "serato"
-  - "rekordbox"
-  - "traktor"
   - "for sale"
   - "on ebay"
   - "reverb.com listing"
