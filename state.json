@@ -377,7 +377,21 @@
   "946b15e15279370c": 1798291612.9460495,
   "7712f2d0f07ef399": 1798294221.6213634,
   "cbcb99075d54c14e": 1798294221.6213634,
-  "a0e30546bff545f5": 1798302133.742001
+  "a0e30546bff545f5": 1798302133.742001,
+  "b2dd35e2fd2a0f6c": 1798303938.218153,
+  "75cfd64f031da213": 1798303938.218153,
+  "356f315b096e17c0": 1798303938.218153,
+  "5d091e9d74afce6b": 1798303938.218153,
+  "4efadf96c83cb61d": 1798303938.218153,
+  "35b608a1b997af27": 1798303938.218153,
+  "ee40c909509fa9e4": 1798303938.218153,
+  "f620a0135af50163": 1798303938.218153,
+  "b5689203bd479e1d": 1798303938.218153,
+  "ff3dee99d909a5a3": 1798303938.218153,
+  "a3f3f685add11fc0": 1798303938.218153,
+  "9e3056436c04f739": 1798303938.218153,
+  "89aa0472c861be7d": 1798303938.218153,
+  "bd63f80d227f6de6": 1798303938.218153
  },
  "recent": [
   {
@@ -414,9 +428,38 @@
    "key": "rave generation mod-3",
    "title": "rave generation mod 3 recreates tb 303 expanded acid synth features",
    "ts": 1798291657.2412674
+  },
+  {
+   "key": "liquid sky d-vices sonic weather machine",
+   "title": "sonic weather machine turns any audio into evolving ambient soundscapes",
+   "ts": 1798304000.902812
+  },
+  {
+   "key": "behringer pro-vs mini",
+   "title": "behringer pro vs mini 3 0 supercharges it 4op fm effects more",
+   "ts": 1798304005.4438536
+  },
+  {
+   "key": "aly james lab elastic bender",
+   "title": "aly james lab elastic bender v3 0 vintage pitch shifting bf 2 flanger emulation rubber tone effect",
+   "ts": 1798304010.0260296
+  },
+  {
+   "key": "korg opsix altered",
+   "title": "korg opsix altered fm digital keyboard synthesizer",
+   "ts": 1798304014.8938015
   }
  ],
- "deals": [],
+ "deals": [
+  {
+   "id": "4efadf96c83cb61d",
+   "title": "Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
+   "url": "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/",
+   "source": "Bedroom Producers Blog",
+   "summary": "Back in March, you could get Excite Audio’s Bloom Ensemble Strings Lite for a dollar at Plugin Boutique. This Christmas, you can get the $29 orchestral strings plugin for free with the coupon code XMAS26. If you claimed it during the $1 deal, it’s already in your Plugin Boutique account. You could also pick a [...] View post: Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
+   "ts": 1798280350
+  }
+ ],
  "last_digest": "2026-12-26",
  "sources": [
   "Bedroom Producers Blog",
@@ -435,7 +478,7 @@
  ],
  "soft_day": {
   "date": "2026-12-26",
-  "count": 2
+  "count": 4
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
@@ -469,13 +512,198 @@
    "reported": true,
    "approved": false,
    "at": 1798294249.872107
+  },
+  "35b608a1b997af27": {
+   "id": "35b608a1b997af27",
+   "title": "Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+   "url": "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/",
+   "source": "Bedroom Producers Blog",
+   "summary": "Early 90s Ambient Techno gives you 47 synth loops and 17 pad loops to chop, layer, mangle, or do whatever you like with. Loopmasters is giving away the £29.95 sample pack until January 3, 2027, at 11:59 p.m. PST. Thank you, Brian, for sharing this one with the BPB community in our Deals & Freebies [...] View post: Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+   "image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/Loopmasters-Early-90s-Ambient-Techno.jpg",
+   "ts": 1798282395,
+   "reason": "сэмплпак, не инструмент и не эффект",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "loopmasters early 90s ambient techno",
+    "title": "Loopmasters: бесплатный сэмплпак Early 90s Ambient Techno с TB-303 и Juno-60",
+    "summary": "Loopmasters раздаёт бесплатно сэмплпак Early 90s Ambient Techno, в котором 47 синт-лупов и 17 пэд-лупов для нарезки, наслоения и обработки. По тексту в названии упоминаются TB-303 и Juno-60. Раздача действует до 3 января 2027 года, 23:59 по PST.",
+    "price": "бесплатно до 3 января 2027, 23:59 PST (обычная цена £29.95)",
+    "importance": 2,
+    "hashtags": [
+     "сэмплы",
+     "бесплатно",
+     "ambientechno",
+     "tb303",
+     "juno60"
+    ],
+    "reason": "сэмплпак, не инструмент и не эффект"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798303962.0106304
+  },
+  "ff3dee99d909a5a3": {
+   "id": "ff3dee99d909a5a3",
+   "title": "Classic Korg MonoPoly with Tubbutec / Midi Upgrade AWESOME!!!",
+   "url": "https://www.matrixsynth.com/2026/12/classic-korg-monopoly-with-tubbutec.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Seventy Three Records Music via this eBay listing \"This synth is in GREAT condition... No dead keys, no battery leakage, no dead voices. The tubbutec ModyPoly MIDI I/O mod was installed which adds midi functionality plus a LOT more. Full details at the tubbutec website. If you are unaware of the mod, please go check it out, it really takes this legendary synth to a whole new",
+   "image": "https://img.youtube.com/vi/noRMuZtmSJM/default.jpg",
+   "ts": 1798302520,
+   "reason": "видео-демо старого синта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "korg monopoly",
+    "title": "Korg MonoPoly с модом tubbutec ModyPoly MIDI I/O: видео с eBay",
+    "summary": "Видеодемо винтажного Korg MonoPoly, который продаётся на eBay в состоянии «GREAT condition». В синтезаторе установлена модификация tubbutec ModyPoly, добавляющая MIDI I/O и ряд других функций. Текст описывает только объявление о продаже, новых продуктов в нём нет.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "korg",
+     "midi",
+     "винтаж",
+     "модификация"
+    ],
+    "reason": "видео-демо старого синта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798303983.44713
+  },
+  "a3f3f685add11fc0": {
+   "id": "a3f3f685add11fc0",
+   "title": "Genki Instruments Katla & Friends | Winterdagen & The Yes Please",
+   "url": "https://www.matrixsynth.com/2026/12/genki-instruments-katla-friends.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Winterdagen \"Happy Holidays! My friend Rob (aka The Yes Please) and I have a tradition of getting together around Christmastime to write a piece of music, and this year we wrote two! For this first one, we invited two friends to join us in playing it, and we're so happy with how it turned out! The piece is built around some chords on the Genki Instruments Katla synthesizer, which",
+   "image": "https://img.youtube.com/vi/KgSIOjBOeeg/default.jpg",
+   "ts": 1798302938,
+   "reason": "видео-демо давно продающегося синта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "genki instruments katla",
+    "title": "Genki Instruments Katla: музыкальное видео Winterdagen и The Yes Please",
+    "summary": "Winterdagen и The Yes Please записали праздничную композицию, построенную на аккордах синтезатора Genki Instruments Katla. В исполнении участвуют ещё два приглашённых музыканта. Текст новости не содержит анонса самого инструмента.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "genkiinstruments",
+     "katla",
+     "видео"
+    ],
+    "reason": "видео-демо давно продающегося синта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798303987.4450605
+  },
+  "9e3056436c04f739": {
+   "id": "9e3056436c04f739",
+   "title": "Mateo Mena Builds Handmade Electronic Instruments That Blend Synthesis And Craft",
+   "url": "https://www.synthtopia.com/content/2026/12/26/mateo-mena-builds-handmade-electronic-instruments-that-blend-synthesis-and-craft/",
+   "source": "Synthtopia",
+   "summary": "Spanish sound artist Mateo Mena builds handmade electronic instruments that merge analog synthesis, traditional craft and natural phenomena, from modular Hypercubes to radio astronomy-inspired sound sculptures.… Read More Mateo Mena Builds Handmade Electronic Instruments That Blend Synthesis And Craft",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/mateo-mena-instrument.jpg",
+   "ts": 1798303156,
+   "reason": "авторские арт-инструменты без продажи",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "mateo mena hypercubes",
+    "title": "Mateo Mena: авторские рукотворные инструменты Hypercubes, Medusa и Triune",
+    "summary": "Испанский звуковой художник Мateo Mena создаёт рукотворные электронные инструменты, которые соединяют аналоговые схемы с ручной работой. Среди них модульный синтезатор Hypercubes из прозрачных соединяемых кубов, деревянный Medusa с латунным сенсорным интерфейсом и Serinette на основе старинной музыкальной шкатулки. В тексте говорится о выставках, мейкер-фейрах и наградах, но не указаны цены, продажа или доступность инструментов.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "модульный",
+     "авторскийинструмент",
+     "арт",
+     "самоделка"
+    ],
+    "reason": "авторские арт-инструменты без продажи"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798303990.890865
+  },
+  "89aa0472c861be7d": {
+   "id": "89aa0472c861be7d",
+   "title": "Dreadbox Alecto - 2 voice Drum Synth - SonicLAB Review",
+   "url": "https://www.matrixsynth.com/2026/12/dreadbox-alecto-2-voice-drum-synth.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by sonicstate \"We're looking at the ‪@Dreadbox-synths‬ Alecto a two-voice analog percussion synthesizer, here in its desktop form. It also comes as a solderless DIY kit, runs from USB power, and can be racked in Eurorack. Alecto is based around two identical voices with a patch bay, a common LFO, and a trigger sequencer using tempo-based divisions. Each voice moves from square",
+   "image": "https://img.youtube.com/vi/Gm7JlE-qlAc/default.jpg",
+   "ts": 1798303318,
+   "reason": "видео-демо давно продающегося синта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "dreadbox alecto",
+    "title": "Dreadbox Alecto: двухголосый аналоговый перкуссионный синтезатор, обзор SonicLAB",
+    "summary": "Видеообзор аналогового перкуссионного синтезатора Dreadbox Alecto с двумя идентичными голосами, патч-беем, общим LFO и трек-секвенсором с делениями по темпу. Устройство выпускается в настольном исполнении, также доступно как набор для самостоятельной сборки без пайки, питается от USB и может быть установлено в Eurorack.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "драммашина",
+     "eurorack",
+     "аналог",
+     "перкуссия"
+    ],
+    "reason": "видео-демо давно продающегося синта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798303995.3602908
+  },
+  "b5689203bd479e1d": {
+   "id": "b5689203bd479e1d",
+   "title": "HoRNet RhyGenerator One MK2 Released - Free MIDI Rhythm Generator",
+   "url": "https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70824",
+   "source": "KVR Audio (free)",
+   "summary": "HoRNet Plugins has released RhyGenerator One MK2 , a permanently free MIDI rhythm generator and sequencer. Set the number of steps and hits to create an evenly distributed Euclidean pattern, shift the cycle while keeping its spacing, or edit individual steps and accents in Custom mode. Choose Note, Controller/CC, Arpeggio Up, Arpeggio Down or Chord output. The plug-in creates one MIDI sequence on channel 1 and follows the host transport. Arpeggio and Chord modes use incoming MIDI notes. The standalone app includes Play, BPM and named preset controls. Version 2.0.0 supports macOS 10.15 and late",
+   "image": "https://static.kvraudio.com/i/b/hornet-rhygenerator-one-mk2.png",
+   "ts": 1798297200,
+   "reason": "софт, лимит постов",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "free",
+    "category": "software",
+    "product_key": "hornet rhygenerator one mk2",
+    "title": "HoRNet RhyGenerator One MK2 — бесплатный MIDI-генератор ритмов",
+    "summary": "HoRNet Plugins выпустила RhyGenerator One MK2, бесплатный MIDI-генератор ритмов и секвенсор. Можно задать шаги и удары для равномерного евклидова паттерна, сдвигать цикл или редактировать отдельные шаги и акценты в режиме Custom. Доступны выходы Note, Controller/CC, Arpeggio Up, Arpeggio Down и Chord, плагин следует за транспортом хоста. Версия 2.0.0 работает в VST3, AAX и AU.",
+    "price": "бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "midi",
+     "секвенсор",
+     "бесплатно",
+     "vst",
+     "евклидов ритм"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798304000.1939995
   }
  },
  "stats": {
   "2026-12-26": {
-   "usd": 0.008219,
-   "calls": 12,
-   "posts": 0
+   "usd": 0.016401,
+   "calls": 24,
+   "posts": 4
   }
  },
  "last_stats": "2026-12-26"
