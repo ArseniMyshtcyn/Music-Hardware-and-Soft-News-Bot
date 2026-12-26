@@ -215,6 +215,18 @@ keywords:
   - motu
   - prism sound
   - lynx
+  - steinberg
+  - presonus
+  - tascam
+  - metric halo
+  - merging technologies
+  - ferrofish
+  - mackie
+  - solid state logic
+  - arturia audiofuse
+  - minifuse
+  - thunderbolt
+  - usb-c audio
 
 # Слова, при которых запись отбрасывается сразу (продажа б/у, оффтоп)
 blocklist:
