@@ -367,7 +367,10 @@
   "c9f928476f3339f8": 1798279017.9190679,
   "ec36f340b6ddd7e2": 1798279017.9190679,
   "9358c75cbd116f0a": 1798279017.9190679,
-  "e860fd595e3d04b2": 1798279017.9190679
+  "e860fd595e3d04b2": 1798279017.9190679,
+  "428f52ec134cdfdd": 1798284807.723126,
+  "e26dff56115d0e80": 1798284807.723126,
+  "d2e434407deebdb7": 1798284807.723126
  },
  "recent": [
   {
@@ -394,6 +397,11 @@
    "key": "behringer mutator",
    "title": "behringer mutator dual analog filter to preorder",
    "ts": 1798279063.112441
+  },
+  {
+   "key": "grosserd steckfeld",
+   "title": "steckfeld modular synth you patch cables on handheld trimui brick rg40xx h",
+   "ts": 1798284845.539209
   }
  ],
  "deals": [],
@@ -412,5 +420,9 @@
   "Sound On Sound",
   "Synth Anatomy",
   "Synthtopia"
- ]
+ ],
+ "soft_day": {
+  "date": "2026-12-26",
+  "count": 1
+ }
 }
