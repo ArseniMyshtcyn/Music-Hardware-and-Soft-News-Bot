@@ -391,7 +391,18 @@
   "a3f3f685add11fc0": 1798303938.218153,
   "9e3056436c04f739": 1798303938.218153,
   "89aa0472c861be7d": 1798303938.218153,
-  "bd63f80d227f6de6": 1798303938.218153
+  "bd63f80d227f6de6": 1798303938.218153,
+  "5eee808ea7596e25": 1798312922.3978171,
+  "3f644ebd2ae3387d": 1798312922.3978171,
+  "36b02636c0a42434": 1798312922.3978171,
+  "7cd5b05e51163c96": 1798312922.3978171,
+  "66af376b2dc329ef": 1798312922.3978171,
+  "2479717632a088c5": 1798312922.3978171,
+  "d460f0b4bc6eba3d": 1798312922.3978171,
+  "f5e3ca8f3bd7531f": 1798312922.3978171,
+  "b26d23ef8325e5bb": 1798312922.3978171,
+  "017e0d4c8f3d3e2d": 1798312922.3978171,
+  "6e1f57ce2552d514": 1798312922.3978171
  },
  "recent": [
   {
@@ -697,12 +708,316 @@
    "reported": true,
    "approved": false,
    "at": 1798304000.1939995
+  },
+  "36b02636c0a42434": {
+   "id": "36b02636c0a42434",
+   "title": "Making Sound Machines Plinky+ Polyphonic Touch Synthesizer",
+   "url": "https://www.matrixsynth.com/2026/12/making-sound-machines-plinky-polyphonic.html",
+   "source": "MATRIXSYNTH",
+   "summary": "via this listing Additional Perfect Circuit listings",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNZMSLAEROPLfbWYFfybwuYDs3lfmJWGumRIUsuHoF3Ic4bduylYtwCfYdvYP8BuXHFDvNaowgU7O6_el_OcoxGhDJv1_HWjdjcxb3GtP_BH78bhCF0PSGB-4cnjTvXQM4pY_dioGKYAu1VScNgUj_mgn8F-pvcwdRrCvkdcXmC_GamqMpCrd4/s72-c/1.webp",
+   "ts": 1798304044,
+   "reason": "нет содержания",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "hardware",
+    "product_key": "making sound machines plinky+",
+    "title": "Making Sound Machines Plinky+ — полифонический сенсорный синтезатор",
+    "summary": "Making Sound Machines представила Plinky+, полифонический сенсорный синтезатор. Управление устройством построено на касании.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "полифонический",
+     "сенсорный",
+     "plinky"
+    ],
+    "reason": "нет содержания"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312945.3147683
+  },
+  "7cd5b05e51163c96": {
+   "id": "7cd5b05e51163c96",
+   "title": "Moffenzeef Stargazer Digital Drone Synthesizer (Red)",
+   "url": "https://www.matrixsynth.com/2026/12/moffenzeef-stargazer-digital-drone.html",
+   "source": "MATRIXSYNTH",
+   "summary": "via this listing Additional Perfect Circuit listings",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN02a1wk3S7sO7xnzGjO61j_dmcqqMxaWRp51UG_MCXw924g9kKZhnJZ1HKsBIEgDUqRJypIjMr1f2Dtnfg9qcs978HUzMhGQH9FbGwK-cC6-wZEZPxpiedltpt3XMZ8bV9FbjypwFl1-zZxLvvVXMxJn4cvpLxjUBw6YHYBXHSE6GMCCmzsbK/s72-c/1.jpg",
+   "ts": 1798304195,
+   "reason": "нет содержания",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "moffenzeef stargazer",
+    "title": "Moffenzeef Stargazer — цифровой дрон-синтезатор (красная версия)",
+    "summary": "Moffenzeef Stargazer — цифровой дрон-синтезатор, в данном случае в красном исполнении. Речь о доступном для покупки устройстве.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "дронсинтезатор",
+     "цифровой"
+    ],
+    "reason": "нет содержания"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312949.1847055
+  },
+  "66af376b2dc329ef": {
+   "id": "66af376b2dc329ef",
+   "title": "Moog Messenger Monophonic Analog Keyboard Synthesizer",
+   "url": "https://www.matrixsynth.com/2026/12/moog-messenger-monophonic-analog.html",
+   "source": "MATRIXSYNTH",
+   "summary": "via this listing Additional Perfect Circuit listings",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSKquzjweXecyZlbGTmpCtewJzlxPuUz3TFhxtK0e8kIeliKhO0LNM5iywDBDk1irsi2S_1XrpFoXPLq_R-TX3y1ib6kol2o6ojRYnXMtD7ZqvmeACTRpjA-EdqtAxkd1HGZqj3LJt2DXl9ItSXgKK6Nklkc8NjEsTkf8n7thfE_dWVlpmlNO5/s72-c/1.jpg",
+   "ts": 1798304310,
+   "reason": "нет содержания",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "hardware",
+    "product_key": "moog messenger",
+    "title": "Moog Messenger — монофонический аналоговый клавишный синтезатор",
+    "summary": "Moog Messenger — монофонический аналоговый клавишный синтезатор от Moog. Подробностей о функциях и новинке в источнике нет, поэтому публикация не рекомендуется.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "моносинтезатор",
+     "аналог",
+     "moog"
+    ],
+    "reason": "нет содержания"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312954.170916
+  },
+  "2479717632a088c5": {
+   "id": "2479717632a088c5",
+   "title": "My Favourite 2026 Highlights in the World of Synths",
+   "url": "https://www.gearnews.com/my-2026-highlights-in-the-world-of-synths/",
+   "source": "Gearnews",
+   "summary": "As 2026 draws to a close, I take a look back at my highlights of the year in the world of synths! How on earth can we be at the end of 2026 already? I mean, it was just last week that we were soaking up one of the hottest summers ever, right? Weren’t we just at Superbooth? Didn’t I just unbox my ASM Leviasynth? I swear time moves faster the older you get. Well, let’s take a look back at some of the things that brought me great joy over the last 12 months. My Highlights of 2026 ASM Leviasynth Arturia MiniFreak 49 Keysolutions Sounds Traveler The Explosion of Vibe Coding and the FM-1 Akai MPC Sa",
+   "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/bestof2026.jpg",
+   "ts": 1798304400,
+   "reason": "статья-подборка, не анонс",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "arturia minifreak 49",
+    "title": "Итоги 2026 года: ASM Leviasynth, Arturia MiniFreak 49 и Keysolutions Traveler",
+    "summary": "Ретроспективная подборка автора о лучших синтезаторах 2026 года. Среди них ASM Leviasynth с цифровым алгоритмическим синтезом, аналоговым фильтром и сенсорным экраном, Arturia MiniFreak 49 с полноразмерной клавиатурой и сенсорной матрицей, а также Traveler от Keysolutions Sounds, вдохновлённый Moog Voyager, с несколькими осцилляторами и регулярными обновлениями.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "итоги года",
+     "arturia",
+     "asm",
+     "leviasynth"
+    ],
+    "reason": "статья-подборка, не анонс"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312959.731506
+  },
+  "d460f0b4bc6eba3d": {
+   "id": "d460f0b4bc6eba3d",
+   "title": "Moog Grandmother Semi-Modular Analog Keyboard Synthesizer",
+   "url": "https://www.matrixsynth.com/2026/12/moog-grandmother-semi-modular-analog.html",
+   "source": "MATRIXSYNTH",
+   "summary": "via this listing Additional Perfect Circuit listings",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwlfdqUQDVBHL-egoyMAuK2DbkEiEoVvX1FfNDBoEw2MBso8Iec9eMW5gyne1rcFXEKXDWxYUL2D91OhgaA3COtJge6yk6ybzgNjzWka-Weq0Tqmcbs5hcgw8mzQkhJJEchtfA_KK8GQJTWjPG58EuUhSGrFMgFpXaD6YfFlfIPe92AYVOtf_/s72-c/1.jpg",
+   "ts": 1798304414,
+   "reason": "нет содержания",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "moog grandmother",
+    "title": "Moog Grandmother — полумодульный аналоговый клавишный синтезатор",
+    "summary": "Moog Grandmother — полумодульный аналоговый клавишный синтезатор. Новость содержит только ссылку на карточку товара у дилера.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "полумодульный",
+     "аналог",
+     "moog"
+    ],
+    "reason": "нет содержания"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312963.7526882
+  },
+  "f5e3ca8f3bd7531f": {
+   "id": "f5e3ca8f3bd7531f",
+   "title": "L/RRY - Stereo-Field Morphing Synthesizer for the FM-1",
+   "url": "https://www.matrixsynth.com/2026/12/lrry-stereo-field-morphing-synthesizer.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by e y l v y You can find the M-VAVE FM-1 on Amazon. https://oscillr.github.io/LRRY/",
+   "image": "https://img.youtube.com/vi/punW0hfazUs/default.jpg",
+   "ts": 1798304466,
+   "reason": "нет содержания",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "oscillr l/rry",
+    "title": "L/RRY: стерео-морфинг синтезатор для M-VAVE FM-1",
+    "summary": "L/RRY описан как стерео-синтезатор с морфингом стереополя для контроллера M-VAVE FM-1. Разработчик публикует проект на GitHub-странице oscillr. Информация о функциях ограничена заголовком и ссылкой.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "миди-контроллер",
+     "vst",
+     "морфинг"
+    ],
+    "reason": "нет содержания"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312968.7085097
+  },
+  "b26d23ef8325e5bb": {
+   "id": "b26d23ef8325e5bb",
+   "title": "GeMa for M-VAVE FM-1 | Amen palette – evolving every 4 bars",
+   "url": "https://www.matrixsynth.com/2026/12/gema-for-m-vave-fm-1-amen-palette.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by VNY2X You can find the M-VAVE FM-1 on Amazon. \"GeMa turns the M-VAVE FM-1 into a hands-on generative groovebox that evolves while you play. This is the Amen palette at 164 BPM, evolving every four bars, recorded from the GeMa emulator. Buy GeMa on Ko-fi: https://ko-fi.com/s/c168467635 Firmware: https://gema.vny2x.com/download/ Free browser demo: https://gema.vny2x.com/ User",
+   "image": "https://img.youtube.com/vi/dIRK1M1wv28/default.jpg",
+   "ts": 1798304716,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "vny2x gema m-vave fm-1",
+    "title": "GeMa для M-VAVE FM-1: генеративный грувбокс с эволюцией паттернов",
+    "summary": "GeMa превращает MIDI-контроллер M-VAVE FM-1 в генеративный грувбокс, который меняется во время игры. В демо показана палитра Amen при 164 BPM с эволюцией каждые четыре такта. Продукт продаётся через Ko-fi, доступны прошивка и браузерная демоверсия.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "грувбокс",
+     "генеративный",
+     "midi",
+     "m-vave",
+     "прошивка"
+    ],
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312973.558911
+  },
+  "017e0d4c8f3d3e2d": {
+   "id": "017e0d4c8f3d3e2d",
+   "title": "Android App Adds Scene-Linked LFOs And Recording Tools To Roland TR-1000 Drum Machine",
+   "url": "https://www.synthtopia.com/content/2026/12/26/android-app-adds-scene-linked-lfos-and-recording-tools-to-roland-tr-1000-drum-machine/",
+   "source": "Synthtopia",
+   "summary": "Senju is an independent Android app for Roland’s TR-1000 that adds scene-linked LFOs, scene morphing, waveform analysis and high-resolution recording with a 10-minute rollback buffer.… Read More Android App Adds Scene-Linked LFOs And Recording Tools To Roland TR-1000 Drum Machine",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2025/10/Roland-TR-1000-drum-machine.jpg",
+   "ts": 1798305720,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "senju audio senju",
+    "title": "Senju: Android-приложение для Roland TR-1000 с LFO по сценам и записью 32-bit/96kHz",
+    "summary": "Senju Audio выпустила Senju, независимое Android-приложение для расширения возможностей Roland TR-1000. Оно добавляет LFO, привязанные к сценам, расширенный морфинг сцен, анализ формы волны и спектра, а также запись без потерь в 32-bit/96kHz. Буфер отката на 10 минут позволяет восстановить недавно сыгранный фрагмент. Подключается по USB, распространяется как подписанный APK с сайта разработчика, цена $49 с возможностью возврата в течение 14 дней.",
+    "price": "$49, разовая покупка",
+    "importance": 2,
+    "hashtags": [
+     "драммашина",
+     "android",
+     "roland",
+     "приложение",
+     "tr1000"
+    ],
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312977.733992
+  },
+  "3f644ebd2ae3387d": {
+   "id": "3f644ebd2ae3387d",
+   "title": "FreQtik introduces Tape Stop — Tape Effect with Sidechain and Drift Motor for Windows",
+   "url": "https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081",
+   "source": "KVR Audio",
+   "summary": "FreQtik has released Tape Stop , a free VST3 effect combining classic tape slowdowns with integrated sidechain control, editable rhythmic patterns and a continuous drift motor. Use incoming audio to dynamically control tape speed and pitch, turning traditional tape-stop effects into audio-reactive slowdowns, rhythmic movements and experimental transitions. Key Features : Sidechain : Drive tape-speed movements using incoming audio through level-following or transient-triggered behavior, with adjustable movement and return curves. Manual Stop : Create classic tape-stop effects with adjustable sl",
+   "image": "https://static.kvraudio.com/i/b/freqtiktapestopui.1795436329.png",
+   "ts": 1798290110,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "free",
+    "category": "software",
+    "product_key": "freqtik tape stop",
+    "title": "FreQtik Tape Stop — бесплатный VST3-эффект остановки ленты с сайдчейном",
+    "summary": "Tape Stop v1.6.1 — бесплатный VST3-эффект для Windows 10/11 (64-бит), который сочетает классические замедления магнитофонной ленты с сайдчейном, редактируемыми ритмичными паттернами и постоянным дрейф-мотором. Скорость и высоту можно менять по входящему сигналу, по уровню или по транзиентам. Подходит для ударных, синтезаторов, вокала и сведённых миксов. Установщик, аккаунт и активация не требуются.",
+    "price": "бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "плагин",
+     "vst",
+     "бесплатно",
+     "эффект",
+     "tapestop"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312982.870575
+  },
+  "6e1f57ce2552d514": {
+   "id": "6e1f57ce2552d514",
+   "title": "Lumbeat iKeys Brings An Improvising Keyboard Player To iPad, Macs",
+   "url": "https://www.synthtopia.com/content/2026/12/26/lumbeat-ikeys-brings-an-improvising-keyboard-player-to-ipad-macs/",
+   "source": "Synthtopia",
+   "summary": "Lumbeat iKeys improvises piano, organ and synth parts around chord progressions, with live MIDI input, AUv3 support, song arranging tools and integration with Lumbeat’s drum and bass apps.… Read More Lumbeat iKeys Brings An Improvising Keyboard Player To iPad, Macs",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/ikeys-ipad-keyboard.png",
+   "ts": 1798308115,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "lumbeat ikeys",
+    "title": "Lumbeat iKeys: импровизирующий клавишник для iPad и Mac",
+    "summary": "iKeys — приложение для iPad (работает и на Mac с чипами Apple silicon) с виртуальным клавишником, который импровизирует партии фортепиано, электропиано, органа, ударных тембров и синтезатора по заданной последовательности аккордов. Новая версия партии генерируется при каждом запуске воспроизведения. Есть управление вариативностью (JAM) и интенсивностью (INTENSITY), режим песни, восемь Live Pads и два AUv3-плагина, включая MIDI-версию для отправки партии в другой инструмент.",
+    "price": "бесплатная загрузка в App Store, 7-дневный пробный период, полная версия открывается встроенной покупкой",
+    "importance": 3,
+    "hashtags": [
+     "ipad",
+     "автоаккомпанемент",
+     "auv3",
+     "midi",
+     "виртуальныйклавишник"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798312982.8706224
   }
  },
  "stats": {
   "2026-12-26": {
-   "usd": 0.016401,
-   "calls": 24,
+   "usd": 0.02422,
+   "calls": 35,
    "posts": 4
   }
  },
