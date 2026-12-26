@@ -888,7 +888,7 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
 
         state["seen"][item["id"]] = now
         if not a.get("relevant"):
-            log.info("Не по теме: %s", item["title"])
+            log.info("Не по теме [%s]: %s", item["source"], item["title"])
             if not test:
                 remember_rejected(state, item, a, a.get("reason") or "не по теме",
                                   og_image or item["image"])
@@ -945,7 +945,7 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
             if (item, a, image, key) in chosen_soft:
                 soft_today += 1
                 state["soft_day"] = {"date": today, "count": soft_today}
-            log.info("Опубликовано: %s", a["title"])
+            log.info("Опубликовано [%s]: %s", item["source"], a["title"])
             save_state(state)
             time.sleep(0 if dry_run else POST_DELAY_SEC)
 
