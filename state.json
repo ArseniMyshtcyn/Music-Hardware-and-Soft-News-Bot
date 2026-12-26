@@ -374,7 +374,9 @@
   "7565c069dbe5e2ae": 1798291612.9460495,
   "cfd3368bc7b6dbfa": 1798291612.9460495,
   "1c232631caf28f2b": 1798291612.9460495,
-  "946b15e15279370c": 1798291612.9460495
+  "946b15e15279370c": 1798291612.9460495,
+  "7712f2d0f07ef399": 1798294221.6213634,
+  "cbcb99075d54c14e": 1798294221.6213634
  },
  "recent": [
   {
@@ -435,5 +437,45 @@
   "count": 2
  },
  "tg_offset": 929627172,
- "admin_chat": 344333742
+ "admin_chat": 344333742,
+ "rejected": {
+  "cbcb99075d54c14e": {
+   "id": "cbcb99075d54c14e",
+   "title": "EXVOTO Seeks Community Support To Bring Its First Eurorack Module, Écorché, Into Production",
+   "url": "https://www.synthtopia.com/content/2026/12/26/exvoto-seeks-community-support-to-bring-its-first-eurorack-module-ecorche-into-production/",
+   "source": "Synthtopia",
+   "summary": "Independent Eurorack project EXVOTO is gauging interest in Écorché, its first planned module, with a free waiting list that will help determine whether production can move forward.… Read More EXVOTO Seeks Community Support To Bring Its First Eurorack Module, Écorché, Into Production",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/exvoto-ecorche.jpg",
+   "ts": 1798290794,
+   "reason": "неизвестный производитель, первый продукт",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "exvoto ecorche",
+    "title": "EXVOTO Écorché: лист ожидания для первого eurorack-модуля независимого проекта",
+    "summary": "Независимый eurorack-проект EXVOTO, который ведёт один человек, собирает лист ожидания для своего первого модуля Écorché. Запись бесплатна и ни к чему не обязывает, она нужна, чтобы оценить спрос перед первым тиражом. Без достаточной поддержки первая партия может не состояться, а другие модули в разработке могут остаться нереализованными.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "eurorack",
+     "модульныйсинтезатор",
+     "инди",
+     "листожидания"
+    ],
+    "reason": "неизвестный производитель, первый продукт"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798294249.872107
+  }
+ },
+ "stats": {
+  "2026-12-26": {
+   "usd": 0.003489,
+   "calls": 5,
+   "posts": 0
+  }
+ },
+ "last_stats": "2026-12-26"
 }
