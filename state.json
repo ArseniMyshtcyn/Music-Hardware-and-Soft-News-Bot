@@ -415,7 +415,10 @@
   "04f4ba01ca698be0": 1798356139.78784,
   "0ad412f660121a89": 1798356139.78784,
   "6e51820129d17f5a": 1798366935.9254966,
-  "4cfa4e7cc1696b08": 1798366935.9254966
+  "4cfa4e7cc1696b08": 1798366935.9254966,
+  "ff0c829044f7beb3": 1798377734.143162,
+  "84ffe34b250ae7e0": 1798377734.143162,
+  "f7bef6ee5ebd6a4c": 1798377734.143162
  },
  "recent": [
   {
@@ -477,6 +480,16 @@
    "key": "michigan synth works msw-808",
    "title": "msw 808 diy drum machine",
    "ts": 1798356160.4476602
+  },
+  {
+   "key": "faderfox christa",
+   "title": "faderfox christa fully customizable 82 knob midi controller",
+   "ts": 1798377757.2970233
+  },
+  {
+   "key": "surge synth team ob-xf",
+   "title": "surge synth team ob xf free open source ob x emulation mpe 1 1",
+   "ts": 1798377761.5323784
   }
  ],
  "deals": [],
@@ -497,8 +510,8 @@
   "Synthtopia"
  ],
  "soft_day": {
-  "date": "2026-12-26",
-  "count": 4
+  "date": "2026-12-27",
+  "count": 1
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
@@ -1246,9 +1259,9 @@
    "posts": 4
   },
   "2026-12-27": {
-   "usd": 0.003076,
-   "calls": 5,
-   "posts": 1
+   "usd": 0.005339,
+   "calls": 8,
+   "posts": 3
   }
  },
  "last_stats": "2026-12-27"
