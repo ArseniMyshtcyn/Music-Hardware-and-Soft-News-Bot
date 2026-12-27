@@ -413,7 +413,9 @@
   "5d71d67288eefc5c": 1798334996.6767976,
   "06ed1c93262c6d77": 1798356139.78784,
   "04f4ba01ca698be0": 1798356139.78784,
-  "0ad412f660121a89": 1798356139.78784
+  "0ad412f660121a89": 1798356139.78784,
+  "6e51820129d17f5a": 1798366935.9254966,
+  "4cfa4e7cc1696b08": 1798366935.9254966
  },
  "recent": [
   {
@@ -1204,6 +1206,37 @@
    "reported": true,
    "approved": false,
    "at": 1798356159.5105531
+  },
+  "6e51820129d17f5a": {
+   "id": "6e51820129d17f5a",
+   "title": "IK Multimedia announce Parametric Tonex Tone Partner Collections",
+   "url": "https://www.soundonsound.com/news/ik-multimedia-announce-parametric-tonex-tone-partner-collections",
+   "source": "Sound On Sound",
+   "summary": "IK Multimedia have announced the launch of the first nine Tone Partner releases to embrace the company’s Parametric Tone Model technology.",
+   "image": "https://dt7v1i9vyp3mf.cloudfront.net/styles/thumbnail/s3/imagelibrary/i/ik_multimedia_0-CkeDuzJDdjO03Oz1JiRhMq7NyVQbPbyg.jpg",
+   "ts": 1798356600,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "ik multimedia tonex tone partner collections",
+    "title": "IK Multimedia Tonex: девять новых Parametric Tone Partner коллекций",
+    "summary": "IK Multimedia выпустила первые девять коллекций Tone Partner с технологией Parametric Tone Model для Tonex. Авторы пакетов: Amalgam Audio, Boutique Tones, Custom Guitar Tones, Jason Sadites и Tone Junkie. Нейросеть Tonex изучает, как взаимодействуют регуляторы оригинального усилителя, и позволяет менять их на захваченных моделях с предсказуемым звуковым откликом, а не только выбирать фиксированные пресеты.",
+    "price": "каждая коллекция продаётся отдельно, цены указаны на ToneNET",
+    "importance": 3,
+    "hashtags": [
+     "tonex",
+     "vst",
+     "моделирование",
+     "усилитель",
+     "ikmultimedia"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798366953.5554676
   }
  },
  "stats": {
@@ -1213,8 +1246,8 @@
    "posts": 4
   },
   "2026-12-27": {
-   "usd": 0.001469,
-   "calls": 3,
+   "usd": 0.003076,
+   "calls": 5,
    "posts": 1
   }
  },
