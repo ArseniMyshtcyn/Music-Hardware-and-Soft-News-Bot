@@ -443,7 +443,9 @@
   "f0143ad1d2b5ec20": 1798399328.2928586,
   "f2f9d6a007f410c3": 1798399328.2928586,
   "2e710971c7f1ae0e": 1798403988.4482124,
-  "aa40bca3b402851f": 1798403988.4482124
+  "aa40bca3b402851f": 1798403988.4482124,
+  "a30a11e090da1174": 1798410121.7732205,
+  "46b259cdc99f7ef7": 1798410121.7732205
  },
  "recent": [
   {
@@ -1490,6 +1492,37 @@
    "reported": true,
    "approved": false,
    "at": 1798399385.571759
+  },
+  "a30a11e090da1174": {
+   "id": "a30a11e090da1174",
+   "title": "o3Chords Is A DIY MIDI Controller For Chords, Strums And Arpeggios",
+   "url": "https://www.synthtopia.com/content/2026/12/27/o3chords-is-a-diy-midi-controller-for-chords-strums-and-arpeggios/",
+   "source": "Synthtopia",
+   "summary": "o3Chords is an ESP32-S3 DIY MIDI controller that turns single-key chord playing into expressive harmony, with 22 styles, strumming, arpeggios and joystick control for live music making.… Read More o3Chords Is A DIY MIDI Controller For Chords, Strums And Arpeggios",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/03chords.jpg",
+   "ts": 1798403521,
+   "reason": "DIY-проект без продажи",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "o3chords",
+    "title": "o3Chords: DIY MIDI-контроллер для аккордов, страмов и арпеджио",
+    "summary": "Открытый DIY-проект MIDI-контроллера на базе ESP32-S3, который запускает полные аккорды одной клавишей, а джойстик добавляет мелодические ноты или модуляцию. Движок аккордов включает 22 лада и жанровых настройки, от сальсы и боссановы до джаза и neo soul, а также режимы аккордов, страмов и арпеджио. Инструмент отправляет MIDI по USB или Bluetooth, исходники прошивки опубликованы на GitHub.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "midi",
+     "миди-контроллер",
+     "diy",
+     "аккорды",
+     "esp32"
+    ],
+    "reason": "DIY-проект без продажи"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798410134.4019177
   }
  },
  "stats": {
@@ -1499,10 +1532,60 @@
    "posts": 4
   },
   "2026-12-27": {
-   "usd": 0.018379,
-   "calls": 27,
+   "usd": 0.019625,
+   "calls": 29,
    "posts": 3
   }
  },
- "last_stats": "2026-12-27"
+ "last_stats": "2026-12-27",
+ "feed_cache": {
+  "Synthtopia": {
+   "etag": "W/\"0f787516270df429fed19f5410f2fe81\"",
+   "lm": "Sun, 27 Dec 2026 20:54:12 GMT"
+  },
+  "MATRIXSYNTH": {
+   "etag": "W/\"e2df7aa156a02ec6a5bcbd67694661c501282e8043fcb5a21562e99461b19e99\"",
+   "lm": "Sun, 27 Dec 2026 21:45:13 GMT"
+  },
+  "Gearnews": {
+   "etag": "W/\"e65b0045acd7fab1ac31b5880f6aa35c\"",
+   "lm": "Sun, 27 Dec 2026 17:00:03 GMT"
+  },
+  "CDM": {
+   "etag": "\"48c888443b8d7c47ae8f0e7576a769a0\"",
+   "lm": "Fri, 25 Dec 2026 23:07:02 GMT"
+  },
+  "MusicRadar": {
+   "etag": "",
+   "lm": ""
+  },
+  "Sound On Sound": {
+   "etag": "\"1798407345-0\"",
+   "lm": "Sun, 27 Dec 2026 21:35:45 GMT"
+  },
+  "Production Expert": {
+   "etag": "W/\"b602f1d114a2eeafdba6c05621d463a8\"",
+   "lm": ""
+  },
+  "Mix": {
+   "etag": "\"8f8e23155e7645a8354b88a798a8592d\"",
+   "lm": "Thu, 24 Dec 2026 18:38:33 GMT"
+  },
+  "KVR Audio": {
+   "etag": "",
+   "lm": "Sun, 27 Dec 2026 21:00:02 GMT"
+  },
+  "KVR Audio (free)": {
+   "etag": "",
+   "lm": "Sun, 27 Dec 2026 21:00:02 GMT"
+  },
+  "Rekkerd": {
+   "etag": "\"b0fe84e9eea79289bdba5ce934543923\"",
+   "lm": "Sat, 26 Dec 2026 12:15:54 GMT"
+  },
+  "Bedroom Producers Blog": {
+   "etag": "W/\"b895097ab2c5db81e2bab5ca47005764\"",
+   "lm": "Sat, 26 Dec 2026 10:53:15 GMT"
+  }
+ }
 }
