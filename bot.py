@@ -147,13 +147,26 @@ def remember(state: dict, key: str, title: str) -> None:
 
 # ----------------------------------------------------------------------------- feeds
 
-def fetch_feed(client: httpx.Client, src: dict) -> list[dict]:
+def fetch_feed(client: httpx.Client, src: dict, cache: dict | None = None) -> list[dict]:
+    """Скачивает ленту. Условный запрос (ETag/Last-Modified): если лента не менялась,
+    сайт отвечает коротким 304 — так мы меньше нагружаем сайты и реже ловим 429."""
+    c = (cache or {}).get(src["name"], {})
+    headers = {}
+    if c.get("etag"):
+        headers["If-None-Match"] = c["etag"]
+    if c.get("lm"):
+        headers["If-Modified-Since"] = c["lm"]
     try:
-        r = client.get(src["url"])
+        r = client.get(src["url"], headers=headers)
+        if r.status_code == 304:
+            log.info("%-24s без изменений", src["name"])
+            return []
         r.raise_for_status()
     except Exception as e:  # noqa: BLE001
         log.warning("Источник %s недоступен: %s", src["name"], e)
         return []
+    if cache is not None:
+        cache[src["name"]] = {"etag": r.headers.get("etag", ""), "lm": r.headers.get("last-modified", "")}
     feed = feedparser.parse(r.content)
     items = []
     for e in feed.entries:
@@ -303,7 +316,9 @@ MIDI-клавиатуры и MIDI-контроллеры (пэды, фейдер
                             //     Vital, Surge, Bitwig, Ableton и подобные признанные студии);
                             // 4 — заметное обновление продукта топ-разработчика; официальные или профессиональные
                             //     звуковые наборы для флагманских синтезаторов от известных студий
-                            //     (например, пресеты Expressive E для u-he Zebra 3); сильная новинка от
+                            //     (например, пресеты Expressive E для u-he Zebra 3); эмуляции известных
+                            //     аппаратных синтезаторов от признанных проектов (The Usual Suspects/Gearmulator,
+                            //     Surge, TAL, Arturia V и т.п.), особенно бесплатные; сильная новинка от
                             //     известного небольшого разработчика;
                             // 3 — интересная новинка толкового небольшого разработчика с внятной идеей,
                             //     сильный бесплатный плагин;
@@ -797,7 +812,7 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
     first_time = not state.get("bootstrapped")
     now = time.time()
     for src in cfg["sources"]:
-        got = fetch_feed(http, src)
+        got = fetch_feed(http, src, state.setdefault("feed_cache", {}))
         items += got
         # Новый источник в sources.yaml: молча запоминаем его текущие записи,
         # чтобы он не вывалил в канал всё, что вышло за последние сутки
