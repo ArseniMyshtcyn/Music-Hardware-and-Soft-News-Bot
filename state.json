@@ -410,7 +410,10 @@
   "6272e6010e7c3437": 1798323739.1985471,
   "d1e565e13aff5099": 1798323739.1985471,
   "6e35786a5a069b70": 1798334996.6767976,
-  "5d71d67288eefc5c": 1798334996.6767976
+  "5d71d67288eefc5c": 1798334996.6767976,
+  "06ed1c93262c6d77": 1798356139.78784,
+  "04f4ba01ca698be0": 1798356139.78784,
+  "0ad412f660121a89": 1798356139.78784
  },
  "recent": [
   {
@@ -467,19 +470,15 @@
    "key": "korg opsix altered",
    "title": "korg opsix altered fm digital keyboard synthesizer",
    "ts": 1798304014.8938015
-  }
- ],
- "deals": [
+  },
   {
-   "id": "4efadf96c83cb61d",
-   "title": "Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
-   "url": "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/",
-   "source": "Bedroom Producers Blog",
-   "summary": "Back in March, you could get Excite Audio’s Bloom Ensemble Strings Lite for a dollar at Plugin Boutique. This Christmas, you can get the $29 orchestral strings plugin for free with the coupon code XMAS26. If you claimed it during the $1 deal, it’s already in your Plugin Boutique account. You could also pick a [...] View post: Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
-   "ts": 1798280350
+   "key": "michigan synth works msw-808",
+   "title": "msw 808 diy drum machine",
+   "ts": 1798356160.4476602
   }
  ],
- "last_digest": "2026-12-26",
+ "deals": [],
+ "last_digest": "2026-12-27",
  "sources": [
   "Bedroom Producers Blog",
   "CDM",
@@ -1175,6 +1174,36 @@
    "reported": true,
    "approved": false,
    "at": 1798323762.2068863
+  },
+  "0ad412f660121a89": {
+   "id": "0ad412f660121a89",
+   "title": "Modor DR-2 OS 16.097 Justin Maxwell UNOFFICIAL Firmware",
+   "url": "https://www.matrixsynth.com/2026/12/modor-dr-2-os-16097-justin-maxwell.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by TB303 Modor Music on AI Vibe Coded Firmware \"The Modor is amaznig, but sometimes I just want a damn 808 kick.Download my unofficial Modor DR-2 OS 16 firmware and guideshttps://code404.com/modor/The DR-2 is one of my favorite drum machines. I love how much room there is to get my hands in there and mess with things. I also love how weird some of the drum models are. I just wanted",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_t7AHS6F8IfivxCLACtoNo5iRtRrgsiGtCFaoCZNtW216iQvZsqeteZLS3RkCFXKZNLlCnLDdcRsSDhjqMkQ7qIOghZUUI2jiUpjKLCb1Vv7RodIA=w1200-h630-n-k-no-nu",
+   "ts": 1798341181,
+   "reason": "неофициальная ИИ-прошивка",
+   "a": {
+    "relevant": false,
+    "kind": "update",
+    "category": "hardware",
+    "product_key": "modor dr-2",
+    "title": "Modor DR-2 OS 16.097 Justin Maxwell: неофициальная прошивка",
+    "summary": "Justin Maxwell выпустил неофициальную прошивку OS 16 для драм-машины Modor DR-2, с которой можно получить звук бочки 808. Автор описывает её как сгенерированную ИИ-инструментом (AI vibe coded). Прошивка и инструкция размещены на code404.com.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "драммашина",
+     "прошивка",
+     "modor",
+     "808"
+    ],
+    "reason": "неофициальная ИИ-прошивка"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798356159.5105531
   }
  },
  "stats": {
@@ -1184,10 +1213,10 @@
    "posts": 4
   },
   "2026-12-27": {
-   "usd": 0.0,
-   "calls": 0,
-   "posts": 0
+   "usd": 0.001469,
+   "calls": 3,
+   "posts": 1
   }
  },
- "last_stats": "2026-12-26"
+ "last_stats": "2026-12-27"
 }
