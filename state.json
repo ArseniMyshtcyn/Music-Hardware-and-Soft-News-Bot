@@ -430,7 +430,18 @@
   "b8dfe252caeae200": 1798388527.7423031,
   "a0632d1d14075047": 1798388527.7423031,
   "cddc96c6b5eb08be": 1798388527.7423031,
-  "2011a2ddb20bd32f": 1798388527.7423031
+  "2011a2ddb20bd32f": 1798388527.7423031,
+  "6ceaa1033022c2d7": 1798399328.2928586,
+  "8f3eb17a4c5d920c": 1798399328.2928586,
+  "45e07c974984df56": 1798399328.2928586,
+  "901ea70dcc955c25": 1798399328.2928586,
+  "ef98f61c9666c962": 1798399328.2928586,
+  "a567121513c36ae6": 1798399328.2928586,
+  "14ca50858965d92c": 1798399328.2928586,
+  "16bf0eb22524e3ce": 1798399328.2928586,
+  "09929b7676a0f329": 1798399328.2928586,
+  "f0143ad1d2b5ec20": 1798399328.2928586,
+  "f2f9d6a007f410c3": 1798399328.2928586
  },
  "recent": [
   {
@@ -1262,6 +1273,221 @@
    "reported": true,
    "approved": false,
    "at": 1798366953.5554676
+  },
+  "45e07c974984df56": {
+   "id": "45e07c974984df56",
+   "title": "ACID-1: free 303-style acid bass firmware for the M-VAVE FM-1 (beta)",
+   "url": "https://www.matrixsynth.com/2026/12/acid-1-free-303-style-acid-bass.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Kuoppa You can find the M-VAVE FM-1 on Amazon. \"ACID-1 turns the M-VAVE FM-1 into a 303-style acid bass line box. Free, open source, beta. Install (Chrome or Edge, USB data cable): https://seppolanden-debug.github.io/303/ Bugs and ideas: https://github.com/seppolanden-debug/... Source: https://github.com/seppolanden-debug/303 Custom firmware, no warranty, install at your own",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vf3by4kILxaSbltgeVDamDOTeof6CLXXg6rJQ2UaaEdoE6_nRXhzNIR7f91WqW2uiZc2xZGFag6tCcpEn3J87D828C4tjV9tfvWPhZP3hp6Lnj=w1200-h630-n-k-no-nu",
+   "ts": 1798389505,
+   "reason": "хобби-проект неизвестного автора",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "m-vave fm-1 acid-1 firmware",
+    "title": "ACID-1: бесплатная бета-прошивка 303-style баса для M-VAVE FM-1",
+    "summary": "Бесплатная открытая бета-прошивка ACID-1 превращает M-VAVE FM-1 в генератор басовых линий в стиле TB-303. Установка выполняется через Chrome или Edge по USB-кабелю передачи данных. Исходный код опубликован на GitHub, прошивка неофициальная и поставляется без гарантии.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "303",
+     "acid",
+     "прошивка",
+     "миди",
+     "бесплатно"
+    ],
+    "reason": "хобби-проект неизвестного автора"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798399347.2183514
+  },
+  "901ea70dcc955c25": {
+   "id": "901ea70dcc955c25",
+   "title": "2026 in Review: The Year Vibe-Coding Broke the Software Industry",
+   "url": "https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/",
+   "source": "Gearnews",
+   "summary": "Looking back at the year 2026, Adam ponders the vibe-coding music production plugin onslaught and wonders what comes next. 2026 in Review: The Year Vibe-Coding Broke the Software Industry Vibe-Coding Broke the Software Industry Vibe-Coding is Not Punk Rock I Need a Nap Making Sandwiches Why So Much Vibe-Coding? Not All Software Some Advice if I May More Information Vibe-Coding Broke the Software Industry When the editors at Gearnews.com asked me to share my highlights of 2026 , I honestly had a hard time thinking of anything beyond the last few months. With the arrival of vibe-coding and homem",
+   "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/bestforbest-Alamy-Stock-Photo-1024x532.jpg",
+   "ts": 1798390800,
+   "reason": "колонка-размышление, не анонс продукта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "",
+    "title": "Вайб-кодинг и поток плагинов: итоги 2026 года по версии Gearnews",
+    "summary": "Колонка о том, как вайб-кодинг и ИИ-ассистированная разработка резко увеличили число плагинов для DAW. Песочница Amorph от Artists in DSP упоминается как ранний пример. По словам автора, почта редакции выросла в два-три раза, и почти все новые письма касаются однотипных плагинов с чёрным интерфейсом.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "vst",
+     "плагины",
+     "вайбкодинг",
+     "индустрия"
+    ],
+    "reason": "колонка-размышление, не анонс продукта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798399351.1728177
+  },
+  "14ca50858965d92c": {
+   "id": "14ca50858965d92c",
+   "title": "Morphoice Polymorph: a Formanta Polivoks emulation free for a limited time",
+   "url": "https://synthanatomy.com/2026/12/morphoice-polymorph-a-formanta-polivoks-emulation-free-for-a-limited-time.html",
+   "source": "Synth Anatomy",
+   "summary": "Morphoice Polymorph is a new Formanta Polivoks Synthesizer emulation for macOS, Linux, and Windows, and it’s free for a limited time. Since 2025, Morphoice has released a wide variety of synth plugins, including emulations of [...] The post Morphoice Polymorph: a Formanta Polivoks emulation free for a limited time appeared first on SYNTH ANATOMY .",
+   "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Morphoice-Polymorph-synth.jpg",
+   "ts": 1798392297,
+   "reason": "неизвестный разработчик с короткой историей",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "morphoice polymorph",
+    "title": "Morphoice Polymorph: эмуляция Formanta Polivoks, бесплатно до конца 2026 года",
+    "summary": "Morphoice Polymorph — эмуляция советского субтрактивного синтезатора Formanta Polivoks 1982 года с двумя осцилляторами и дуофонией. Плагин использует схемотехническое моделирование оригинального железа и работает как VST3 на macOS, Linux и Windows. Включает многорежимный фильтр, два ADSR-огибающих и мультиволновой LFO.",
+    "price": "бесплатно до 31 декабря 2026 года, с 1 января 2027 года лицензия стоит 49€",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "эмуляция",
+     "polivoks",
+     "vst",
+     "бесплатно"
+    ],
+    "reason": "неизвестный разработчик с короткой историей"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798399364.3426611
+  },
+  "16bf0eb22524e3ce": {
+   "id": "16bf0eb22524e3ce",
+   "title": "The Legendary Ensoniq ASR-10 is Back! FREE Emulator – No Talking Demo",
+   "url": "https://www.matrixsynth.com/2026/12/the-legendary-ensoniq-asr-10-is-back.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Autodafe \"The legendary Ensoniq ASR-10 is back – this time as a free, open-source software emulator!Released in 1992, the Ensoniq ASR-10 (Advanced Sampling Recorder) was one of the most iconic samplers of the '90s. Combining 16-bit sampling, powerful sound manipulation, a built-in sequencer and outstanding digital effects, it became a favourite among electronic music and hip-hop",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uO6p0NNqrAK8rxmISW8o_k4ToglDCDP_gX-UWYH_zwC13cFYj2KO_pnvjhPUOX4US3itkCvAI_BYeRcQMabEUnQKAx2loF3SZy0rTsQ91Llf6cOQ=w1200-h630-n-k-no-nu",
+   "ts": 1798392372,
+   "reason": "неизвестный разработчик софта",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "autodafe ensoniq asr-10 emulator",
+    "title": "Бесплатный эмулятор семплера Ensoniq ASR-10 с открытым кодом",
+    "summary": "Бесплатный эмулятор семплера Ensoniq ASR-10 с открытым исходным кодом, который распространяет Autodafe. Оригинальный ASR-10 вышел в 1992 году и был известен 16-битной записью, встроенным секвенсором и цифровыми эффектами. Эмулятор показан в видео-демо.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "семплер",
+     "бесплатно",
+     "эмулятор",
+     "ensoniq",
+     "vst"
+    ],
+    "reason": "неизвестный разработчик софта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798399369.9367924
+  },
+  "f0143ad1d2b5ec20": {
+   "id": "f0143ad1d2b5ec20",
+   "title": "Modulisme Is An Online Library For Left-Field Modular Synth Music",
+   "url": "https://www.synthtopia.com/content/2026/12/27/modulisme-is-an-online-library-for-left-field-modular-synth-music/",
+   "source": "Synthtopia",
+   "summary": "Modulisme is an online library of left-field electronic music, featuring original modular synth compositions, interviews with instrument designers, archival recordings and radio programs distributed through an international network of stations.… Read More Modulisme Is An Online Library For Left-Field Modular Synth Music",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/modulisme.webp",
+   "ts": 1798395339,
+   "reason": "не анонс инструмента или эффекта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "modulisme online library",
+    "title": "Modulisme — онлайн-библиотека экспериментальной музыки для модульных синтезаторов",
+    "summary": "Modulisme — новая онлайн-платформа для архива и прослушивания «левацкой» электронной музыки, в первую очередь композиций, созданных на модульных синтезаторах. В каталоге есть эксклюзивные работы композиторов, интервью, исторические записи и радиопрограммы. Каталог также доступен на Bandcamp по схеме «плати сколько хочешь».",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "modulisme",
+     "модульныйсинтез",
+     "eurorack",
+     "электроника",
+     "музыка"
+    ],
+    "reason": "не анонс инструмента или эффекта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798399379.4084666
+  },
+  "09929b7676a0f329": {
+   "id": "09929b7676a0f329",
+   "title": "The Usual Suspects – 3 More Classic Synths Are Now FREE!",
+   "url": "https://www.matrixsynth.com/2026/12/the-usual-suspects-3-more-classic.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Autodafe \"Three more legendary digital synthesizer emulators are now publicly available from The Usual Suspects! 🔹 BlueGiant – Novation Supernova II [additional posts] 🔹 Goldfinger – Waldorf Q 🔹 SoniqVX – Ensoniq VFX, VFX-SD and SD-1 Previously available exclusively to supporters, all three emulators are now available as free public betas for Windows, macOS and Linux. As",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tqrb4_pD08s0wQyQrx0NN3XpJ8StZfwzBnnvM194B8lq3CgvBa-bMqeEio30Kw1z9js6IKcOkwiaPmkJRaefEWhyMdHGaxBJHusRHyh0twY5TqWQ=w1200-h630-n-k-no-nu",
+   "ts": 1798392546,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "the usual suspects supernova ii, waldorf q, ensoniq vfx",
+    "title": "Бесплатные эмуляторы Novation Supernova II, Waldorf Q и Ensoniq VFX от The Usual Suspects",
+    "summary": "The Usual Suspects открыли публичный доступ к трём эмуляциям цифровых синтезаторов: BlueGiant Supernova II для Novation, Goldfinger для Waldorf Q и SoniqVX для Ensoniq VFX, VFX-SD и SD-1. Ранее они были доступны только сторонникам проекта. Теперь эмуляторы выходят как бесплатные публичные беты для Windows, macOS и Linux.",
+    "price": "Бесплатно, публичная бета",
+    "importance": 3,
+    "hashtags": [
+     "бесплатно",
+     "vst",
+     "синтезатор",
+     "эмуляция"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798399385.5717256
+  },
+  "f2f9d6a007f410c3": {
+   "id": "f2f9d6a007f410c3",
+   "title": "Free Bespoke Virtual Modular Synthesizer For Linux, Mac & Windows",
+   "url": "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/",
+   "source": "Synthtopia",
+   "summary": "Bespoke is a free, open-source modular music environment with more than 190 modules, plug-in hosting and Python livecoding. Version 1.3.0 adds new sequencers, performance tools and workflow improvements.… Read More Free Bespoke Virtual Modular Synthesizer For Linux, Mac & Windows",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2021/09/bespoke-modular-synthesizer.jpg",
+   "ts": 1798395730,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "update",
+    "category": "software",
+    "product_key": "sound codex bespoke",
+    "title": "Bespoke 1.3.0: бесплатная модульная среда с открытым кодом для macOS, Windows и Linux",
+    "summary": "Bespoke от Sound Codex — бесплатная модульная среда с открытым кодом для импровизации и экспериментов, которая разрабатывается с 2011 года и работает по лицензии GPL v3. В ней более 190 модулей для генерации звука, сэмплинга, секвенирования и модуляции, поддерживается хостинг VST, VST3 и LV2, MIDI и OSC-маппинг, Python-скриптинг и синхронизация через Ableton Link. Версия 1.3.0 добавляет точечный, ритмический и евклидов секвенсоры, рекордер контроллеров и мультитрековый рекордер для сведения во внешней DAW.",
+    "price": "Бесплатно; платные версии за $20 и $40 поддерживают проект, доход идёт в NAACP Legal Defense and Educational Fund",
+    "importance": 3,
+    "hashtags": [
+     "модульныйсинтез",
+     "бесплатно",
+     "vst",
+     "опенсорс",
+     "секвенсор"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798399385.571759
   }
  },
  "stats": {
@@ -1271,8 +1497,8 @@
    "posts": 4
   },
   "2026-12-27": {
-   "usd": 0.010554,
-   "calls": 16,
+   "usd": 0.017826,
+   "calls": 26,
    "posts": 3
   }
  },
