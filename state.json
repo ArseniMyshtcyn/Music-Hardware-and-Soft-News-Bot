@@ -512,7 +512,35 @@
   "c5d2e8a02c8c7d84": 1798485742.384793,
   "845f647b210974b9": 1798485742.384793,
   "fbf2a980bdc3f091": 1798485742.384793,
-  "171cbf5d651abf32": 1798485742.384793
+  "171cbf5d651abf32": 1798485742.384793,
+  "010fa1df4fccd644": 1798496524.686678,
+  "b6bed0d3a779a968": 1798496524.686678,
+  "d7ede1b4dd68db25": 1798496524.686678,
+  "15af87a4464e4e50": 1798496524.686678,
+  "d541804e8d9b3ff8": 1798496524.686678,
+  "d3633fc425f48ca1": 1798496524.686678,
+  "ba4408a1622619b3": 1798496524.686678,
+  "d19a2404bda8565d": 1798496524.686678,
+  "8bcc7cd7991a1ece": 1798496524.686678,
+  "1d609755890c884e": 1798496524.686678,
+  "37d195ea9ff9f273": 1798496524.686678,
+  "a4b10572fb96447d": 1798496524.686678,
+  "149f67b71ec9ae11": 1798496524.686678,
+  "8feedb68f8f8c19e": 1798496524.686678,
+  "67e4779726943e5c": 1798496524.686678,
+  "24f89b95147f4b8f": 1798496524.686678,
+  "88f928063fab362b": 1798496524.686678,
+  "595d02da9b0cb0bb": 1798496524.686678,
+  "935adcdfa4613a74": 1798496524.686678,
+  "2c12f63c65b56bba": 1798496524.686678,
+  "82cd95810b1cd5a8": 1798496524.686678,
+  "66f40216d35651e8": 1798496524.686678,
+  "b82a3f912827d934": 1798496524.686678,
+  "1ecacab42ecf4744": 1798496524.686678,
+  "4a5c24e89ded1049": 1798496524.686678,
+  "d5d449ebf8e013dc": 1798496524.686678,
+  "839d09fc3f1ed7ce": 1798496524.686678,
+  "d40d01dc968e3364": 1798496524.686678
  },
  "recent": [
   {
@@ -634,6 +662,21 @@
    "key": "love synthesizers first love fm",
    "title": "first love fm unique fm synth soniclab review",
    "ts": 1798480031.7429838
+  },
+  {
+   "key": "oddment odd-1",
+   "title": "enter microsonic realm odd 1 preset exploration",
+   "ts": 1798496635.3523617
+  },
+  {
+   "key": "pianni orphea",
+   "title": "pianni orphea compact 13 key pocket piano built in sound midi",
+   "ts": 1798496640.3074174
+  },
+  {
+   "key": "m-vave fm-1 shrub",
+   "title": "shrub expands across hardware software as free synthesis platform",
+   "ts": 1798496646.2021508
   }
  ],
  "deals": [
@@ -2259,6 +2302,223 @@
    "reported": true,
    "approved": false,
    "at": 1798485774.0279675
+  },
+  "935adcdfa4613a74": {
+   "id": "935adcdfa4613a74",
+   "title": "Hens Hensen Intros SyncTune, An ARA Plug-In For Vocal Tuning, Timing And Comping",
+   "url": "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/",
+   "source": "Synthtopia",
+   "summary": "Hens Hensen is developing SyncTune, an ARA vocal plug-in that combines pitch correction, timing alignment and comping, alongside separate tuning and choir tools.… Read More Hens Hensen Intros SyncTune, An ARA Plug-In For Vocal Tuning, Timing And Comping",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/see-graph-editor.jpg",
+   "ts": 1798490834,
+   "reason": "неизвестный разработчик, плагин в разработке",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "hens hensen synctune",
+    "title": "Hens Hensen SyncTune: ARA-плагин для вокала с питчингом, таймингом и комппингом",
+    "summary": "SyncTune анализирует несколько вокальных дублей, находит общие ноты и тайминг слогов, выравнивает записи и помогает выбрать лучшие фразы. Оставшиеся дубли можно использовать для создания вокальных дублей, а ИИ-процесс обучается строю певца. Работает как ARA-расширение в совместимых DAW, версия для Mac находится в разработке, поддержка Windows и Pro Tools запланирована.",
+    "price": "Набор SyncTune, FastTune и ChoirTune во время вводной цены 249 € (обычно 399 €), пробный период 14 дней; страница SyncTune пока указана как «скоро»",
+    "importance": 2,
+    "hashtags": [
+     "вокал",
+     "ara",
+     "питчкоррекция",
+     "vst",
+     "плагин"
+    ],
+    "reason": "неизвестный разработчик, плагин в разработке"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798496593.9800417
+  },
+  "4a5c24e89ded1049": {
+   "id": "4a5c24e89ded1049",
+   "title": "JIANT ROOM: Turn Your Phone Into an Instrument | Physical Modeling Groovebox",
+   "url": "https://www.matrixsynth.com/2026/12/jiant-room-turn-your-phone-into.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by JIANT \"JIANT ROOM is an instrument for Android: a physical modeling groovebox with a sampler and multitrack, where everything is played with your finger. 📱 JIANT ROOM: https://jiantsound.gumroad.com/l/xakqp 🆓 Try it for free: https://jiantsound.gumroad.com/l/otpvtq 🎁 Buy it now and get the Windows and Linux VST3 plugin free when it comes out. I spent years building hardware:",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vZDABxi575EQcWm_HKLAf5tBDne8iNECbPLf9urmUSklmH2gsxdcVxNGYe5zhNjcAtrAmABbHa-weM1tjT6eHFXdRdiZj4fCjyCxB0rrqJMZ1l1g=w1200-h630-n-k-no-nu",
+   "ts": 1798495343,
+   "reason": "дебютный софт неизвестного разработчика",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "jiant room",
+    "title": "JIANT ROOM: физически моделируемый грувбокс с семплером для Android",
+    "summary": "JIANT ROOM — приложение для Android: грувбокс с физическим моделированием, семплером и мультитрекером, которым управляют пальцами на экране телефона. Для Windows и Linux обещан VST3-плагин, который получают бесплатно при покупке приложения. Есть бесплатная пробная версия.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "грувбокс",
+     "семплер",
+     "физмоделирование",
+     "android",
+     "vst"
+    ],
+    "reason": "дебютный софт неизвестного разработчика"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798496619.5299754
+  },
+  "839d09fc3f1ed7ce": {
+   "id": "839d09fc3f1ed7ce",
+   "title": "Zerosize Audio Gizmo: an Ensoniq Fizmo Synthesizer emulator",
+   "url": "https://synthanatomy.com/2026/12/zerosize-audio-gizmo-an-ensoniq-fizmo-synthesizer-emulator.html",
+   "source": "Synth Anatomy",
+   "summary": "Zerosize Audio Gizmo is a new ROM emulator plugin for the Ensoniq Fizmo Transwave Synthesizer for macOS, Linux, and Windows. At Christmas, The Usual Suspects (TUS) released three emulators. Along with the long-awaited Supernova II [...] The post Zerosize Audio Gizmo: an Ensoniq Fizmo Synthesizer emulator appeared first on SYNTH ANATOMY .",
+   "image": "https://synthanatomy.com/wp-content/uploads/2026/12/zerosize-audio-Gizmo.jpg",
+   "ts": 1798496184,
+   "reason": "дебютный плагин неизвестного разработчика",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "zerosize audio gizmo",
+    "title": "Zerosize Audio Gizmo: эмулятор синтезатора Ensoniq Fizmo в бета-версии",
+    "summary": "Zerosize Audio выпустила бесплатный бета-эмулятор Ensoniq Fizmo, синтезатора 1998 года с transwave-синтезом. Плагин работает как VST3, AU и CLAP на macOS, Linux и Windows и требует оригинальный ROM, а волновые таблицы в нём воссозданы. Функции повторяют оригинал: 48 голосов с 4 партиями, два осциллятора на голос, фильтр, LFO, три многосегментные огибающие, матрица модуляций, мульти-эффекты и арпеджиатор.",
+    "price": "бесплатно, бета-версия на GitHub",
+    "importance": 2,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "синтезатор",
+     "эмулятор",
+     "ensoniq"
+    ],
+    "reason": "дебютный плагин неизвестного разработчика"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798496629.1548903
+  },
+  "d40d01dc968e3364": {
+   "id": "d40d01dc968e3364",
+   "title": "PlantsSystem-RHIZOME",
+   "url": "https://www.matrixsynth.com/2026/12/plantssystem-rhizome.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by plantssystem \"RHIZOME, a new instrument I made for the KORG nanoKONTROL2. It runs in the web browser. RHIZOME is built around eight resonating 'roots' connected in a ring, so each one can excite its neighbors. Sliders pour 'water' into the roots to make them sound Knobs set the pitch, snapped to one of five scales S plucks, and M switches between four behaviors: drops, rhythm,",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sYD80L0E8NuWnrekUbqCAVMPMZJhd2TFvG_x7XbiSu5667wqSpqd5S4RrfXrOFEOHJDGAsEo_8gXKOK3MLbrYXhoYwGU-Y4AF8pcy-1FOfm__9hg=w1200-h630-n-k-no-nu",
+   "ts": 1798496278,
+   "reason": "хобби-проект в браузере",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "plantssystem rhizome",
+    "title": "PlantsSystem RHIZOME: браузерный инструмент на восьми резонирующих «корнях»",
+    "summary": "RHIZOME — браузерный инструмент, созданный автором PlantsSystem для контроллера KORG nanoKONTROL2. Основа инструмента — восемь резонирующих «корней», соединённых в кольцо, так что каждый может возбуждать соседние. Слайдеры подают «воду» в корни, ручки задают высоту, привязанную к одной из пяти шкал, кнопка S запускает щипок, а M переключает четыре режима поведения: капли, ритм и другие.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "браузер",
+     "экспериментальный",
+     "nanokontrol2",
+     "миди",
+     "бесплатно"
+    ],
+    "reason": "хобби-проект в браузере"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798496632.6894498
+  },
+  "d3633fc425f48ca1": {
+   "id": "d3633fc425f48ca1",
+   "title": "Dropshot Audio releases Smackbox v2.0 with Crossbreed for blending drum kits",
+   "url": "https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70672",
+   "source": "KVR Audio",
+   "summary": "Dropshot Audio has released version 2.0 of Smackbox , its 12-pad drum synth and sequencer, previously called Smackbox V2. The biggest addition is Crossbreed and a much richer factory library of presets. Get a beat going with an acoustic-sounding kit, put a really obnoxious rave kit in the other slot and move the fader. The fader changes the synth parameters of each drum as you go. If you find a snare you really like somewhere between the two kits, you can save just that snare. And you can start with two snares and leave the rest of the kit alone, of course. You can now generate rhythms and var",
+   "image": "https://static.kvraudio.com/i/b/smackbox-2-0-crossbreed.webp",
+   "ts": 1798455491,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "dropshot audio smackbox",
+    "title": "Smackbox 2.0 от Dropshot Audio: барабанный синт с режимом Crossbreed",
+    "summary": "Dropshot Audio выпустила версию 2.0 барабанного синтезатора и секвенсора Smackbox на 12 пэдов. Главное нововведение, Crossbreed, позволяет смешивать два кита фейдером, при этом параметры синтеза каждого звука меняются по ходу движения. Добавлены генерация ритмов с индивидуальными таймингом и велосити для каждого пэда, запись движений ручек с редактированием автоматизации и новый браузер. Фабричная библиотека расширена до 50 китов и 619 звуков.",
+    "price": "€79; macOS, Windows, Linux; форматы VST3, CLAP, standalone, AU на macOS. Демо без ограничения по времени, раз в три минуты на три секунды замолкает",
+    "importance": 3,
+    "hashtags": [
+     "драммашина",
+     "синтезатор",
+     "vst",
+     "бесплатно",
+     "секвенсор"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798496632.689571
+  },
+  "ba4408a1622619b3": {
+   "id": "ba4408a1622619b3",
+   "title": "Liquid Sky Sonic Weather Machine: ambient droning and processing in a single plugin (desktop/iPadOS)",
+   "url": "https://synthanatomy.com/2026/12/liquid-sky-sonic-weather-machine-ambient-droning-and-processing-in-a-single-plugin-desktop-ipados.html",
+   "source": "Synth Anatomy",
+   "summary": "Liquid Sky Sonic Weather Machine is a plugin that provides ambient droning and processing in a single plugin for macOS, Windows, and iPadOS. At the end of November, Liquid Sky released a completely overhauled version [...] The post Liquid Sky Sonic Weather Machine: ambient droning and processing in a single plugin (desktop/iPadOS) appeared first on SYNTH ANATOMY .",
+   "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Liquid-Sky-Sonic-Weather-Machine.jpg",
+   "ts": 1798481185,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "liquid sky sonic weather machine",
+    "title": "Liquid Sky Sonic Weather Machine: дроун-синт и ambient-процессор в одном плагине",
+    "summary": "Liquid Sky Sonic Weather Machine — синтезатор и эффект для ambient-музыки и дронов в форматах VST3 и AU (macOS, Windows) и как приложение для iPadOS. Встроенный синт UFO Drone имеет 12 независимо настраиваемых осцилляторов и генераторы шума, а процессор включает гранулярный движок, Freeze, Shimmer, реверб SPACE и модуляцию CHAOS. Плагин обрабатывает внешний сигнал или зацикливает файлы WAV, AIFF, FLAC и MP3.",
+    "price": "19,99 € за версию для macOS и Windows; 9,99 € за версию для iPadOS в App Store",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "au",
+     "ambient",
+     "дроун",
+     "синтезатор"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798496632.6896198
+  },
+  "66f40216d35651e8": {
+   "id": "66f40216d35651e8",
+   "title": "Ocean Swift releases Pianina Simplistic, a free eclectic-electric piano for the DevOcean Player",
+   "url": "https://www.matrixsynth.com/2026/12/ocean-swift-releases-pianina-simplistic.html",
+   "source": "MATRIXSYNTH",
+   "summary": "\"Ocean Swift has released Pianina Simplistic, a free electric piano for its DevOcean Player. It's modeled from the hammer up, tine or reed, pickup and damper, with no samples, and it plays by touch: soft notes stay round and warm, hard notes bark and bite. Everything sits on one page, with three characters (tine, bell and bass), a sustain pedal and a chorus with a wide Dimension setting. Its 27",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaTeAg7S9EtsKHpmYj9OQ31hzSkERHoJNX-aVWRl-EngRW2Qig2-5LvPTc1aiDh6WlQCOsiT3_D9xWd_TaKsG8s40lU4l7Xh93Y0T_u9nSWshiKpnnrK0V4u8iTGfVWeUP9Da4zW1gnALZfV_F6mi3rmNZYmqTLmRD8XHsZviMINhsaoJrQmCJ/s72-c/OS%20Pianina%20Simplistic%20-%20Face%203840x2140.png",
+   "ts": 1798494272,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "ocean swift pianina simplistic",
+    "title": "Ocean Swift выпустила Pianina Simplistic, бесплатное электропиано для DevOcean Player",
+    "summary": "Бесплатное электропиано, смоделированное от молоточка до звукоснимателя и демпфера, без сэмплов. Инструмент реагирует на силу удара: мягкие ноты звучат округло и тепло, жёсткие становятся резкими. На одной странице интерфейса три тембра (tine, bell, bass), педаль сустейна и хорус с широкой настройкой Dimension.",
+    "price": "бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "электропиано",
+     "бесплатно",
+     "vst",
+     "физическоемоделирование",
+     "ocean swift"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798496632.6896617
   }
  },
  "stats": {
@@ -2273,52 +2533,52 @@
    "posts": 3
   },
   "2026-12-28": {
-   "usd": 0.035573,
-   "calls": 50,
-   "posts": 10
+   "usd": 0.051174,
+   "calls": 73,
+   "posts": 13
   }
  },
  "last_stats": "2026-12-28",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"bd0b803ddbccd77f891bcf5cbde905ec\"",
-   "lm": "Mon, 28 Dec 2026 18:24:14 GMT"
+   "etag": "W/\"ccace2cfe6503dd5d00e9c97a871c7a5\"",
+   "lm": "Mon, 28 Dec 2026 22:20:16 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"43741a232e2db5b0b71a70dfcc28a28ae2dd8f1ca7567d75b4d80e97f1882e20\"",
-   "lm": "Mon, 28 Dec 2026 19:22:15 GMT"
+   "etag": "W/\"d38e14f076222d3a4e3a799e4c8df971c8b92e63e1170796544cfa826a057fa1\"",
+   "lm": "Mon, 28 Dec 2026 22:18:26 GMT"
   },
   "Gearnews": {
    "etag": "W/\"0fa0169d2a1c524375b07d81d64cb597\"",
    "lm": "Mon, 28 Dec 2026 16:00:03 GMT"
   },
   "CDM": {
-   "etag": "\"48c888443b8d7c47ae8f0e7576a769a0\"",
-   "lm": "Fri, 25 Dec 2026 23:07:02 GMT"
+   "etag": "\"e6e1ba975442bd5d19a0785e4517cbd9\"",
+   "lm": "Mon, 28 Dec 2026 19:39:45 GMT"
   },
   "MusicRadar": {
    "etag": "",
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798483022-0\"",
-   "lm": "Mon, 28 Dec 2026 18:37:02 GMT"
+   "etag": "\"1798493830-0\"",
+   "lm": "Mon, 28 Dec 2026 21:37:10 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"1e787c42dc8072906f0f40c4d2901bb7\"",
+   "etag": "W/\"0f8f4d6bf9e06d5d6fa29138b2e3dc1a\"",
    "lm": ""
   },
   "Mix": {
-   "etag": "\"3e042ea1c4d817be7cc35a8d479e039e\"",
-   "lm": "Mon, 28 Dec 2026 16:51:31 GMT"
+   "etag": "\"b7cb183d8f6de1d59cf57cfaa5df254c\"",
+   "lm": "Mon, 28 Dec 2026 20:22:03 GMT"
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 14:36:02 GMT"
+   "lm": "Mon, 28 Dec 2026 22:12:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 14:36:02 GMT"
+   "lm": "Mon, 28 Dec 2026 22:12:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"4c08ec7cbb90b6f5356807e7e11d1a74\"",
@@ -2329,8 +2589,8 @@
    "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"04932200ca09113a13b72b8286f63f2d\"",
-   "lm": "Mon, 28 Dec 2026 15:34:28 GMT"
+   "etag": "W/\"bed15554bdc16d2b8b78eed2a4034802\"",
+   "lm": "Mon, 28 Dec 2026 22:16:24 GMT"
   }
  }
 }
