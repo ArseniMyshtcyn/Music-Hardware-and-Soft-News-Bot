@@ -489,7 +489,10 @@
   "5c79cd7e901a4941": 1798464129.617505,
   "e677049aefe752f0": 1798464129.617505,
   "a074a0f2a97a0f2a": 1798464129.617505,
-  "505eb1ad76c1822f": 1798464129.617505
+  "505eb1ad76c1822f": 1798464129.617505,
+  "d24f6fe090a4e683": 1798474920.2632532,
+  "499c1af60e118365": 1798474920.2632532,
+  "18b312413ea5f862": 1798474920.2632532
  },
  "recent": [
   {
@@ -601,6 +604,11 @@
    "key": "behringer pro vs mini",
    "title": "behringer pro vs mini 3 0 firmware features",
    "ts": 1798464201.020176
+  },
+  {
+   "key": "pylobolus alkove",
+   "title": "pylobolus alkove 12 voice binaural multi timbral hybrid synthesizer",
+   "ts": 1798474935.2106624
   }
  ],
  "deals": [
@@ -2080,9 +2088,9 @@
    "posts": 3
   },
   "2026-12-28": {
-   "usd": 0.025054,
-   "calls": 34,
-   "posts": 8
+   "usd": 0.026503,
+   "calls": 36,
+   "posts": 9
   }
  },
  "last_stats": "2026-12-28",
@@ -2096,8 +2104,8 @@
    "lm": "Mon, 28 Dec 2026 08:04:04 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"1013145dcc756f55f03648196d169368\"",
-   "lm": "Mon, 28 Dec 2026 12:54:44 GMT"
+   "etag": "W/\"0fa0169d2a1c524375b07d81d64cb597\"",
+   "lm": "Mon, 28 Dec 2026 16:00:03 GMT"
   },
   "CDM": {
    "etag": "\"48c888443b8d7c47ae8f0e7576a769a0\"",
@@ -2108,8 +2116,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798461387-0\"",
-   "lm": "Mon, 28 Dec 2026 12:36:27 GMT"
+   "etag": "\"1798472212-0\"",
+   "lm": "Mon, 28 Dec 2026 15:36:52 GMT"
   },
   "Production Expert": {
    "etag": "W/\"1e787c42dc8072906f0f40c4d2901bb7\"",
@@ -2121,11 +2129,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 10:04:02 GMT"
+   "lm": "Mon, 28 Dec 2026 14:36:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 10:04:02 GMT"
+   "lm": "Mon, 28 Dec 2026 14:36:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"0dea4f60abab7d46203c30ff74fe453b\"",
@@ -2136,8 +2144,8 @@
    "lm": "Sat, 26 Dec 2026 10:53:15 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"4494dc48d60b54923689ed43c18f1dcf\"",
-   "lm": "Mon, 28 Dec 2026 13:15:01 GMT"
+   "etag": "W/\"04932200ca09113a13b72b8286f63f2d\"",
+   "lm": "Mon, 28 Dec 2026 15:34:28 GMT"
   }
  }
 }
