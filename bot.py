@@ -60,7 +60,7 @@ PRICE_IN = float(os.getenv("PRICE_IN_PER_MTOK", "0.10"))
 PRICE_OUT = float(os.getenv("PRICE_OUT_PER_MTOK", "0.50"))
 MONTHLY_LIMIT_USD = float(os.getenv("MONTHLY_LIMIT_USD", "5"))
 USAGE = {"in": 0, "out": 0, "calls": 0}   # расход за текущий запуск
-DEDUP_WINDOW_HOURS = 72
+DEDUP_WINDOW_HOURS = 24 * 7
 STATE_KEEP_DAYS = 21
 
 USER_AGENT = (
@@ -130,11 +130,17 @@ def norm_title(title: str) -> str:
     return " ".join(w for w in t.split() if w not in stop)
 
 
+def norm_key(key: str) -> str:
+    """«Behringer Pro-VS Mini» и «behringer pro vs mini» — один продукт."""
+    return re.sub(r"[^0-9a-zа-яё]", "", (key or "").lower())
+
+
 def is_duplicate(state: dict, key: str, title: str) -> bool:
     """Одна и та же новость часто выходит на 3–5 сайтах. Публикуем только первую."""
     nt = norm_title(title)
+    nk = norm_key(key)
     for r in state["recent"]:
-        if key and r.get("key") and key == r["key"]:
+        if nk and len(nk) >= 5 and nk == norm_key(r.get("key", "")):
             return True
         if SequenceMatcher(None, nt, r.get("title", "")).ratio() > 0.72:
             return True
@@ -213,9 +219,9 @@ DEAL_RE = re.compile(r"(\bsave\s+(up to\s+)?\d+\s*%|\d+\s*%\s*off\b|\bsale\b|\bd
 
 # Короткие распродажи («24 часа», «только сегодня»): к вечерней/утренней подборке они уже закончатся,
 # поэтому такие скидки публикуются сразу отдельным постом.
-FLASH_RE = re.compile(r"(\b24[- ]?hours?\b|\b48[- ]?hours?\b|\bflash (sale|deal)|today only|\bends today|"
-                      r"one[- ]day only|\b1[- ]day (sale|deal)|last day|ends tonight|final hours|"
-                      r"\bends (at )?midnight|for one day)", re.I)
+FLASH_RE = re.compile(r"(\b24[- ]hours? (only|sale|deal|flash)|\bfor 24 hours\b|\b48[- ]hours? (only|sale|deal)|"
+                      r"\bflash (sale|deal)|\btoday only\b|\bends today\b|\bone[- ]day only\b|"
+                      r"\b1[- ]day (sale|deal)\b|\bends tonight\b)", re.I)
 
 
 def classify(item: dict, keywords: list[str], blocklist: list[str]) -> str:
@@ -231,7 +237,7 @@ def classify(item: dict, keywords: list[str], blocklist: list[str]) -> str:
     if DEALS_MODE != "posts" and DEAL_RE.search(item["title"]) and "free" not in item["title"].lower():
         if DEALS_MODE == "off":
             return "drop"
-        if FLASH_RE.search(f"{item['title']} {item['summary'][:800]}"):
+        if FLASH_RE.search(f"{item['title']} {item['summary'][:400]}"):
             item["flash"] = True
             return "news"
         return "deal"
@@ -908,8 +914,6 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
                 remember_rejected(state, item, a, a.get("reason") or "не по теме",
                                   og_image or item["image"])
             continue
-        if a.get("kind") == "deal" and not item.get("flash") and FLASH_RE.search(article_text[:3000]):
-            item["flash"] = True
         if a.get("kind") == "deal" and DEALS_MODE != "posts" and not item.get("flash"):
             if DEALS_MODE == "digest":
                 add_deal(state, item)
