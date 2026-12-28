@@ -502,7 +502,17 @@
   "9a768c2730eeb3a8": 1798479992.650821,
   "894151c5e3dad2d8": 1798479992.650821,
   "acd986e30a4d8aae": 1798479992.650821,
-  "ce805e1236b0eb3f": 1798479992.650821
+  "ce805e1236b0eb3f": 1798479992.650821,
+  "927ba0d717032339": 1798485742.384793,
+  "437a630d3a83a8f9": 1798485742.384793,
+  "14d24385de82f495": 1798485742.384793,
+  "b77e64f35edce9b9": 1798485742.384793,
+  "6af28487c45b4be4": 1798485742.384793,
+  "eb84b49802a98305": 1798485742.384793,
+  "c5d2e8a02c8c7d84": 1798485742.384793,
+  "845f647b210974b9": 1798485742.384793,
+  "fbf2a980bdc3f091": 1798485742.384793,
+  "171cbf5d651abf32": 1798485742.384793
  },
  "recent": [
   {
@@ -2189,6 +2199,66 @@
    "reported": true,
    "approved": false,
    "at": 1798480030.734596
+  },
+  "eb84b49802a98305": {
+   "id": "eb84b49802a98305",
+   "title": "New Art Prints For Your Electronic Music Studio",
+   "url": "https://www.synthtopia.com/content/2026/12/28/new-art-prints-for-your-electronic-music-studio/",
+   "source": "Synthtopia",
+   "summary": "Dorothy shares three detailed prints for electronic music studios: a history of electronic music, an illustrated map of acid house and rave culture, and a Moog Claravox theremin collaboration.… Read More New Art Prints For Your Electronic Music Studio",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/dorothy-electric-love-blueprint.jpg",
+   "ts": 1798482254,
+   "reason": "арт-постеры, не музыкальное оборудование",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "studio",
+    "product_key": "dorothy electric love blueprint",
+    "title": "Electric Love Blueprint: постер-история электронной музыки от Dorothy",
+    "summary": "Dorothy выпустила третье издание постера Electric Love Blueprint, где история электронной музыки нанесена на схему терменвокса. На плакате более 375 деятелей, от musique concrète и Krautrock до French Touch и early dubstep. Формат 60 x 80 см, шелкография, цена £40.",
+    "price": "£40",
+    "importance": 1,
+    "hashtags": [
+     "постер",
+     "история",
+     "терменвокс",
+     "арт",
+     "электронная музыка"
+    ],
+    "reason": "арт-постеры, не музыкальное оборудование"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798485757.759107
+  },
+  "171cbf5d651abf32": {
+   "id": "171cbf5d651abf32",
+   "title": "ARP 3620 Keyboard Controller - Original - Serviced",
+   "url": "https://www.matrixsynth.com/2026/12/arp-3620-keyboard-controller-original_0890021905.html",
+   "source": "MATRIXSYNTH",
+   "summary": "via this eBay listing Additional Analog U.S. Listings \"This one is in good cosmetic condition and working great. I found this along with a number of 3604s that I've had for at least 20 years. This is for the Arp 3620 Keyboard and not the synth. It does not include the lid. It will be properly packaged when sold and will arrive in the condition as stated. Proof of the actual shipping cost",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgEEuhbGICleDegxmiTld6bOyIaMbiUvGo18ET3t1bn5g4IWmF8EjyPUMWg0IkPq1S3dnH00Bk7uwYuW-saHXmGdFpYdVGicPFjPbvDHiGLaOjX-zP9DYHVwxbrhoH6DtF4cvVkXQui9FG0QxHLtkKk1JQiV4S_O6rsnxlDhmMXltjgSXnKCnH/w1200-h630-p-k-no-nu/1.jpg",
+   "ts": 1798484843,
+   "reason": "объявление о продаже б/у",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "arp 3620",
+    "title": "ARP 3620 Keyboard Controller — б/у, после сервиса",
+    "summary": "Объявление о продаже б/у клавиатуры ARP 3620 отдельно от синтезатора, без крышки. Устройство в хорошем внешнем состоянии и работает, прошло сервис. Продавец указывает, что это лот на eBay.",
+    "price": "",
+    "hashtags": [
+     "arp",
+     "синтезатор",
+     "клавиатура",
+     "б/у"
+    ],
+    "reason": "объявление о продаже б/у"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798485774.0279675
   }
  },
  "stats": {
@@ -2203,20 +2273,20 @@
    "posts": 3
   },
   "2026-12-28": {
-   "usd": 0.031924,
-   "calls": 44,
+   "usd": 0.035573,
+   "calls": 50,
    "posts": 10
   }
  },
  "last_stats": "2026-12-28",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"4bbac95c9c1d1a4d2248a459a1350b17\"",
-   "lm": "Mon, 28 Dec 2026 13:15:12 GMT"
+   "etag": "W/\"bd0b803ddbccd77f891bcf5cbde905ec\"",
+   "lm": "Mon, 28 Dec 2026 18:24:14 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"b68e96db4d1b2d279efc68c1aa884e38134be0974d3e711a42ab88c2f4d7de65\"",
-   "lm": "Mon, 28 Dec 2026 17:45:52 GMT"
+   "etag": "W/\"43741a232e2db5b0b71a70dfcc28a28ae2dd8f1ca7567d75b4d80e97f1882e20\"",
+   "lm": "Mon, 28 Dec 2026 19:22:15 GMT"
   },
   "Gearnews": {
    "etag": "W/\"0fa0169d2a1c524375b07d81d64cb597\"",
@@ -2231,8 +2301,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798472212-0\"",
-   "lm": "Mon, 28 Dec 2026 15:36:52 GMT"
+   "etag": "\"1798483022-0\"",
+   "lm": "Mon, 28 Dec 2026 18:37:02 GMT"
   },
   "Production Expert": {
    "etag": "W/\"1e787c42dc8072906f0f40c4d2901bb7\"",
