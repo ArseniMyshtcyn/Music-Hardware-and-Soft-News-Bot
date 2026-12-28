@@ -492,7 +492,17 @@
   "505eb1ad76c1822f": 1798464129.617505,
   "d24f6fe090a4e683": 1798474920.2632532,
   "499c1af60e118365": 1798474920.2632532,
-  "18b312413ea5f862": 1798474920.2632532
+  "18b312413ea5f862": 1798474920.2632532,
+  "f03e2868e1bc29f1": 1798479992.650821,
+  "70f6f84e37f69154": 1798479992.650821,
+  "6188bf2b7ff7e394": 1798479992.650821,
+  "c942666a4ad06078": 1798479992.650821,
+  "2d3f1e48a8e83b40": 1798479992.650821,
+  "796e31a582eca5d7": 1798479992.650821,
+  "9a768c2730eeb3a8": 1798479992.650821,
+  "894151c5e3dad2d8": 1798479992.650821,
+  "acd986e30a4d8aae": 1798479992.650821,
+  "ce805e1236b0eb3f": 1798479992.650821
  },
  "recent": [
   {
@@ -609,6 +619,11 @@
    "key": "pylobolus alkove",
    "title": "pylobolus alkove 12 voice binaural multi timbral hybrid synthesizer",
    "ts": 1798474935.2106624
+  },
+  {
+   "key": "love synthesizers first love fm",
+   "title": "first love fm unique fm synth soniclab review",
+   "ts": 1798480031.7429838
   }
  ],
  "deals": [
@@ -667,6 +682,14 @@
    "source": "Rekkerd",
    "summary": "ADSR Sounds has announced the launch of its annual End of Year Sale, offering discounts of up to 98% off on audio plugins, sound packs and tutorial courses. The promotion includes 9 exclusive plugin bundles: United Plugins Beatmaker’s Punch & Power Collection ($27.99 USD): Urban Puncher, FireSnareVerb, Royal Compressor, FireCharger, Continuum. MeldaProduction Mixing & Creative [...] The post ADSR ",
    "ts": 1798456728
+  },
+  {
+   "id": "9a768c2730eeb3a8",
+   "title": "iZotope Japan is giving away its $99 Trash distortion plugin for FREE",
+   "url": "https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/",
+   "source": "Bedroom Producers Blog",
+   "summary": "iZotope Japan is giving away the full desktop version of Trash until January 3, 2027, at 11:59 p.m. Japan time. The giveaway ends sooner if they run out of licenses. The offer is officially limited to Japan, although based on my personal experience and what BPB readers shared in our community, the offer also works [...] View post: iZotope Japan is giving away its $99 Trash distortion plugin for FR",
+   "ts": 1798478019
   }
  ],
  "last_digest": "2026-12-28",
@@ -2074,6 +2097,98 @@
    "reported": true,
    "approved": false,
    "at": 1798464192.2036908
+  },
+  "2d3f1e48a8e83b40": {
+   "id": "2d3f1e48a8e83b40",
+   "title": "FX Rig Solo: Bardscape",
+   "url": "https://www.matrixsynth.com/2026/12/fx-rig-solo-bardscape.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Infin-D \"I designed this small rig as an effects processor for my stand-alone and semi-modular gear. Then I decided to switch the firmware on the Bastl Citadel module from the FX Wizard to the Wave Bard, an eccentric sample player with integrated effects and an LFO (thanks Bastl Instruments for letting us do that!). So with a sound source, this rig can now be a stand-alone system,",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vcDGpSvPNxp1ssT1mW2N4oZ2AgAlxqcAW0lJ9aSdbRtjNbw6TPJCxzDNUDrjQRc_ZQRjZnBwulUni7TgjKzkrAFY_o9y9eVhwP5MfjdtE0mJRgDA=w1200-h630-n-k-no-nu",
+   "ts": 1798477038,
+   "reason": "самоделка в одном экземпляре",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "bastl citadel",
+    "title": "FX Rig Solo: Bardscape — стойка эффектов на Bastl Citadel с прошивкой Wave Bard",
+    "summary": "Личная стойка-процессор эффектов Infin-D на базе модуля Bastl Citadel, в котором прошивку FX Wizard заменили на Wave Bard, семплер-плеер со встроенными эффектами и LFO. С источником звука такая система может работать автономно.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "eurorack",
+     "процессор",
+     "самоделка",
+     "bastl",
+     "семплер"
+    ],
+    "reason": "самоделка в одном экземпляре"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798480010.2194214
+  },
+  "c942666a4ad06078": {
+   "id": "c942666a4ad06078",
+   "title": "Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds",
+   "url": "https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/",
+   "source": "Bedroom Producers Blog",
+   "summary": "With Numa Player 3, Studiologic has given its free virtual instrument a new sound engine, bigger knobs, and a new browser for your sound libraries. If you’re upgrading from Numa Player 2, you might wonder where all the free sounds went. It was a bit of a mystery for me, too, but the answer is [...] View post: Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds",
+   "image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/Studiologic-Numa-Player-3.jpg",
+   "ts": 1798476530,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "studiologic numa player 3",
+    "title": "Numa Player 3 от Studiologic: новый движок и 47 бесплатных звуков",
+    "summary": "Studiologic выпустила Numa Player 3, обновлённую версию своего бесплатного виртуального инструмента. Главные изменения: новый звуковой движок, увеличенные ручки и новый браузер для звуковых библиотек. Также в обновлении доступно 47 бесплатных звуков.",
+    "price": "бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "семплы",
+     "studiologic"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798480030.7345626
+  },
+  "894151c5e3dad2d8": {
+   "id": "894151c5e3dad2d8",
+   "title": "Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",
+   "url": "https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/",
+   "source": "Bedroom Producers Blog",
+   "summary": "Morphoice’s Polymorph has that raw sound I’d expect from a Polivoks, and I think it’s well worth downloading if you’re looking for something a bit different from standard virtual analog synths. You can get this emulation of the Soviet analog synth for free through December 31. Thanks to BPB reader Nipun for sharing the offer [...] View post: Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",
+   "image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/Morphoice-Polymorph.jpg",
+   "ts": 1798478290,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "morphoice polymorph",
+    "title": "Morphoice Polymorph: эмуляция советского синтезатора Polivoks бесплатно до 31 декабря",
+    "summary": "Morphoice Polymorph — эмуляция советского аналогового синтезатора Polivoks. По описанию, плагин передаёт характерное грубое звучание оригинала и подойдёт тем, кто ищет альтернативу стандартным виртуальным аналоговым синтезаторам. Предложение действует бесплатно до 31 декабря.",
+    "price": "бесплатно до 31 декабря",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "синтезатор",
+     "polivoks",
+     "эмуляция"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798480030.734596
   }
  },
  "stats": {
@@ -2088,9 +2203,9 @@
    "posts": 3
   },
   "2026-12-28": {
-   "usd": 0.026503,
-   "calls": 36,
-   "posts": 9
+   "usd": 0.031924,
+   "calls": 44,
+   "posts": 10
   }
  },
  "last_stats": "2026-12-28",
@@ -2100,8 +2215,8 @@
    "lm": "Mon, 28 Dec 2026 13:15:12 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"fcba5349b55b39a00595596e7ce49d57418030a915cebfbae399fc724f2344b9\"",
-   "lm": "Mon, 28 Dec 2026 08:04:04 GMT"
+   "etag": "W/\"b68e96db4d1b2d279efc68c1aa884e38134be0974d3e711a42ab88c2f4d7de65\"",
+   "lm": "Mon, 28 Dec 2026 17:45:52 GMT"
   },
   "Gearnews": {
    "etag": "W/\"0fa0169d2a1c524375b07d81d64cb597\"",
@@ -2124,8 +2239,8 @@
    "lm": ""
   },
   "Mix": {
-   "etag": "\"8f8e23155e7645a8354b88a798a8592d\"",
-   "lm": "Thu, 24 Dec 2026 18:38:33 GMT"
+   "etag": "\"3e042ea1c4d817be7cc35a8d479e039e\"",
+   "lm": "Mon, 28 Dec 2026 16:51:31 GMT"
   },
   "KVR Audio": {
    "etag": "",
@@ -2136,12 +2251,12 @@
    "lm": "Mon, 28 Dec 2026 14:36:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"0dea4f60abab7d46203c30ff74fe453b\"",
-   "lm": "Mon, 28 Dec 2026 12:50:51 GMT"
+   "etag": "\"4c08ec7cbb90b6f5356807e7e11d1a74\"",
+   "lm": "Mon, 28 Dec 2026 17:12:35 GMT"
   },
   "Bedroom Producers Blog": {
-   "etag": "W/\"b895097ab2c5db81e2bab5ca47005764\"",
-   "lm": "Sat, 26 Dec 2026 10:53:15 GMT"
+   "etag": "W/\"d41e2eca42360cdab4e2d2d9373d15c8\"",
+   "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
   },
   "Synth Anatomy": {
    "etag": "W/\"04932200ca09113a13b72b8286f63f2d\"",
