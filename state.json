@@ -445,7 +445,16 @@
   "2e710971c7f1ae0e": 1798403988.4482124,
   "aa40bca3b402851f": 1798403988.4482124,
   "a30a11e090da1174": 1798410121.7732205,
-  "46b259cdc99f7ef7": 1798410121.7732205
+  "46b259cdc99f7ef7": 1798410121.7732205,
+  "158e3606ceb4745f": 1798423715.1247861,
+  "fcc6c3b3b0d7e188": 1798423715.1247861,
+  "94b27af6b85d53c0": 1798423715.1247861,
+  "089ff5e5ed4f217b": 1798423715.1247861,
+  "9ee2824dd69327db": 1798423715.1247861,
+  "ea6ad3d334dccd2e": 1798423715.1247861,
+  "974f88f79a383d7d": 1798423715.1247861,
+  "76cbfdb11099c3d5": 1798423715.1247861,
+  "bf43eef92dd302ef": 1798423715.1247861
  },
  "recent": [
   {
@@ -517,6 +526,21 @@
    "key": "surge synth team ob-xf",
    "title": "surge synth team ob xf free open source ob x emulation mpe 1 1",
    "ts": 1798377761.5323784
+  },
+  {
+   "key": "befaco ark",
+   "title": "befaco ark major 1 1 engines eurorack groovebox open source",
+   "ts": 1798423754.9077806
+  },
+  {
+   "key": "behringer pro-800",
+   "title": "behringer pro 800 open source custom pro 8000 multi timbral mpe firmware",
+   "ts": 1798423759.3437583
+  },
+  {
+   "key": "razmasynth telewizor 26",
+   "title": "razmasynth telewizor 26",
+   "ts": 1798423764.1365507
   }
  ],
  "deals": [],
@@ -1523,6 +1547,37 @@
    "reported": true,
    "approved": false,
    "at": 1798410134.4019177
+  },
+  "9ee2824dd69327db": {
+   "id": "9ee2824dd69327db",
+   "title": "Get Your Hands on Kai Tracid’s TB-303 as a Free Plugin",
+   "url": "https://www.gearnews.com/kai-tracids-tb-303-synth/",
+   "source": "Gearnews",
+   "summary": "What could be better than a free Roland TB-303 plugin? How about one that models acid trance artist Kai Tracid’s TB-303? Kai Tracid’s TB-303 Looks like Santa’s come twice this year. Once on December 25 and again on the 28th, when he arrived in a bright yellow smiley face T-shirt, fractal-print hat and with pupils the size of dinner plates. I’m talking, of course, about Kai Tracid’s TB-303 , a freeware plugin that models not only Roland’s famous bassline synthesizer but the personal unit owned by acid trance artist Kai Tracid . Kai Tracid’s TB-303 · Source: Kai Tracid TB-303: Freeware Emulation",
+   "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/kai-tracid-tb-303-T.jpg",
+   "ts": 1798419546,
+   "reason": "ИИ-проект неизвестного разработчика",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "lemus kai tracid tb-303",
+    "title": "Kai Tracid TB-303: бесплатный эмулятор TB-303 от Lemus",
+    "summary": "Бесплатный плагин ro-303-mono от проекта Lemus моделирует Roland TB-303 и включает модель личного инструмента диджея и артиста Kai Tracid. Kai Tracid модифицировал свой аппарат синие светодиоды, подстроечные резисторы и новые резисторы, а его замеры добавлены в плагин. Плагин работает в AU, VST3, LV2 и standalone на Mac, Windows и Linux, а ROM для секвенсора необязателен.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "синтезатор",
+     "tb303",
+     "эмуляция"
+    ],
+    "reason": "ИИ-проект неизвестного разработчика"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798423735.9108703
   }
  },
  "stats": {
@@ -1535,6 +1590,11 @@
    "usd": 0.019625,
    "calls": 29,
    "posts": 3
+  },
+  "2026-12-28": {
+   "usd": 0.004727,
+   "calls": 7,
+   "posts": 3
   }
  },
  "last_stats": "2026-12-27",
@@ -1544,12 +1604,12 @@
    "lm": "Sun, 27 Dec 2026 20:54:12 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"e2df7aa156a02ec6a5bcbd67694661c501282e8043fcb5a21562e99461b19e99\"",
-   "lm": "Sun, 27 Dec 2026 21:45:13 GMT"
+   "etag": "W/\"0256aa1f73db4e1e698f6545df66dab916c2a56e4e07763ab4305c513b4270d8\"",
+   "lm": "Mon, 28 Dec 2026 02:08:31 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"e65b0045acd7fab1ac31b5880f6aa35c\"",
-   "lm": "Sun, 27 Dec 2026 17:00:03 GMT"
+   "etag": "W/\"0b6bc5841eccdc70705207ad90a244d1\"",
+   "lm": "Mon, 28 Dec 2026 00:59:10 GMT"
   },
   "CDM": {
    "etag": "\"48c888443b8d7c47ae8f0e7576a769a0\"",
@@ -1560,8 +1620,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798407345-0\"",
-   "lm": "Sun, 27 Dec 2026 21:35:45 GMT"
+   "etag": "\"1798418161-0\"",
+   "lm": "Mon, 28 Dec 2026 00:36:01 GMT"
   },
   "Production Expert": {
    "etag": "W/\"b602f1d114a2eeafdba6c05621d463a8\"",
@@ -1580,12 +1640,16 @@
    "lm": "Sun, 27 Dec 2026 21:00:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"b0fe84e9eea79289bdba5ce934543923\"",
-   "lm": "Sat, 26 Dec 2026 12:15:54 GMT"
+   "etag": "\"64e82f6bb583a49a19aa45f675dda724\"",
+   "lm": "Mon, 28 Dec 2026 00:26:49 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"b895097ab2c5db81e2bab5ca47005764\"",
    "lm": "Sat, 26 Dec 2026 10:53:15 GMT"
+  },
+  "Synth Anatomy": {
+   "etag": "W/\"d862946ac02eed523b29015a0348b05e\"",
+   "lm": "Mon, 28 Dec 2026 01:29:26 GMT"
   }
  }
 }
