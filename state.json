@@ -454,7 +454,16 @@
   "ea6ad3d334dccd2e": 1798423715.1247861,
   "974f88f79a383d7d": 1798423715.1247861,
   "76cbfdb11099c3d5": 1798423715.1247861,
-  "bf43eef92dd302ef": 1798423715.1247861
+  "bf43eef92dd302ef": 1798423715.1247861,
+  "fe8c1159c16129d0": 1798442535.3767033,
+  "823943adb0cbcd65": 1798442535.3767033,
+  "2b63b9bcd580d692": 1798442535.3767033,
+  "d8fd187a7b04045a": 1798442535.3767033,
+  "0e44df0f18702152": 1798442535.3767033,
+  "12f593fad838c914": 1798442535.3767033,
+  "307a473f56c9cdda": 1798442535.3767033,
+  "7d53c952bbef62d9": 1798442535.3767033,
+  "f40387162e3499bf": 1798442535.3767033
  },
  "recent": [
   {
@@ -544,7 +553,7 @@
   }
  ],
  "deals": [],
- "last_digest": "2026-12-27",
+ "last_digest": "2026-12-28",
  "sources": [
   "Bedroom Producers Blog",
   "CDM",
@@ -1578,6 +1587,68 @@
    "reported": true,
    "approved": false,
    "at": 1798423735.9108703
+  },
+  "2b63b9bcd580d692": {
+   "id": "2b63b9bcd580d692",
+   "title": "Six Channel Chorus Effect",
+   "url": "https://www.matrixsynth.com/2026/12/six-channel-chorus-effect.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by George B. \"Using a circuit board from a early 90's Lowrey Organ (MX-2) I repurposed the board as a stand alone chorus effect processor. (Analog) 6-channels of BBD delay lines with NE571 Companders. It even has a gate circuit on the output side. Each of the 6 LFO's can be speed adjusted independently. Each channel can be turned on or off. It's possible to send direct signals to",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uFBPj-5Y7jqUmJ8Dv86pKfqmHPv-W1axPvQxqEDVw-tfsBxc6RGqdM0fx7PuNf7kcfQBl5Dzgbevtmyc3iNtz90tDToY1JzjKikIb8Krk2rcAr=w1200-h630-n-k-no-nu",
+   "ts": 1798424088,
+   "reason": "самоделка в одном экземпляре",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "lowrey mx-2 six channel chorus",
+    "title": "Six Channel Chorus Effect: самодельный хорус на плате Lowrey MX-2",
+    "summary": "Самодельный аналоговый шестиканальный хорус, собранный на плате из органа Lowrey MX-2 начала 90-х. В нём шесть линий задержки на BBD с компандерами NE571, у каждого канала свой LFO с регулируемой скоростью и возможность включать или выключать канал. На выходе есть гейт.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "хорус",
+     "самоделка",
+     "аналог",
+     "эффекты",
+     "bbd"
+    ],
+    "reason": "самоделка в одном экземпляре"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798442553.8144577
+  },
+  "307a473f56c9cdda": {
+   "id": "307a473f56c9cdda",
+   "title": "FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)",
+   "url": "https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/",
+   "source": "Rekkerd",
+   "summary": "W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered for free for the next few days only. Celebrate the holidays with the Creative Producer Christmas Bundle – our gift to you, completely FREE for a limited time! This festive collection [...] The post FREE: Creative Producer Christmas Bundle by W.A. Production (limited time) appeared first on Rekkerd.org .",
+   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/WA-Production-Creative-Producer-Christmas-Bundle.jpg",
+   "ts": 1798435557,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "w.a. production creative producer christmas bundle",
+    "title": "FREE: Creative Producer Christmas Bundle от W.A. Production — бесплатный новогодний набор",
+    "summary": "W.A. Production выпустила бесплатный праздничный набор Creative Producer Christmas Bundle. В него входят 2 креативных плагина, 5 сэмплпаков разных жанров, пошаговый курс по UK Garage и 3 шаблона проекта для FL Studio, Ableton и Logic Pro. Общая стоимость входящих в набор продуктов указана как $288.90.",
+    "price": "бесплатно до 10 января 2027 года",
+    "importance": 3,
+    "hashtags": [
+     "бесплатно",
+     "vst",
+     "сэмплы",
+     "плагины",
+     "wamproduction"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798442580.323288
   }
  },
  "stats": {
@@ -1592,24 +1663,24 @@
    "posts": 3
   },
   "2026-12-28": {
-   "usd": 0.004727,
-   "calls": 7,
+   "usd": 0.010301,
+   "calls": 16,
    "posts": 3
   }
  },
- "last_stats": "2026-12-27",
+ "last_stats": "2026-12-28",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"0f787516270df429fed19f5410f2fe81\"",
-   "lm": "Sun, 27 Dec 2026 20:54:12 GMT"
+   "etag": "W/\"4da479d8ec41d7eadbae7ef42b1ca64e\"",
+   "lm": "Mon, 28 Dec 2026 03:09:37 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"0256aa1f73db4e1e698f6545df66dab916c2a56e4e07763ab4305c513b4270d8\"",
-   "lm": "Mon, 28 Dec 2026 02:08:31 GMT"
+   "etag": "W/\"38649e96d3b83974a76af876ecb93d35d02eb32b781d4b53f4625f9e9d6909d9\"",
+   "lm": "Mon, 28 Dec 2026 03:02:17 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"0b6bc5841eccdc70705207ad90a244d1\"",
-   "lm": "Mon, 28 Dec 2026 00:59:10 GMT"
+   "etag": "W/\"518593dece4c9cbfd27b0766541e2b4d\"",
+   "lm": "Mon, 28 Dec 2026 07:00:03 GMT"
   },
   "CDM": {
    "etag": "\"48c888443b8d7c47ae8f0e7576a769a0\"",
@@ -1620,8 +1691,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798418161-0\"",
-   "lm": "Mon, 28 Dec 2026 00:36:01 GMT"
+   "etag": "\"1798439778-0\"",
+   "lm": "Mon, 28 Dec 2026 06:36:18 GMT"
   },
   "Production Expert": {
    "etag": "W/\"b602f1d114a2eeafdba6c05621d463a8\"",
@@ -1640,8 +1711,8 @@
    "lm": "Sun, 27 Dec 2026 21:00:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"64e82f6bb583a49a19aa45f675dda724\"",
-   "lm": "Mon, 28 Dec 2026 00:26:49 GMT"
+   "etag": "\"dfcb9273fc94855f9f174bd8f3f80938\"",
+   "lm": "Mon, 28 Dec 2026 07:03:18 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"b895097ab2c5db81e2bab5ca47005764\"",
