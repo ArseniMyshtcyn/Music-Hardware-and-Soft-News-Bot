@@ -463,7 +463,18 @@
   "12f593fad838c914": 1798442535.3767033,
   "307a473f56c9cdda": 1798442535.3767033,
   "7d53c952bbef62d9": 1798442535.3767033,
-  "f40387162e3499bf": 1798442535.3767033
+  "f40387162e3499bf": 1798442535.3767033,
+  "ae81f53eaf765f13": 1798453320.0097961,
+  "b66da54ba8e8d170": 1798453320.0097961,
+  "d21c2d483fa26cfd": 1798453320.0097961,
+  "4dd6d8fb29f23e05": 1798453320.0097961,
+  "8f5c699bbd426863": 1798453320.0097961,
+  "c9683834cff5e1b3": 1798453320.0097961,
+  "3f5920295ac4c13a": 1798453320.0097961,
+  "ab0afdef7451d4dc": 1798453320.0097961,
+  "c4b196afe1b154ef": 1798453320.0097961,
+  "63735d6678e883e4": 1798453320.0097961,
+  "a9f54a2533018208": 1798453320.0097961
  },
  "recent": [
   {
@@ -550,9 +561,52 @@
    "key": "razmasynth telewizor 26",
    "title": "razmasynth telewizor 26",
    "ts": 1798423764.1365507
+  },
+  {
+   "key": "jmk music pedals clockstep multi",
+   "title": "jmk music pedals clockstep multi",
+   "ts": 1798453363.8679252
+  },
+  {
+   "key": "expressive e zebra 3 expressive suite",
+   "title": "expressive e zebra 3 expressive suite",
+   "ts": 1798453368.1214068
   }
  ],
- "deals": [],
+ "deals": [
+  {
+   "id": "b66da54ba8e8d170",
+   "title": "Save 85% on Troy Bundle for Omnisphere 3 by Vicious Antelope",
+   "url": "https://rekkerd.org/troy-bundle-for-omnisphere-3-by-vicious-antelope-on-sale/",
+   "source": "Rekkerd",
+   "summary": "VST Alarm has announced an exclusive promotion on a comprehensive collection of sounds for the Omnisphere virtual instrument from Spectrasonics. Troy Bundle for Omnisphere 3 by Vicious Antelope is on sale for only $19 USD for the next few days. You gain hundreds of premium presets spanning 12 complete thematic soundbanks created for modern cinematic [...] The post Save 85% on Troy Bundle for Omnis",
+   "ts": 1798452392
+  },
+  {
+   "id": "d21c2d483fa26cfd",
+   "title": "Excite Audio’s VISION 4X analyzer plugin on sale for $49 USD",
+   "url": "https://rekkerd.org/excite-audio-vision-4x-analyzer-plugin-sale/",
+   "source": "Rekkerd",
+   "summary": "Plugin Boutique has launched an exclusive limited time Advent sale on Excite Audio’s audio analyzer developed in collaboration with Noisia, offering up to 50% off regular for the next few days. A powerful visual analysis plugin with maximum precision, VISION 4X allows you to get a deeper understanding of your sound than ever before. VISION [...] The post Excite Audio’s VISION 4X analyzer plugin on",
+   "ts": 1798448960
+  },
+  {
+   "id": "4dd6d8fb29f23e05",
+   "title": "Save 75% on Model 77 Dual Layer Synth by Softube",
+   "url": "https://rekkerd.org/model-77-dual-layer-synthesizer-by-softube-sale/",
+   "source": "Rekkerd",
+   "summary": "As part of an End of Year promotion, Plugin Boutique is offering a 75% discount on Softube’s virtual instrument which brings the authentic sound, interactions, and performance of three famed Japanese hardware units from 1977. The Model 77 Dual Layer Synth comes with a redesigned, intuitive new interface for an improved and modern workflow. Model [...] The post Save 75% on Model 77 Dual Layer Synth",
+   "ts": 1798446116
+  },
+  {
+   "id": "8f5c699bbd426863",
+   "title": "Save 60% on Admiral Quality’s instruments and effects",
+   "url": "https://rekkerd.org/admiral-quality-instruments-and-effects-on-sale/",
+   "source": "Rekkerd",
+   "summary": "Admiral Quality is offering a limited time discount on all of its audio plugins through January 2nd, 2027. Admiral Quality are a small, independent music plug-in developer dedicated to producing highly accurate, innovative and convincing software emulations of sounds produced and processed by vintage analog electronics. While we don’t attempt to exactly clone any particular [...] The post Save 60%",
+   "ts": 1798412481
+  }
+ ],
  "last_digest": "2026-12-28",
  "sources": [
   "Bedroom Producers Blog",
@@ -570,7 +624,7 @@
   "Synthtopia"
  ],
  "soft_day": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "count": 1
  },
  "tg_offset": 929627172,
@@ -1649,6 +1703,99 @@
    "reported": true,
    "approved": false,
    "at": 1798442580.323288
+  },
+  "c9683834cff5e1b3": {
+   "id": "c9683834cff5e1b3",
+   "title": "2Rule updates TugMultiEffect to v2.1",
+   "url": "https://www.kvraudio.com/news/2rule-updates-tugmultieffect-to-v2-1-70859?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70859",
+   "source": "KVR Audio",
+   "summary": "2Rule has released version 2.1 of TugMultiEffect , a multi-effect plug-in where you place effects on a canvas and wire them together freely instead of using a fixed chain. It has 16 effects, including reverb, delay, pitch shifter, resonator, modal bank, ducker and gate. New in version 2.1: Feedback loops: an effect can feed back into itself or into an earlier effect. The way back takes one sample, whatever the buffer size, or up to a second. Every cable has a Time, up to 1000 ms, that delays only that path. LFOs, macros and the sidechain envelope can modulate a cable's Level and Time. Hold the",
+   "image": "https://static.kvraudio.com/i/b/screenshot_2023-05-09_at_19_19_46.png",
+   "ts": 1798369001,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "update",
+    "category": "software",
+    "product_key": "2rule tugmultieffect",
+    "title": "2Rule обновила TugMultiEffect до v2.1: обратные связи и задержки на кабелях",
+    "summary": "Вышла версия 2.1 мультиэффекта TugMultiEffect, в котором эффекты размещаются на холсте и соединяются произвольно, а не в фиксированной цепочке. Обновление добавляет петли обратной связи, задержку по времени (до 1000 мс) для каждого кабеля и модуляцию уровня и времени кабелей через LFO, макросы и сайдчейн-огибающую. В версии также исправлены расстройка ручки Semi у Pitch Shifter и изменение звучания нескольких эффектов на частотах 88,2 кГц и выше.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "мультиэффект",
+     "обновление",
+     "плагин",
+     "2rule"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798453363.4337125
+  },
+  "a9f54a2533018208": {
+   "id": "a9f54a2533018208",
+   "title": "UnsetLab updates Hertz Sync to v1.7.6 with VST3 DAW bridge and Factory upgrades",
+   "url": "https://www.kvraudio.com/news/unsetlab-updates-hertz-sync-to-v1-7-6-with-vst3-daw-bridge-and-factory-upgrades-70856?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70856",
+   "source": "KVR Audio (free)",
+   "summary": "UnsetLab has updated Hertz Sync , an offline sample, MIDI and preset manager for Windows x64 and macOS (Apple Silicon), to v1.7.6. The main addition is Hertz Sync Connect (VST3), a local real-time bridge that syncs tempo, key, tonal balance, and transients with your open DAW session so every audition stays locked to your track (Pro feature) . New in v1.7.6 Factory upgrades : One-click hardware sampler export presets for Elektron Digitakt, Octatrack, Akai MPC, Roland SP-404 MKII, and OP-1 / KO II; offline audio clean & repair with instant A/B preview; built-in system audio capture; reference-tr",
+   "image": "https://static.kvraudio.com/i/b/pro-shot-1-library-sync.png",
+   "ts": 1798451498,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "unsetlab hertz sync",
+    "title": "UnsetLab Hertz Sync 1.7.6: VST3-мост для DAW и обновление Factory",
+    "summary": "UnsetLab выпустила версию 1.7.6 своего офлайн-менеджера семплов, MIDI-файлов и пресетов для Windows x64 и macOS (Apple Silicon). Главное нововведение — Hertz Sync Connect (VST3), локальный мост в реальном времени, который синхронизирует темп, тональность, тональный баланс и транзиенты с открытым сеансом DAW (функция Pro). Также добавлены экспорт пресетов для Elektron Digitakt, Octatrack, Akai MPC, Roland SP-404 MKII и OP-1 / KO II, очистка и ремонт аудио с A/B-прослушиванием, сопоставление с эталонным треком и перетаскивание областей волновой формы прямо в DAW.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "менеджерсэмплов",
+     "vst",
+     "семплы",
+     "миди",
+     "обновление"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798453363.4337564
+  },
+  "ab0afdef7451d4dc": {
+   "id": "ab0afdef7451d4dc",
+   "title": "MoReVoX releases WERKAN EQ effect plugin for macOS",
+   "url": "https://rekkerd.org/morevox-releases-werkan-eq-effect-plugin-for-macos/",
+   "source": "Rekkerd",
+   "summary": "MoReVoX has introduced a vintage studio equalizer effect plugin inspired by a rare German equalizer of the late seventies. The original unit has lived in the same studio for many years. It was sampled setting after setting, and the plug-in matches it curve on curve, within 0.1 dB. Wide curves that sound like music. Cuts [...] The post MoReVoX releases WERKAN EQ effect plugin for macOS appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/MoReVoX-WERKAN-EQ.jpg",
+   "ts": 1798447338,
+   "reason": "софт, важность 2/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "morevox werkan eq",
+    "title": "MoReVoX WERKAN EQ: эмуляция винтажного немецкого эквалайзера для macOS",
+    "summary": "Плагин WERKAN EQ эмулирует редкий немецкий студийный эквалайзер конца 70-х, снятый сэмплированием по настройкам и совпадающий с оригиналом в пределах 0,1 дБ. Есть два полки (60 Hz и 10 kHz) и до четырёх полностью перестраиваемых колоколов от 15 Hz до 20 kHz, а также регуляторы гармоник и аналоговости, добавленные Sabino Cannone. В комплекте 60 пресетов для разных инструментов, микшбуса и мастеринга. Доступен в форматах VST3, AU и AAX для macOS.",
+    "price": "$9 USD до 2 января 2027 года (обычно $39 USD), доступна бесплатная 20-дневная демо-версия; WERKAN EQ FREE с двумя полками и одним широким колоколом на 1 kHz",
+    "importance": 2,
+    "hashtags": [
+     "эквалайзер",
+     "vst",
+     "плагин",
+     "мастеринг",
+     "бесплатно"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798453363.4337864
   }
  },
  "stats": {
@@ -1663,9 +1810,9 @@
    "posts": 3
   },
   "2026-12-28": {
-   "usd": 0.010301,
-   "calls": 16,
-   "posts": 3
+   "usd": 0.01597,
+   "calls": 23,
+   "posts": 5
   }
  },
  "last_stats": "2026-12-28",
@@ -1675,12 +1822,12 @@
    "lm": "Mon, 28 Dec 2026 03:09:37 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"38649e96d3b83974a76af876ecb93d35d02eb32b781d4b53f4625f9e9d6909d9\"",
-   "lm": "Mon, 28 Dec 2026 03:02:17 GMT"
+   "etag": "W/\"fcba5349b55b39a00595596e7ce49d57418030a915cebfbae399fc724f2344b9\"",
+   "lm": "Mon, 28 Dec 2026 08:04:04 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"518593dece4c9cbfd27b0766541e2b4d\"",
-   "lm": "Mon, 28 Dec 2026 07:00:03 GMT"
+   "etag": "W/\"211762ddeb08923c637a255fc582e727\"",
+   "lm": "Mon, 28 Dec 2026 09:33:44 GMT"
   },
   "CDM": {
    "etag": "\"48c888443b8d7c47ae8f0e7576a769a0\"",
@@ -1691,11 +1838,11 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798439778-0\"",
-   "lm": "Mon, 28 Dec 2026 06:36:18 GMT"
+   "etag": "\"1798450583-0\"",
+   "lm": "Mon, 28 Dec 2026 09:36:23 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"b602f1d114a2eeafdba6c05621d463a8\"",
+   "etag": "W/\"1e787c42dc8072906f0f40c4d2901bb7\"",
    "lm": ""
   },
   "Mix": {
@@ -1704,15 +1851,15 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Sun, 27 Dec 2026 21:00:02 GMT"
+   "lm": "Mon, 28 Dec 2026 10:04:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Sun, 27 Dec 2026 21:00:02 GMT"
+   "lm": "Mon, 28 Dec 2026 10:04:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"dfcb9273fc94855f9f174bd8f3f80938\"",
-   "lm": "Mon, 28 Dec 2026 07:03:18 GMT"
+   "etag": "\"0b4473c9583f8878476e04593d9b091a\"",
+   "lm": "Mon, 28 Dec 2026 10:16:24 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"b895097ab2c5db81e2bab5ca47005764\"",
