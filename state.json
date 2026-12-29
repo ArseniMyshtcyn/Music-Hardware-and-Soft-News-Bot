@@ -540,7 +540,16 @@
   "4a5c24e89ded1049": 1798496524.686678,
   "d5d449ebf8e013dc": 1798496524.686678,
   "839d09fc3f1ed7ce": 1798496524.686678,
-  "d40d01dc968e3364": 1798496524.686678
+  "d40d01dc968e3364": 1798496524.686678,
+  "8262171cec8d1941": 1798511074.869194,
+  "50c728520f762a08": 1798511074.869194,
+  "b193d3b0239fe9a7": 1798511074.869194,
+  "68da6aeaa0f823c2": 1798511074.869194,
+  "bba1a0864d5cd522": 1798511074.869194,
+  "f72d125aff65714f": 1798511074.869194,
+  "f1dccd27ba000ee6": 1798511074.869194,
+  "1e1471c772bde92f": 1798511074.869194,
+  "96469739f4119ad4": 1798511074.869194
  },
  "recent": [
   {
@@ -2519,6 +2528,99 @@
    "reported": true,
    "approved": false,
    "at": 1798496632.6896617
+  },
+  "68da6aeaa0f823c2": {
+   "id": "68da6aeaa0f823c2",
+   "title": "Free Alternative Firmware Brings New Features To Behringer’s PRO-800 Synth",
+   "url": "https://www.synthtopia.com/content/2026/12/28/free-alternative-firmware-brings-new-features-to-behringers-pro-800-synth/",
+   "source": "Synthtopia",
+   "summary": "An experimental, unofficial firmware project adds two-layer operation, MPE, polyphonic aftertouch, expanded modulation and sequencing to Behringer’s PRO-800 synthesizer, with a browser-based editor and patch tools.… Read More Free Alternative Firmware Brings New Features To Behringer’s PRO-800 Synth",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2023/10/behringer-pro-800.jpg",
+   "ts": 1798497361,
+   "reason": "хобби-проект, неофициальная прошивка",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "hardware",
+    "product_key": "behringer pro-800",
+    "title": "PRO-8000: неофициальная прошивка для Behringer PRO-800 с MPE и двумя слоями",
+    "summary": "Неофициальная бесплатная прошивка PRO-8000 для восьмиголосного аналогового синтезатора Behringer PRO-800, написанная с нуля автором Klaine. Добавляет два слоя с режимами split, stack и MIDI-каналами, поддержку MPE и полифонического эфтертача, секвенсор до 64 шагов и 128 ячеек патчей. Есть браузерный WebMIDI-редактор и банк из 73 пресетов.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "прошивка",
+     "behringer",
+     "midi",
+     "бесплатно"
+    ],
+    "reason": "хобби-проект, неофициальная прошивка"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798511090.7623026
+  },
+  "f72d125aff65714f": {
+   "id": "f72d125aff65714f",
+   "title": "Free Browser Tool Manages Roland TR-8S Samples, Kits & Patterns Over USB",
+   "url": "https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/",
+   "source": "Synthtopia",
+   "summary": "Lihuel Sosa's free WebMIDI tool transfers samples to the Roland TR-8S over USB and adds tools for organizing, backing up and moving Kits and Patterns.… Read More Free Browser Tool Manages Roland TR-8S Samples, Kits & Patterns Over USB",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2019/06/roland-tr-8s.png",
+   "ts": 1798499898,
+   "reason": "утилита неизвестного автора",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "lihuel sosa tr-8s sample manager",
+    "title": "Бесплатный браузерный менеджер семплов для Roland TR-8S: Kits и Patterns по USB",
+    "summary": "Lihuel Sosa обновил бесплатную браузерную утилиту TR-8S Sample Manager для драм-машины Roland TR-8S. Теперь она умеет создавать резервные копии, упорядочивать и переносить Kits и Patterns, а также загружать семплы по USB без извлечения SD-карты. Работает в Chrome, Edge или Brave локально, без аккаунта и загрузки аудио на сервер.",
+    "price": "Бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "roland",
+     "tr8s",
+     "драммашина",
+     "семплы",
+     "бесплатно"
+    ],
+    "reason": "утилита неизвестного автора"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798511099.11501
+  },
+  "96469739f4119ad4": {
+   "id": "96469739f4119ad4",
+   "title": "Behringer Pro-800 Alternative Firmware Adds MPE & Layers!",
+   "url": "https://www.gearnews.com/behringer-pro-800-synth/",
+   "source": "Gearnews",
+   "summary": "Own a Behringer Pro-800? Then you’re in luck, as Klaine’s Pro-8000 firmware turns it into a powerful beast of a synth. An even beastlier synth! Behringer Pro-800 Behringer Pro-800 Alternative Firmware Clone of Prophet-600 Now Shipping! Pro-800 More Information Behringer Pro-800 Alternative Firmware Earlier this year, Behringer announced that it was making some future products open source . What it didn’t really advertise was that it had already done it for some existing instruments, including the extremely popular Pro-800 . An eight-voice remake of the Sequential Circuits Prophet-600 boosted w",
+   "image": "https://cdn-uploads.gearnews.com/uploads/2023/04/klaine-pro-8000-T.jpg",
+   "ts": 1798507380,
+   "reason": "хобби-проект, неизвестный автор",
+   "a": {
+    "relevant": false,
+    "kind": "update",
+    "category": "software",
+    "product_key": "behringer pro-800",
+    "title": "Прошивка Pro-8000 для Behringer PRO-800: MPE и слои",
+    "summary": "Открытая экспериментальная прошивка Pro-8000 от разработчика Klaine добавляет Behringer PRO-800 два LFO на слой с восемью формами, включая trance gate, и четыре огибающие на голос (ADSR или DAHDSR). Также поддерживаются MPE и полифоническое послекасание. Прошивка доступна бесплатно на GitHub, автор предупреждает о возможном риске для инструмента.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "behringer",
+     "прошивка",
+     "mpe",
+     "бесплатно"
+    ],
+    "reason": "хобби-проект, неизвестный автор"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798511110.6055694
   }
  },
  "stats": {
@@ -2536,21 +2638,26 @@
    "usd": 0.051174,
    "calls": 73,
    "posts": 13
+  },
+  "2026-12-29": {
+   "usd": 0.005229,
+   "calls": 7,
+   "posts": 0
   }
  },
  "last_stats": "2026-12-28",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"ccace2cfe6503dd5d00e9c97a871c7a5\"",
-   "lm": "Mon, 28 Dec 2026 22:20:16 GMT"
+   "etag": "W/\"596b721e9e86d70a4b6e413c0c23600b\"",
+   "lm": "Tue, 29 Dec 2026 00:03:17 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"d38e14f076222d3a4e3a799e4c8df971c8b92e63e1170796544cfa826a057fa1\"",
-   "lm": "Mon, 28 Dec 2026 22:18:26 GMT"
+   "etag": "W/\"913cc8ea50471be2e1d03bf985f6856751635ed9b91f2dd86c18841c2fbb8853\"",
+   "lm": "Tue, 29 Dec 2026 02:01:32 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"0fa0169d2a1c524375b07d81d64cb597\"",
-   "lm": "Mon, 28 Dec 2026 16:00:03 GMT"
+   "etag": "W/\"46cb9ec6d89687b6890fd2df8b49fb57\"",
+   "lm": "Tue, 29 Dec 2026 01:23:00 GMT"
   },
   "CDM": {
    "etag": "\"e6e1ba975442bd5d19a0785e4517cbd9\"",
@@ -2561,8 +2668,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798493830-0\"",
-   "lm": "Mon, 28 Dec 2026 21:37:10 GMT"
+   "etag": "\"1798504640-0\"",
+   "lm": "Tue, 29 Dec 2026 00:37:20 GMT"
   },
   "Production Expert": {
    "etag": "W/\"0f8f4d6bf9e06d5d6fa29138b2e3dc1a\"",
