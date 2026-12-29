@@ -571,7 +571,34 @@
   "3afdeda8497c34de": 1798559187.2285078,
   "d4e921904fb66b30": 1798559187.2285078,
   "1627595a04ae1764": 1798559187.2285078,
-  "8f3487ffe325e369": 1798561326.4307249
+  "8f3487ffe325e369": 1798561326.4307249,
+  "7604038fdd8bb299": 1798572131.739257,
+  "3ea0df934e80c108": 1798572131.739257,
+  "4756a7bcad46dd49": 1798572131.739257,
+  "7e233b85d0fad0a6": 1798572131.739257,
+  "5a1e4bddd39f4303": 1798572131.739257,
+  "e7090f54b6ea663b": 1798572131.739257,
+  "4c0b0e9a78cfa730": 1798572131.739257,
+  "6d8ffe432a3d4559": 1798572131.739257,
+  "ba9f8645d07a81d0": 1798572131.739257,
+  "09ba05b6e731784f": 1798572131.739257,
+  "ea0f2753673c3086": 1798572131.739257,
+  "88a7f062fbfb96d6": 1798572131.739257,
+  "1248702470650bcf": 1798572131.739257,
+  "c89eef11e22f0646": 1798572131.739257,
+  "cf291dd6cbf7b918": 1798572131.739257,
+  "1ba1ff75ad645813": 1798572131.739257,
+  "8f24ef2a5cb9adee": 1798572131.739257,
+  "5177156597e1e734": 1798572131.739257,
+  "d89491c09b92daf3": 1798572131.739257,
+  "25066744764ac54a": 1798572131.739257,
+  "a90ecd4eb7c8ad85": 1798572131.739257,
+  "2d06d8a102544ba0": 1798572131.739257,
+  "df9b858f4048f2a2": 1798572131.739257,
+  "b10c21873641d3b1": 1798572131.739257,
+  "8b9273e5cd6bf836": 1798572131.739257,
+  "a7e8d98608389e1b": 1798572131.739257,
+  "34984097817f9228": 1798572131.739257
  },
  "recent": [
   {
@@ -733,6 +760,26 @@
    "key": "the usual suspects draco",
    "title": "usual suspects draco roland d 70 super la emulator in closed alpha",
    "ts": 1798561339.2208786
+  },
+  {
+   "key": "lightreft concrete",
+   "title": "lightreft concrete drive analog filtering midi control",
+   "ts": 1798572250.4397707
+  },
+  {
+   "key": "tal sampler v5",
+   "title": "tal sampler v5",
+   "ts": 1798572255.8773398
+  },
+  {
+   "key": "behringer jt-4000 micro",
+   "title": "custom firmware behringer jt 4000 micro open source c sdk",
+   "ts": 1798572261.5976167
+  },
+  {
+   "key": "the usual suspects bluegiant goldfinger soniqvx",
+   "title": "usual suspects makes three classic synth emulators free",
+   "ts": 1798572267.3364627
   }
  ],
  "deals": [],
@@ -754,500 +801,11 @@
  ],
  "soft_day": {
   "date": "2026-12-29",
-  "count": 3
+  "count": 5
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "35b608a1b997af27": {
-   "id": "35b608a1b997af27",
-   "title": "Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
-   "url": "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/",
-   "source": "Bedroom Producers Blog",
-   "summary": "Early 90s Ambient Techno gives you 47 synth loops and 17 pad loops to chop, layer, mangle, or do whatever you like with. Loopmasters is giving away the £29.95 sample pack until January 3, 2027, at 11:59 p.m. PST. Thank you, Brian, for sharing this one with the BPB community in our Deals & Freebies [...] View post: Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
-   "image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/Loopmasters-Early-90s-Ambient-Techno.jpg",
-   "ts": 1798282395,
-   "reason": "сэмплпак, не инструмент и не эффект",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "loopmasters early 90s ambient techno",
-    "title": "Loopmasters: бесплатный сэмплпак Early 90s Ambient Techno с TB-303 и Juno-60",
-    "summary": "Loopmasters раздаёт бесплатно сэмплпак Early 90s Ambient Techno, в котором 47 синт-лупов и 17 пэд-лупов для нарезки, наслоения и обработки. По тексту в названии упоминаются TB-303 и Juno-60. Раздача действует до 3 января 2027 года, 23:59 по PST.",
-    "price": "бесплатно до 3 января 2027, 23:59 PST (обычная цена £29.95)",
-    "importance": 2,
-    "hashtags": [
-     "сэмплы",
-     "бесплатно",
-     "ambientechno",
-     "tb303",
-     "juno60"
-    ],
-    "reason": "сэмплпак, не инструмент и не эффект"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798303962.0106304
-  },
-  "ff3dee99d909a5a3": {
-   "id": "ff3dee99d909a5a3",
-   "title": "Classic Korg MonoPoly with Tubbutec / Midi Upgrade AWESOME!!!",
-   "url": "https://www.matrixsynth.com/2026/12/classic-korg-monopoly-with-tubbutec.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Seventy Three Records Music via this eBay listing \"This synth is in GREAT condition... No dead keys, no battery leakage, no dead voices. The tubbutec ModyPoly MIDI I/O mod was installed which adds midi functionality plus a LOT more. Full details at the tubbutec website. If you are unaware of the mod, please go check it out, it really takes this legendary synth to a whole new",
-   "image": "https://img.youtube.com/vi/noRMuZtmSJM/default.jpg",
-   "ts": 1798302520,
-   "reason": "видео-демо старого синта",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "korg monopoly",
-    "title": "Korg MonoPoly с модом tubbutec ModyPoly MIDI I/O: видео с eBay",
-    "summary": "Видеодемо винтажного Korg MonoPoly, который продаётся на eBay в состоянии «GREAT condition». В синтезаторе установлена модификация tubbutec ModyPoly, добавляющая MIDI I/O и ряд других функций. Текст описывает только объявление о продаже, новых продуктов в нём нет.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "синтезатор",
-     "korg",
-     "midi",
-     "винтаж",
-     "модификация"
-    ],
-    "reason": "видео-демо старого синта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798303983.44713
-  },
-  "a3f3f685add11fc0": {
-   "id": "a3f3f685add11fc0",
-   "title": "Genki Instruments Katla & Friends | Winterdagen & The Yes Please",
-   "url": "https://www.matrixsynth.com/2026/12/genki-instruments-katla-friends.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Winterdagen \"Happy Holidays! My friend Rob (aka The Yes Please) and I have a tradition of getting together around Christmastime to write a piece of music, and this year we wrote two! For this first one, we invited two friends to join us in playing it, and we're so happy with how it turned out! The piece is built around some chords on the Genki Instruments Katla synthesizer, which",
-   "image": "https://img.youtube.com/vi/KgSIOjBOeeg/default.jpg",
-   "ts": 1798302938,
-   "reason": "видео-демо давно продающегося синта",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "genki instruments katla",
-    "title": "Genki Instruments Katla: музыкальное видео Winterdagen и The Yes Please",
-    "summary": "Winterdagen и The Yes Please записали праздничную композицию, построенную на аккордах синтезатора Genki Instruments Katla. В исполнении участвуют ещё два приглашённых музыканта. Текст новости не содержит анонса самого инструмента.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "синтезатор",
-     "genkiinstruments",
-     "katla",
-     "видео"
-    ],
-    "reason": "видео-демо давно продающегося синта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798303987.4450605
-  },
-  "9e3056436c04f739": {
-   "id": "9e3056436c04f739",
-   "title": "Mateo Mena Builds Handmade Electronic Instruments That Blend Synthesis And Craft",
-   "url": "https://www.synthtopia.com/content/2026/12/26/mateo-mena-builds-handmade-electronic-instruments-that-blend-synthesis-and-craft/",
-   "source": "Synthtopia",
-   "summary": "Spanish sound artist Mateo Mena builds handmade electronic instruments that merge analog synthesis, traditional craft and natural phenomena, from modular Hypercubes to radio astronomy-inspired sound sculptures.… Read More Mateo Mena Builds Handmade Electronic Instruments That Blend Synthesis And Craft",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/mateo-mena-instrument.jpg",
-   "ts": 1798303156,
-   "reason": "авторские арт-инструменты без продажи",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "mateo mena hypercubes",
-    "title": "Mateo Mena: авторские рукотворные инструменты Hypercubes, Medusa и Triune",
-    "summary": "Испанский звуковой художник Мateo Mena создаёт рукотворные электронные инструменты, которые соединяют аналоговые схемы с ручной работой. Среди них модульный синтезатор Hypercubes из прозрачных соединяемых кубов, деревянный Medusa с латунным сенсорным интерфейсом и Serinette на основе старинной музыкальной шкатулки. В тексте говорится о выставках, мейкер-фейрах и наградах, но не указаны цены, продажа или доступность инструментов.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "синтезатор",
-     "модульный",
-     "авторскийинструмент",
-     "арт",
-     "самоделка"
-    ],
-    "reason": "авторские арт-инструменты без продажи"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798303990.890865
-  },
-  "89aa0472c861be7d": {
-   "id": "89aa0472c861be7d",
-   "title": "Dreadbox Alecto - 2 voice Drum Synth - SonicLAB Review",
-   "url": "https://www.matrixsynth.com/2026/12/dreadbox-alecto-2-voice-drum-synth.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by sonicstate \"We're looking at the ‪@Dreadbox-synths‬ Alecto a two-voice analog percussion synthesizer, here in its desktop form. It also comes as a solderless DIY kit, runs from USB power, and can be racked in Eurorack. Alecto is based around two identical voices with a patch bay, a common LFO, and a trigger sequencer using tempo-based divisions. Each voice moves from square",
-   "image": "https://img.youtube.com/vi/Gm7JlE-qlAc/default.jpg",
-   "ts": 1798303318,
-   "reason": "видео-демо давно продающегося синта",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "dreadbox alecto",
-    "title": "Dreadbox Alecto: двухголосый аналоговый перкуссионный синтезатор, обзор SonicLAB",
-    "summary": "Видеообзор аналогового перкуссионного синтезатора Dreadbox Alecto с двумя идентичными голосами, патч-беем, общим LFO и трек-секвенсором с делениями по темпу. Устройство выпускается в настольном исполнении, также доступно как набор для самостоятельной сборки без пайки, питается от USB и может быть установлено в Eurorack.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "драммашина",
-     "eurorack",
-     "аналог",
-     "перкуссия"
-    ],
-    "reason": "видео-демо давно продающегося синта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798303995.3602908
-  },
-  "b5689203bd479e1d": {
-   "id": "b5689203bd479e1d",
-   "title": "HoRNet RhyGenerator One MK2 Released - Free MIDI Rhythm Generator",
-   "url": "https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70824",
-   "source": "KVR Audio (free)",
-   "summary": "HoRNet Plugins has released RhyGenerator One MK2 , a permanently free MIDI rhythm generator and sequencer. Set the number of steps and hits to create an evenly distributed Euclidean pattern, shift the cycle while keeping its spacing, or edit individual steps and accents in Custom mode. Choose Note, Controller/CC, Arpeggio Up, Arpeggio Down or Chord output. The plug-in creates one MIDI sequence on channel 1 and follows the host transport. Arpeggio and Chord modes use incoming MIDI notes. The standalone app includes Play, BPM and named preset controls. Version 2.0.0 supports macOS 10.15 and late",
-   "image": "https://static.kvraudio.com/i/b/hornet-rhygenerator-one-mk2.png",
-   "ts": 1798297200,
-   "reason": "софт, лимит постов",
-   "a": {
-    "relevant": true,
-    "reason": "",
-    "kind": "free",
-    "category": "software",
-    "product_key": "hornet rhygenerator one mk2",
-    "title": "HoRNet RhyGenerator One MK2 — бесплатный MIDI-генератор ритмов",
-    "summary": "HoRNet Plugins выпустила RhyGenerator One MK2, бесплатный MIDI-генератор ритмов и секвенсор. Можно задать шаги и удары для равномерного евклидова паттерна, сдвигать цикл или редактировать отдельные шаги и акценты в режиме Custom. Доступны выходы Note, Controller/CC, Arpeggio Up, Arpeggio Down и Chord, плагин следует за транспортом хоста. Версия 2.0.0 работает в VST3, AAX и AU.",
-    "price": "бесплатно",
-    "importance": 3,
-    "hashtags": [
-     "midi",
-     "секвенсор",
-     "бесплатно",
-     "vst",
-     "евклидов ритм"
-    ]
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798304000.1939995
-  },
-  "36b02636c0a42434": {
-   "id": "36b02636c0a42434",
-   "title": "Making Sound Machines Plinky+ Polyphonic Touch Synthesizer",
-   "url": "https://www.matrixsynth.com/2026/12/making-sound-machines-plinky-polyphonic.html",
-   "source": "MATRIXSYNTH",
-   "summary": "via this listing Additional Perfect Circuit listings",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNZMSLAEROPLfbWYFfybwuYDs3lfmJWGumRIUsuHoF3Ic4bduylYtwCfYdvYP8BuXHFDvNaowgU7O6_el_OcoxGhDJv1_HWjdjcxb3GtP_BH78bhCF0PSGB-4cnjTvXQM4pY_dioGKYAu1VScNgUj_mgn8F-pvcwdRrCvkdcXmC_GamqMpCrd4/s72-c/1.webp",
-   "ts": 1798304044,
-   "reason": "нет содержания",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "hardware",
-    "product_key": "making sound machines plinky+",
-    "title": "Making Sound Machines Plinky+ — полифонический сенсорный синтезатор",
-    "summary": "Making Sound Machines представила Plinky+, полифонический сенсорный синтезатор. Управление устройством построено на касании.",
-    "price": "",
-    "importance": 3,
-    "hashtags": [
-     "синтезатор",
-     "полифонический",
-     "сенсорный",
-     "plinky"
-    ],
-    "reason": "нет содержания"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312945.3147683
-  },
-  "7cd5b05e51163c96": {
-   "id": "7cd5b05e51163c96",
-   "title": "Moffenzeef Stargazer Digital Drone Synthesizer (Red)",
-   "url": "https://www.matrixsynth.com/2026/12/moffenzeef-stargazer-digital-drone.html",
-   "source": "MATRIXSYNTH",
-   "summary": "via this listing Additional Perfect Circuit listings",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN02a1wk3S7sO7xnzGjO61j_dmcqqMxaWRp51UG_MCXw924g9kKZhnJZ1HKsBIEgDUqRJypIjMr1f2Dtnfg9qcs978HUzMhGQH9FbGwK-cC6-wZEZPxpiedltpt3XMZ8bV9FbjypwFl1-zZxLvvVXMxJn4cvpLxjUBw6YHYBXHSE6GMCCmzsbK/s72-c/1.jpg",
-   "ts": 1798304195,
-   "reason": "нет содержания",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "moffenzeef stargazer",
-    "title": "Moffenzeef Stargazer — цифровой дрон-синтезатор (красная версия)",
-    "summary": "Moffenzeef Stargazer — цифровой дрон-синтезатор, в данном случае в красном исполнении. Речь о доступном для покупки устройстве.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "дронсинтезатор",
-     "цифровой"
-    ],
-    "reason": "нет содержания"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312949.1847055
-  },
-  "66af376b2dc329ef": {
-   "id": "66af376b2dc329ef",
-   "title": "Moog Messenger Monophonic Analog Keyboard Synthesizer",
-   "url": "https://www.matrixsynth.com/2026/12/moog-messenger-monophonic-analog.html",
-   "source": "MATRIXSYNTH",
-   "summary": "via this listing Additional Perfect Circuit listings",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSKquzjweXecyZlbGTmpCtewJzlxPuUz3TFhxtK0e8kIeliKhO0LNM5iywDBDk1irsi2S_1XrpFoXPLq_R-TX3y1ib6kol2o6ojRYnXMtD7ZqvmeACTRpjA-EdqtAxkd1HGZqj3LJt2DXl9ItSXgKK6Nklkc8NjEsTkf8n7thfE_dWVlpmlNO5/s72-c/1.jpg",
-   "ts": 1798304310,
-   "reason": "нет содержания",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "hardware",
-    "product_key": "moog messenger",
-    "title": "Moog Messenger — монофонический аналоговый клавишный синтезатор",
-    "summary": "Moog Messenger — монофонический аналоговый клавишный синтезатор от Moog. Подробностей о функциях и новинке в источнике нет, поэтому публикация не рекомендуется.",
-    "price": "",
-    "importance": 3,
-    "hashtags": [
-     "синтезатор",
-     "моносинтезатор",
-     "аналог",
-     "moog"
-    ],
-    "reason": "нет содержания"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312954.170916
-  },
-  "2479717632a088c5": {
-   "id": "2479717632a088c5",
-   "title": "My Favourite 2026 Highlights in the World of Synths",
-   "url": "https://www.gearnews.com/my-2026-highlights-in-the-world-of-synths/",
-   "source": "Gearnews",
-   "summary": "As 2026 draws to a close, I take a look back at my highlights of the year in the world of synths! How on earth can we be at the end of 2026 already? I mean, it was just last week that we were soaking up one of the hottest summers ever, right? Weren’t we just at Superbooth? Didn’t I just unbox my ASM Leviasynth? I swear time moves faster the older you get. Well, let’s take a look back at some of the things that brought me great joy over the last 12 months. My Highlights of 2026 ASM Leviasynth Arturia MiniFreak 49 Keysolutions Sounds Traveler The Explosion of Vibe Coding and the FM-1 Akai MPC Sa",
-   "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/bestof2026.jpg",
-   "ts": 1798304400,
-   "reason": "статья-подборка, не анонс",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "arturia minifreak 49",
-    "title": "Итоги 2026 года: ASM Leviasynth, Arturia MiniFreak 49 и Keysolutions Traveler",
-    "summary": "Ретроспективная подборка автора о лучших синтезаторах 2026 года. Среди них ASM Leviasynth с цифровым алгоритмическим синтезом, аналоговым фильтром и сенсорным экраном, Arturia MiniFreak 49 с полноразмерной клавиатурой и сенсорной матрицей, а также Traveler от Keysolutions Sounds, вдохновлённый Moog Voyager, с несколькими осцилляторами и регулярными обновлениями.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "синтезатор",
-     "итоги года",
-     "arturia",
-     "asm",
-     "leviasynth"
-    ],
-    "reason": "статья-подборка, не анонс"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312959.731506
-  },
-  "d460f0b4bc6eba3d": {
-   "id": "d460f0b4bc6eba3d",
-   "title": "Moog Grandmother Semi-Modular Analog Keyboard Synthesizer",
-   "url": "https://www.matrixsynth.com/2026/12/moog-grandmother-semi-modular-analog.html",
-   "source": "MATRIXSYNTH",
-   "summary": "via this listing Additional Perfect Circuit listings",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwlfdqUQDVBHL-egoyMAuK2DbkEiEoVvX1FfNDBoEw2MBso8Iec9eMW5gyne1rcFXEKXDWxYUL2D91OhgaA3COtJge6yk6ybzgNjzWka-Weq0Tqmcbs5hcgw8mzQkhJJEchtfA_KK8GQJTWjPG58EuUhSGrFMgFpXaD6YfFlfIPe92AYVOtf_/s72-c/1.jpg",
-   "ts": 1798304414,
-   "reason": "нет содержания",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "moog grandmother",
-    "title": "Moog Grandmother — полумодульный аналоговый клавишный синтезатор",
-    "summary": "Moog Grandmother — полумодульный аналоговый клавишный синтезатор. Новость содержит только ссылку на карточку товара у дилера.",
-    "price": "",
-    "importance": 3,
-    "hashtags": [
-     "синтезатор",
-     "полумодульный",
-     "аналог",
-     "moog"
-    ],
-    "reason": "нет содержания"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312963.7526882
-  },
-  "f5e3ca8f3bd7531f": {
-   "id": "f5e3ca8f3bd7531f",
-   "title": "L/RRY - Stereo-Field Morphing Synthesizer for the FM-1",
-   "url": "https://www.matrixsynth.com/2026/12/lrry-stereo-field-morphing-synthesizer.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by e y l v y You can find the M-VAVE FM-1 on Amazon. https://oscillr.github.io/LRRY/",
-   "image": "https://img.youtube.com/vi/punW0hfazUs/default.jpg",
-   "ts": 1798304466,
-   "reason": "нет содержания",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "oscillr l/rry",
-    "title": "L/RRY: стерео-морфинг синтезатор для M-VAVE FM-1",
-    "summary": "L/RRY описан как стерео-синтезатор с морфингом стереополя для контроллера M-VAVE FM-1. Разработчик публикует проект на GitHub-странице oscillr. Информация о функциях ограничена заголовком и ссылкой.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "синтезатор",
-     "миди-контроллер",
-     "vst",
-     "морфинг"
-    ],
-    "reason": "нет содержания"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312968.7085097
-  },
-  "b26d23ef8325e5bb": {
-   "id": "b26d23ef8325e5bb",
-   "title": "GeMa for M-VAVE FM-1 | Amen palette – evolving every 4 bars",
-   "url": "https://www.matrixsynth.com/2026/12/gema-for-m-vave-fm-1-amen-palette.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by VNY2X You can find the M-VAVE FM-1 on Amazon. \"GeMa turns the M-VAVE FM-1 into a hands-on generative groovebox that evolves while you play. This is the Amen palette at 164 BPM, evolving every four bars, recorded from the GeMa emulator. Buy GeMa on Ko-fi: https://ko-fi.com/s/c168467635 Firmware: https://gema.vny2x.com/download/ Free browser demo: https://gema.vny2x.com/ User",
-   "image": "https://img.youtube.com/vi/dIRK1M1wv28/default.jpg",
-   "ts": 1798304716,
-   "reason": "неизвестный разработчик",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "vny2x gema m-vave fm-1",
-    "title": "GeMa для M-VAVE FM-1: генеративный грувбокс с эволюцией паттернов",
-    "summary": "GeMa превращает MIDI-контроллер M-VAVE FM-1 в генеративный грувбокс, который меняется во время игры. В демо показана палитра Amen при 164 BPM с эволюцией каждые четыре такта. Продукт продаётся через Ko-fi, доступны прошивка и браузерная демоверсия.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "грувбокс",
-     "генеративный",
-     "midi",
-     "m-vave",
-     "прошивка"
-    ],
-    "reason": "неизвестный разработчик"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312973.558911
-  },
-  "017e0d4c8f3d3e2d": {
-   "id": "017e0d4c8f3d3e2d",
-   "title": "Android App Adds Scene-Linked LFOs And Recording Tools To Roland TR-1000 Drum Machine",
-   "url": "https://www.synthtopia.com/content/2026/12/26/android-app-adds-scene-linked-lfos-and-recording-tools-to-roland-tr-1000-drum-machine/",
-   "source": "Synthtopia",
-   "summary": "Senju is an independent Android app for Roland’s TR-1000 that adds scene-linked LFOs, scene morphing, waveform analysis and high-resolution recording with a 10-minute rollback buffer.… Read More Android App Adds Scene-Linked LFOs And Recording Tools To Roland TR-1000 Drum Machine",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2025/10/Roland-TR-1000-drum-machine.jpg",
-   "ts": 1798305720,
-   "reason": "неизвестный разработчик",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "senju audio senju",
-    "title": "Senju: Android-приложение для Roland TR-1000 с LFO по сценам и записью 32-bit/96kHz",
-    "summary": "Senju Audio выпустила Senju, независимое Android-приложение для расширения возможностей Roland TR-1000. Оно добавляет LFO, привязанные к сценам, расширенный морфинг сцен, анализ формы волны и спектра, а также запись без потерь в 32-bit/96kHz. Буфер отката на 10 минут позволяет восстановить недавно сыгранный фрагмент. Подключается по USB, распространяется как подписанный APK с сайта разработчика, цена $49 с возможностью возврата в течение 14 дней.",
-    "price": "$49, разовая покупка",
-    "importance": 2,
-    "hashtags": [
-     "драммашина",
-     "android",
-     "roland",
-     "приложение",
-     "tr1000"
-    ],
-    "reason": "неизвестный разработчик"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312977.733992
-  },
-  "3f644ebd2ae3387d": {
-   "id": "3f644ebd2ae3387d",
-   "title": "FreQtik introduces Tape Stop — Tape Effect with Sidechain and Drift Motor for Windows",
-   "url": "https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081",
-   "source": "KVR Audio",
-   "summary": "FreQtik has released Tape Stop , a free VST3 effect combining classic tape slowdowns with integrated sidechain control, editable rhythmic patterns and a continuous drift motor. Use incoming audio to dynamically control tape speed and pitch, turning traditional tape-stop effects into audio-reactive slowdowns, rhythmic movements and experimental transitions. Key Features : Sidechain : Drive tape-speed movements using incoming audio through level-following or transient-triggered behavior, with adjustable movement and return curves. Manual Stop : Create classic tape-stop effects with adjustable sl",
-   "image": "https://static.kvraudio.com/i/b/freqtiktapestopui.1795436329.png",
-   "ts": 1798290110,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "reason": "",
-    "kind": "free",
-    "category": "software",
-    "product_key": "freqtik tape stop",
-    "title": "FreQtik Tape Stop — бесплатный VST3-эффект остановки ленты с сайдчейном",
-    "summary": "Tape Stop v1.6.1 — бесплатный VST3-эффект для Windows 10/11 (64-бит), который сочетает классические замедления магнитофонной ленты с сайдчейном, редактируемыми ритмичными паттернами и постоянным дрейф-мотором. Скорость и высоту можно менять по входящему сигналу, по уровню или по транзиентам. Подходит для ударных, синтезаторов, вокала и сведённых миксов. Установщик, аккаунт и активация не требуются.",
-    "price": "бесплатно",
-    "importance": 3,
-    "hashtags": [
-     "плагин",
-     "vst",
-     "бесплатно",
-     "эффект",
-     "tapestop"
-    ]
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312982.870575
-  },
-  "6e1f57ce2552d514": {
-   "id": "6e1f57ce2552d514",
-   "title": "Lumbeat iKeys Brings An Improvising Keyboard Player To iPad, Macs",
-   "url": "https://www.synthtopia.com/content/2026/12/26/lumbeat-ikeys-brings-an-improvising-keyboard-player-to-ipad-macs/",
-   "source": "Synthtopia",
-   "summary": "Lumbeat iKeys improvises piano, organ and synth parts around chord progressions, with live MIDI input, AUv3 support, song arranging tools and integration with Lumbeat’s drum and bass apps.… Read More Lumbeat iKeys Brings An Improvising Keyboard Player To iPad, Macs",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/ikeys-ipad-keyboard.png",
-   "ts": 1798308115,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "release",
-    "category": "software",
-    "product_key": "lumbeat ikeys",
-    "title": "Lumbeat iKeys: импровизирующий клавишник для iPad и Mac",
-    "summary": "iKeys — приложение для iPad (работает и на Mac с чипами Apple silicon) с виртуальным клавишником, который импровизирует партии фортепиано, электропиано, органа, ударных тембров и синтезатора по заданной последовательности аккордов. Новая версия партии генерируется при каждом запуске воспроизведения. Есть управление вариативностью (JAM) и интенсивностью (INTENSITY), режим песни, восемь Live Pads и два AUv3-плагина, включая MIDI-версию для отправки партии в другой инструмент.",
-    "price": "бесплатная загрузка в App Store, 7-дневный пробный период, полная версия открывается встроенной покупкой",
-    "importance": 3,
-    "hashtags": [
-     "ipad",
-     "автоаккомпанемент",
-     "auv3",
-     "midi",
-     "виртуальныйклавишник"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798312982.8706224
-  },
   "176a4006c9c6a978": {
    "id": "176a4006c9c6a978",
    "title": "MIDIHIT Turns A Windows PC Into A 16-Pad Live MIDI Drum Instrument",
@@ -2851,6 +2409,130 @@
    "reported": true,
    "approved": false,
    "at": 1798559207.0538168
+  },
+  "09ba05b6e731784f": {
+   "id": "09ba05b6e731784f",
+   "title": "RESON – six resonators, one keyboard | for TrimUI & Anbernic handhelds",
+   "url": "https://www.matrixsynth.com/2026/12/reson-six-resonators-one-keyboard-for.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by grosserd You can find the Trimui Brick on Amazon One melody, six different bodies. RESON hands every note to the next of its six voices, and each voice can be something else: a low bowl in the middle, a plucked string on the left, an FM bell on the right, a harp, a string chord, a string with reverb. All at the same time, each with its own sound and its own place in the stereo",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sPL5NLSxqwj3xwTHtJsZw1QFSxQIxyrYXb2nBNxcZqw6FdJc7Ww2_mZXmOuuJA59TNzfVZOGMIThIBCn50vxCVxRxtc4O37ToCwfJU_Df9Z3nA=w1200-h630-n-k-no-nu",
+   "ts": 1798564963,
+   "reason": "музыкальное приложение для игровой консоли",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "reson trimui brick",
+    "title": "RESON – six resonators, one keyboard для TrimUI и Anbernic",
+    "summary": "RESON распределяет каждую ноту между шестью голосами, и каждый голос может звучать по-своему: низкая чаша, щипковая струна, FM-колокол, арфа, струнный аккорд или струна с реверберацией. Голоса звучат одновременно, каждый занимает своё место в стерео.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "приложение",
+     "консоль",
+     "резонаторы",
+     "TrimUI"
+    ],
+    "reason": "музыкальное приложение для игровой консоли"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798572162.1689014
+  },
+  "d89491c09b92daf3": {
+   "id": "d89491c09b92daf3",
+   "title": "13 synth engines in one app: TONAUT for iPhone, iPad and Mac",
+   "url": "https://www.matrixsynth.com/2026/12/13-synth-engines-in-one-app-tonaut-for.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Tonaut Tonaut Tutorials \"ONE PROJECT. EVERY DEVICE. Start a beat on your iPhone, build it out on your iPad, finish it on your Mac, then take it into your DAW. The same project opens everywhere Tonaut runs, synced over iCloud: every lane, pattern, sound and tape take, with nothing to rebuild. And when it’s time for Logic Pro, Tonaut hands over the song’s MIDI, its recorded",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uDHrO0lHDNJOY2g0QO76aUZQRPJokPwwpMjoXWifYtuJ1yVqmP_A1ZG-ZRPQCxKfVwb0toOHT9tGBEmloY_j3vF5CUIvKHffXtXOWFXf-X__yp=w1200-h630-n-k-no-nu",
+   "ts": 1798568370,
+   "reason": "неизвестный разработчик софта",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "tonaut",
+    "title": "TONAUT: 13 синтезаторных движков в одном приложении для iPhone, iPad и Mac",
+    "summary": "Приложение TONAUT объединяет 13 синтезаторных движков и работает на iPhone, iPad и Mac. Проект синхронизируется через iCloud между устройствами, а при переходе в Logic Pro передаёт MIDI песни и записанные дорожки.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "ios",
+     "mac",
+     "logicpro",
+     "музыкальноеприложение"
+    ],
+    "reason": "неизвестный разработчик софта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798572205.248522
+  },
+  "25066744764ac54a": {
+   "id": "25066744764ac54a",
+   "title": "Dubspot releases SM-208, a West Coast synth modeled on the Buchla Easel",
+   "url": "https://www.matrixsynth.com/2026/12/dubspot-releases-sm-208-west-coast.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Dubspot Apps and Plugins Buchla 208C vs SM-208 | Real Analog vs Virtual Analog (iOS AUv3, Mac/Win VST) video upload by Dubspot Apps and Plugins \"How close can SM-208 get to a Buchla 208C? Get SM-208 on the App Store https://apps.apple.com/app/sm-208-sem... Get SM-208 for Mac (AU, VST3) and Windows (VST3) https://www.dubspot.com/sm-208 We matched the playback volume levels",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vGUpp5XJhznaxwchIsT8rjNUlstH4DRMRG0MV9m_lGRLUz5VjD70lvqAhW1uP2tgKGFhA4Kdu-fP9AlLQCwO4apbsRaD60WKZHLL7zB1GfvpAclw=w1200-h630-n-k-no-nu",
+   "ts": 1798568725,
+   "reason": "неизвестный разработчик софта",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "dubspot sm-208",
+    "title": "Dubspot SM-208: софт-синт в стиле West Coast по образцу Buchla Easel",
+    "summary": "Dubspot выпустила SM-208, программный синтезатор в западном стиле (West Coast), смоделированный по образцу Buchla Easel. Доступен на iOS как AUv3 и на Mac (AU, VST3) и Windows (VST3). Разработчик опубликовал сравнение с аппаратным Buchla 208C.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "westcoast",
+     "vst",
+     "ios",
+     "эмуляция"
+    ],
+    "reason": "неизвестный разработчик софта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798572211.2725074
+  },
+  "ea0f2753673c3086": {
+   "id": "ea0f2753673c3086",
+   "title": "Thoughtgrain MAGPIE Update Adds More Synth Engines, Effects & 728 Presets To Akai MPC Sample",
+   "url": "https://www.synthtopia.com/content/2026/12/29/thoughtgrain-magpie-update-synth-engines-effects-presets-mpc-sample/",
+   "source": "Synthtopia",
+   "summary": "Thoughtgrain's free MAGPIE firmware for the Akai MPC Sample reaches v0.7.4 with 728 presets, new keyboard-style synth engines, expanded effects, drum kits and workflow improvements.… Read More Thoughtgrain MAGPIE Update Adds More Synth Engines, Effects & 728 Presets To Akai MPC Sample",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/thoughtgrain-magpie-interface.png",
+   "ts": 1798565356,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "thoughtgrain magpie",
+    "title": "MAGPIE 0.7.4 для Akai MPC Sample: новые синт-движки и 728 пресетов",
+    "summary": "Бесплатная открытая прошивка MAGPIE для Akai MPC Sample обновлена до версии 0.7.4. Добавлены движки TINES, REEDS и PIANO, которые генерируют звук в реальном времени, и PHASE BEND с ring-модуляцией, шумом и фазовой дисторсией в стиле Casio CZ. Библиотека выросла до 728 пресетов, добавлены девять драм-китов, включая два CR-78 и 606, а также 26 новых цепочек эффектов с ANALOG delay и SPRING reverb. Прошивка запускается с SD-карты без замены штатной прошивки и распространяется по лицензии MIT.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "mpc",
+     "семплер",
+     "синтезатор",
+     "прошивка",
+     "бесплатно"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798572246.8466222
   }
  },
  "stats": {
@@ -2870,44 +2552,44 @@
    "posts": 13
   },
   "2026-12-29": {
-   "usd": 0.018869,
-   "calls": 24,
-   "posts": 5
+   "usd": 0.032359,
+   "calls": 43,
+   "posts": 9
   }
  },
  "last_stats": "2026-12-29",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"411a2a1439af24aa96038def66aa7963\"",
-   "lm": "Tue, 29 Dec 2026 14:00:05 GMT"
+   "etag": "W/\"5dff1e890226aa5c0c26636c87e9b781\"",
+   "lm": "Tue, 29 Dec 2026 18:37:24 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"10020d6b6f4ca1d7aafa919fafe89d5d879f4999c16527e88fc834821e5c5543\"",
-   "lm": "Tue, 29 Dec 2026 12:45:23 GMT"
+   "etag": "W/\"984becdc951d0cba8e82fa5a4008ec7ce151d4a32baa90b591fc8a1224ec784a\"",
+   "lm": "Tue, 29 Dec 2026 19:22:03 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"f4c3c00313f5191abcd7fd81faa03c1c\"",
-   "lm": "Tue, 29 Dec 2026 11:31:08 GMT"
+   "etag": "W/\"a38b683eb04a1fb29cdffaa5aa7a214c\"",
+   "lm": "Tue, 29 Dec 2026 18:00:02 GMT"
   },
   "CDM": {
-   "etag": "\"e6e1ba975442bd5d19a0785e4517cbd9\"",
-   "lm": "Mon, 28 Dec 2026 19:39:45 GMT"
+   "etag": "\"64628457d7ebf37c10472431ea0a9f8b\"",
+   "lm": "Tue, 29 Dec 2026 17:52:14 GMT"
   },
   "MusicRadar": {
    "etag": "",
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798558652-0\"",
-   "lm": "Tue, 29 Dec 2026 15:37:32 GMT"
+   "etag": "\"1798569457-0\"",
+   "lm": "Tue, 29 Dec 2026 18:37:37 GMT"
   },
   "Production Expert": {
    "etag": "W/\"e34cee7e3b9f4a46242d8adf5738d6b5\"",
    "lm": ""
   },
   "Mix": {
-   "etag": "\"b7cb183d8f6de1d59cf57cfaa5df254c\"",
-   "lm": "Mon, 28 Dec 2026 20:22:03 GMT"
+   "etag": "W/\"b237b0d66a2b4683213e08ec5c0a5ba0\"",
+   "lm": "Tue, 29 Dec 2026 19:12:16 GMT"
   },
   "KVR Audio": {
    "etag": "",
