@@ -552,7 +552,16 @@
   "96469739f4119ad4": 1798511074.869194,
   "771cb3f8de29f702": 1798528940.3379047,
   "d118228680140993": 1798528940.3379047,
-  "242a41d6a5e66e91": 1798528940.3379047
+  "242a41d6a5e66e91": 1798528940.3379047,
+  "a2da029cbf0114c6": 1798539725.0340693,
+  "9aad818ed490102b": 1798539725.0340693,
+  "ecf5cb18725d9e01": 1798539725.0340693,
+  "3ff134e065880fb1": 1798539725.0340693,
+  "521049baa94f53ec": 1798539725.0340693,
+  "bd5f395febe37fce": 1798539725.0340693,
+  "23ecceea58250c64": 1798539725.0340693,
+  "2fa3b2bf067747b0": 1798539725.0340693,
+  "8aa1dea30c4cb8a1": 1798539725.0340693
  },
  "recent": [
   {
@@ -689,6 +698,21 @@
    "key": "m-vave fm-1 shrub",
    "title": "shrub expands across hardware software as free synthesis platform",
    "ts": 1798496646.2021508
+  },
+  {
+   "key": "the usual suspects flv99",
+   "title": "usual suspects flv99 yamaha sy99 emulator in closed alpha",
+   "ts": 1798539770.6045592
+  },
+  {
+   "key": "error instruments tinrs smartlab",
+   "title": "error instruments tinrs smartlab physical modeling meets granular synthesis dev",
+   "ts": 1798539774.7997313
+  },
+  {
+   "key": "eowave redondances",
+   "title": "eowave redondances quad head stereo delay analog filtering feedback out",
+   "ts": 1798539779.461242
   }
  ],
  "deals": [],
@@ -709,7 +733,7 @@
   "Synthtopia"
  ],
  "soft_day": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "count": 1
  },
  "tg_offset": 929627172,
@@ -2559,6 +2583,130 @@
    "reported": true,
    "approved": false,
    "at": 1798511110.6055694
+  },
+  "9aad818ed490102b": {
+   "id": "9aad818ed490102b",
+   "title": "XRL Records updates Vox Shine 2 to v2.5.0",
+   "url": "https://www.kvraudio.com/news/xrl-records-updates-vox-shine-2-to-v2-5-0-70882?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70882",
+   "source": "KVR Audio (free)",
+   "summary": "XRL Records has updated Vox Shine 2 to version 2.5.0. Vox Shine 2 is a vocal processor plug-in for tuning, shaping and finishing a vocal in one window. Changes in this update The Live engine now adds about 0.8 ms of latency instead of 29 ms, so singers can record through it and hear themselves in time. A new Graph panel shows every sung note. Notes can be moved or split by hand. Key From Beat finds the song's key from the instrumental. New EQ, gate, de-esser and eight compressor types for mixing. Nine harmony types, 16 reverbs and 14 effects. 120 presets with search, and users can save their o",
+   "image": "https://static.kvraudio.com/i/b/vox-shine-2-news-thumbnail.jpg",
+   "ts": 1798465756,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "xrl records vox shine 2",
+    "title": "XRL Records обновила Vox Shine 2 до версии 2.5.0",
+    "summary": "Vox Shine 2 — вокальный процессор для настройки, обработки и финальной доводки голоса в одном окне. В версии 2.5.0 задержка режима Live снижена с 29 мс до около 0,8 мс, добавлены панель Graph с нотами, функция Key From Beat для определения тональности по минусу, новые EQ, гейт, деэссер и восемь типов компрессоров. Также появились девять типов гармоний, 16 реверберов, 14 эффектов и 120 пресетов с поиском.",
+    "price": "сейчас бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "вокал",
+     "плагин",
+     "бесплатно",
+     "обработка голоса"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798539770.249238
+  },
+  "3ff134e065880fb1": {
+   "id": "3ff134e065880fb1",
+   "title": "Gumdrop Audio releases Gumdrop Rack (free) and Gumdrop Blip",
+   "url": "https://www.kvraudio.com/news/gumdrop-audio-releases-gumdrop-rack-free-and-gumdrop-blip-70889?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70889",
+   "source": "KVR Audio (free)",
+   "summary": "Gumdrop Audio has released two new plug-ins for macOS and Windows: Gumdrop Rack , one plug-in with every Gumdrop plug-in inside, which is free, and Gumdrop Blip , which turns one bar of your sound into a ring you paint on, for $19. Gumdrop Rack Put the plug-ins in a row, in the order you like, and your sound goes through them one after the other. Turn the Rack over and you can make any knob move: The front : add, move and fold the plug-ins in your chain, compare two racks with A and B, and copy a whole rack as one line of text. The back : drag a mover onto any knob. The movers are Energy, Wobb",
+   "image": "https://static.kvraudio.com/i/b/gumdrop-rack-1.png",
+   "ts": 1798501228,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "gumdrop audio blip",
+    "title": "Gumdrop Audio выпустила Gumdrop Rack (бесплатно) и Gumdrop Blip",
+    "summary": "Gumdrop Rack — бесплатный плагин, в котором собраны все плагины Gumdrop: они ставятся в цепочку, а любой параметр можно привязать к мувeru Energy, Wobble, Follow, Hit или Draw. Gumdrop Blip превращает фрагмент звука в кольцо, на котором рисуются шаги (Mute, Repeat, Reverse, Stop, Down, Start), которые срабатывают в такт сетки DAW. В Blip 13 заводских паттернов, нулевая задержка, а каждый из 16 шагов доступен для автоматизации.",
+    "price": "Gumdrop Rack — бесплатно, нужен аккаунт Gumdrop; Gumdrop Blip — $19; The Whole Jar (все десять плагинов) — $69. Доступно для macOS 11+ и Windows 10/11, форматы VST3 и AU",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "эффекты",
+     "автоматизация",
+     "плагин"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798539770.2492738
+  },
+  "23ecceea58250c64": {
+   "id": "23ecceea58250c64",
+   "title": "Jared Ambrose announces Starbreath 1.0 for February 1 - free beta until January 31",
+   "url": "https://www.kvraudio.com/news/jared-ambrose-announces-starbreath-1-0-for-february-1---free-beta-until-january-31-70891?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70891",
+   "source": "KVR Audio (free)",
+   "summary": "Jared Ambrose has announced Starbreath 1.0 , a wind instrument plug-in you play with your breath. It will be released on February 1, 2027. The current beta, 0.10.1, is a free download until January 31. Starbreath is made for wind controllers such as the Akai EWI and Roland Aerophone. Breath, bite and pitch bend shape the tone as well as the volume. A MIDI keyboard works too. Every note is generated live as you play, without samples. New instruments in 1.0 : Recorders in six sizes. Fujara, kaval, shinobue, low whistle, ney, xiao and quena. Ocarina and bass ocarina. Alto flute and bass flute. Im",
+   "image": "https://static.kvraudio.com/i/b/1-starbreath.png",
+   "ts": 1798515231,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "jared ambrose starbreath",
+    "title": "Starbreath 1.0: духовые инструменты, управляемые дыханием, релиз 1 февраля 2027",
+    "summary": "Starbreath 1.0 от Jared Ambrose — VST/AU-плагин духовых инструментов, которым управляют дыханием. Он рассчитан на духовые контроллеры Akai EWI и Roland Aerophone, работает и с MIDI-клавиатурой, а звук генерируется в реальном времени без сэмплов. В версии 1.0 добавлены блокфлейты в шести размерах, фуджара, кавал, нэй, сяо, кена, окарина, альт- и бас-флейта. Стоимость — $69 разовой покупкой, бесплатная бета 0.10.1 доступна до 31 января.",
+    "price": "$69, разовая покупка; бесплатная бета до 31 января, релиз 1 февраля 2027",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "духовые",
+     "midi",
+     "бесплатно",
+     "синтезатор"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798539770.2493043
+  },
+  "2fa3b2bf067747b0": {
+   "id": "2fa3b2bf067747b0",
+   "title": "AnalogX release AX-H2 Vintage Program EQ",
+   "url": "https://www.soundonsound.com/news/analogx-release-ax-h2-vintage-program-eq",
+   "source": "Sound On Sound",
+   "summary": "The latest addition to the AnalogX range uses the company’s neural modelling technology to recreate the sound of Pultec’s famed EQ circuitry.",
+   "image": "https://dt7v1i9vyp3mf.cloudfront.net/styles/thumbnail/s3/imagelibrary/a/analogx_ax-h2-iQNgj528UBE2NvIlSFOYrJj719q.YXnH.jpg",
+   "ts": 1798529400,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "analogx ax-h2 vintage program eq",
+    "title": "AnalogX AX-H2 Vintage Program EQ: эмуляция Pultec EQ с нейросетевой моделью",
+    "summary": "AX-H2 Vintage Program EQ от AnalogX воспроизводит схему эквалайзера Pultec. Нейросетевое моделирование ламповой ступени добавляет аналоговый характер, а режим CPU Hybrid работает без GPU. Есть одновременные усиление и ослабление низких и высоких частот, Auto Gain и фильтры в аналоговом стиле. Плагин поддерживает VST3, AU и AAX, работает в Windows 11 и macOS 13 и новее.",
+    "price": "Вводная цена £34.99 (обычно £49.99) до 31 декабря 2026, с учётом НДС",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "эквалайзер",
+     "pultec",
+     "нейросеть",
+     "плагин"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798539770.2493327
   }
  },
  "stats": {
@@ -2578,9 +2726,9 @@
    "posts": 13
   },
   "2026-12-29": {
-   "usd": 0.006616,
-   "calls": 9,
-   "posts": 0
+   "usd": 0.01336,
+   "calls": 17,
+   "posts": 3
   }
  },
  "last_stats": "2026-12-29",
@@ -2590,12 +2738,12 @@
    "lm": "Tue, 29 Dec 2026 04:16:27 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"2f1881f1699cecd1912664740fd4868f6a58118e3b213a9ce0cd3542101ea343\"",
-   "lm": "Tue, 29 Dec 2026 06:12:28 GMT"
+   "etag": "W/\"e81494df4c42388f3b2c45e3498430109764312a38d84f33d8c1cdcaf6a2b9bc\"",
+   "lm": "Tue, 29 Dec 2026 08:53:30 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"416c70d7e88b110aff2fc6e5b5474ce1\"",
-   "lm": "Tue, 29 Dec 2026 07:00:03 GMT"
+   "etag": "W/\"7418e080e1888c8735d459634c92c2dc\"",
+   "lm": "Tue, 29 Dec 2026 10:06:20 GMT"
   },
   "CDM": {
    "etag": "\"e6e1ba975442bd5d19a0785e4517cbd9\"",
@@ -2606,11 +2754,11 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798526247-0\"",
-   "lm": "Tue, 29 Dec 2026 06:37:27 GMT"
+   "etag": "\"1798537049-0\"",
+   "lm": "Tue, 29 Dec 2026 09:37:29 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"0f8f4d6bf9e06d5d6fa29138b2e3dc1a\"",
+   "etag": "W/\"e34cee7e3b9f4a46242d8adf5738d6b5\"",
    "lm": ""
   },
   "Mix": {
@@ -2619,11 +2767,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:12:02 GMT"
+   "lm": "Tue, 29 Dec 2026 09:58:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:12:02 GMT"
+   "lm": "Tue, 29 Dec 2026 09:58:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"4c08ec7cbb90b6f5356807e7e11d1a74\"",
@@ -2634,8 +2782,8 @@
    "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"bed15554bdc16d2b8b78eed2a4034802\"",
-   "lm": "Mon, 28 Dec 2026 22:16:24 GMT"
+   "etag": "W/\"49381534f231c07b62c2abffd6d3560c\"",
+   "lm": "Tue, 29 Dec 2026 03:54:56 GMT"
   }
  }
 }
