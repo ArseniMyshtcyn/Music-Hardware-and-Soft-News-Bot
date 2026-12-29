@@ -561,7 +561,12 @@
   "bd5f395febe37fce": 1798539725.0340693,
   "23ecceea58250c64": 1798539725.0340693,
   "2fa3b2bf067747b0": 1798539725.0340693,
-  "8aa1dea30c4cb8a1": 1798539725.0340693
+  "8aa1dea30c4cb8a1": 1798539725.0340693,
+  "97351380fdab7096": 1798550522.1393828,
+  "e7a5ce7f862b07e2": 1798550522.1393828,
+  "91c8f34dcf08a63a": 1798550522.1393828,
+  "45de80cbccb2c348": 1798550522.1393828,
+  "f7e519e334f60e0a": 1798550522.1393828
  },
  "recent": [
   {
@@ -713,6 +718,11 @@
    "key": "eowave redondances",
    "title": "eowave redondances quad head stereo delay analog filtering feedback out",
    "ts": 1798539779.461242
+  },
+  {
+   "key": "the usual suspects nodalred3",
+   "title": "usual suspects nodalred3 nord lead rack 3 synth emulator in closed alpha",
+   "ts": 1798550546.7150333
   }
  ],
  "deals": [],
@@ -734,7 +744,7 @@
  ],
  "soft_day": {
   "date": "2026-12-29",
-  "count": 1
+  "count": 2
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
@@ -2707,6 +2717,68 @@
    "reported": true,
    "approved": false,
    "at": 1798539770.2493327
+  },
+  "91c8f34dcf08a63a": {
+   "id": "91c8f34dcf08a63a",
+   "title": "Morphoice Polymorph Recreates The Formanta Polivoks As A Plugin (Free Through Year-End)",
+   "url": "https://www.synthtopia.com/content/2026/12/29/morphoice-polymorph-recreates-the-formanta-polivoks-as-a-plugin-free-through-year-end/",
+   "source": "Synthtopia",
+   "summary": "Morphoice Polymorph models the Formanta Polivoks with two oscillators, duophonic operation and a circuit-modeled filter. A permanent license is free through December 31, before new licenses cost €49.… Read More Morphoice Polymorph Recreates The Formanta Polivoks As A Plugin (Free Through Year-End)",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/morphoice-polymorph-screenshot.webp",
+   "ts": 1798543754,
+   "reason": "неизвестный разработчик, дебютный плагин",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "morphoice polymorph",
+    "title": "Morphoice Polymorph: VST/AU-эмуляция Formanta Polivoks, бесплатно до конца 2026 года",
+    "summary": "Polymorph — программный синтезатор, смоделированный по схемотехнике советского дуофонического аналогового синта Formanta Polivoks Владимира Кузьмина. В нём два осциллятора с треугольной, пилообразной и прямоугольной формами, моделируемый фильтр с переключением ФНЧ и ПФ, два ADSR-огибающих и мультиволновой LFO, 96 пресетов. Формат VST3 для macOS, Windows и Linux, AU для macOS. Бесплатная лицензия действует до 31 декабря 2026 года, затем будет стоить 49 евро.",
+    "price": "бесплатно до 31 декабря 2026 года, далее 49 евро",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "vst",
+     "бесплатно",
+     "эмуляция",
+     "polivoks"
+    ],
+    "reason": "неизвестный разработчик, дебютный плагин"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798550535.2500196
+  },
+  "f7e519e334f60e0a": {
+   "id": "f7e519e334f60e0a",
+   "title": "Twenty47 Is A Software Recreation Of Rob Hordijk’s Original Synthesizer Prototype",
+   "url": "https://www.synthtopia.com/content/2026/12/29/twenty47-is-a-software-recreation-of-rob-hordijks-original-synthesizer-prototype/",
+   "source": "Synthtopia",
+   "summary": "Klangbureau’s Twenty47 recreates a synthesizer prototype Rob Hordijk built for circuit experiments. Its two oscillators, Rungler and dual filter deliver complex sounds between order and chance.… Read More Twenty47 Is A Software Recreation Of Rob Hordijk’s Original Synthesizer Prototype",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/twenty47-software.jpg",
+   "ts": 1798550205,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "klangbureau twenty47",
+    "title": "Twenty47: бесплатный софт-синт по прототипу Роба Хордийка (Klangbureau)",
+    "summary": "Twenty47 — программная реконструкция прототипа синтезатора, который сделал голландский дизайнер Роб Хордийк, автор схем, повлиявших на Blippoo Box и Benjolin. Разработал инструмент Joker Nies из Klangbureau: два кросс-модулируемых осциллятора, Rungler и двойной фильтр, 24 ручки и семь переключателей, как на оригинале. Работает как VST/AU-инструмент на macOS, Windows, Linux, в браузере и на контроллере M-VAVE FM-1, поддерживает 14-битный MIDI CC.",
+    "price": "бесплатно для личного и профессионального использования, версия 1.0.1",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "бесплатно",
+     "vst",
+     "eurorack",
+     "midi"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798550545.4391584
   }
  },
  "stats": {
@@ -2726,24 +2798,24 @@
    "posts": 13
   },
   "2026-12-29": {
-   "usd": 0.01336,
-   "calls": 17,
-   "posts": 3
+   "usd": 0.01581,
+   "calls": 20,
+   "posts": 4
   }
  },
  "last_stats": "2026-12-29",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"6f1768d014b76e407ffa5df461efe710\"",
-   "lm": "Tue, 29 Dec 2026 04:16:27 GMT"
+   "etag": "W/\"b98632cf26ef0bdfa54ae1d84d82c153\"",
+   "lm": "Tue, 29 Dec 2026 13:16:45 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"e81494df4c42388f3b2c45e3498430109764312a38d84f33d8c1cdcaf6a2b9bc\"",
-   "lm": "Tue, 29 Dec 2026 08:53:30 GMT"
+   "etag": "W/\"10020d6b6f4ca1d7aafa919fafe89d5d879f4999c16527e88fc834821e5c5543\"",
+   "lm": "Tue, 29 Dec 2026 12:45:23 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"7418e080e1888c8735d459634c92c2dc\"",
-   "lm": "Tue, 29 Dec 2026 10:06:20 GMT"
+   "etag": "W/\"f4c3c00313f5191abcd7fd81faa03c1c\"",
+   "lm": "Tue, 29 Dec 2026 11:31:08 GMT"
   },
   "CDM": {
    "etag": "\"e6e1ba975442bd5d19a0785e4517cbd9\"",
@@ -2754,8 +2826,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798537049-0\"",
-   "lm": "Tue, 29 Dec 2026 09:37:29 GMT"
+   "etag": "\"1798547849-0\"",
+   "lm": "Tue, 29 Dec 2026 12:37:29 GMT"
   },
   "Production Expert": {
    "etag": "W/\"e34cee7e3b9f4a46242d8adf5738d6b5\"",
@@ -2767,23 +2839,23 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Tue, 29 Dec 2026 09:58:02 GMT"
+   "lm": "Tue, 29 Dec 2026 12:33:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Tue, 29 Dec 2026 09:58:02 GMT"
+   "lm": "Tue, 29 Dec 2026 12:33:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"4c08ec7cbb90b6f5356807e7e11d1a74\"",
-   "lm": "Mon, 28 Dec 2026 17:12:35 GMT"
+   "etag": "\"4deb84c79202b9d3b19dc64260b357f6\"",
+   "lm": "Tue, 29 Dec 2026 12:26:00 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"d41e2eca42360cdab4e2d2d9373d15c8\"",
    "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"49381534f231c07b62c2abffd6d3560c\"",
-   "lm": "Tue, 29 Dec 2026 03:54:56 GMT"
+   "etag": "W/\"29942a391c5a9ec66d6a1756e7d8e394\"",
+   "lm": "Tue, 29 Dec 2026 12:06:02 GMT"
   }
  }
 }
