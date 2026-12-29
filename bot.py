@@ -11,6 +11,7 @@ SynthNews bot — собирает новости о синтезаторах, �
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import html
 import json
@@ -697,6 +698,43 @@ class VK:
             log.info("ВК: опубликовано")
 
 
+# ----------------------------------------------------------------------------- архив новостей
+
+ARCHIVE_DIR = Path(os.getenv("ARCHIVE_DIR", ROOT / "archive"))
+ARCHIVE_ROWS: list[list] = []
+ARCHIVE_HEADER = ["дата", "время", "источник", "заголовок", "решение", "причина",
+                  "категория", "важность", "ссылка"]
+
+
+def archive(item: dict, decision: str, reason: str = "", a: dict | None = None) -> None:
+    """Каждая новость, которую увидел бот, — строка в archive/ГГГГ-ММ.csv."""
+    t = datetime.now(ZoneInfo(TIMEZONE))
+    a = a or {}
+    cat = {"software": "софт", "hardware": "железо", "studio": "железо"}.get(a.get("category"), "")
+    ARCHIVE_ROWS.append([t.strftime("%Y-%m-%d"), t.strftime("%H:%M"), item.get("source", ""),
+                         a.get("title") or item.get("title", ""), decision, reason, cat,
+                         a.get("importance", "") if cat == "софт" else "", item.get("url", "")])
+
+
+def flush_archive() -> None:
+    if DRY_RUN or not ARCHIVE_ROWS:
+        ARCHIVE_ROWS.clear()
+        return
+    ARCHIVE_DIR.mkdir(exist_ok=True)
+    by_month: dict[str, list] = {}
+    for r in ARCHIVE_ROWS:
+        by_month.setdefault(r[0][:7], []).append(r)
+    for month, rows in by_month.items():
+        f = ARCHIVE_DIR / f"{month}.csv"
+        new = not f.exists()
+        with f.open("a", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            if new:
+                w.writerow(ARCHIVE_HEADER)
+            w.writerows(rows)
+    ARCHIVE_ROWS.clear()
+
+
 # ----------------------------------------------------------------------------- отсеянное → админу в личку
 
 REVIEW_KEEP_DAYS = 3
@@ -765,6 +803,7 @@ def publish_approved(state: dict, tg: "Telegram", ai, http) -> int:
             remember(state, (a.get("product_key") or "").lower(), r["title"])
             tg.request("sendMessage", {"chat_id": state["admin_chat"], "disable_notification": True,
                                        "text": f"✅ Опубликовал: {a.get('title') or r['title']}"})
+            archive(item, "опубликовано", "одобрено вами", a)
         del state["rejected"][rid]
         time.sleep(POST_DELAY_SEC)
     return n
@@ -855,6 +894,9 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
                 test_deals.append(i)
             else:
                 add_deal(state, i)
+                archive(i, "в «Скидки дня»")
+        elif not test:
+            archive(i, "отсеяно фильтром слов")
         state["seen"][i["id"]] = now
     if test:   # для теста — самые свежие
         candidates.sort(key=lambda i: i["ts"], reverse=True)
@@ -893,6 +935,8 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
             break  # остальное останется на следующий запуск
         if is_duplicate(state, "", item["title"]):
             log.info("Дубль: %s", item["title"])
+            if not test:
+                archive(item, "повтор")
             state["seen"][item["id"]] = now
             continue
 
@@ -911,6 +955,8 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
         if not a.get("relevant"):
             log.info("Не по теме [%s]: %s", item["source"], item["title"])
             if not test:
+                archive(item, "отсеяно ИИ", a.get("reason") or "не по теме", a)
+            if not test:
                 remember_rejected(state, item, a, a.get("reason") or "не по теме",
                                   og_image or item["image"])
             continue
@@ -918,10 +964,14 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
             if DEALS_MODE == "digest":
                 add_deal(state, item)
             log.info("Скидка, в подборку: %s", item["title"])
+            if not test:
+                archive(item, "в «Скидки дня»", "", a)
             continue
         key = (a.get("product_key") or "").strip().lower()
         if is_duplicate(state, key, item["title"]) or any(key and key == r[3] for r in ready):
             log.info("Дубль (%s): %s", key, item["title"])
+            if not test:
+                archive(item, "повтор", "", a)
             continue
         ready.append((item, a, og_image or item["image"], key))
 
@@ -943,9 +993,13 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
         if importance(r) < SOFT_MIN_IMPORTANCE:
             log.info("Софт, неважно (%s/5): %s", importance(r), r[0]["title"])
             if not test:
+                archive(r[0], "отсеяно", f"софт, важность {importance(r)}/5", r[1])
+            if not test:
                 remember_rejected(state, r[0], r[1], f"софт, важность {importance(r)}/5", r[2])
         elif len(chosen_soft) >= quota:
             log.info("Софт, лимит на сегодня/запуск: %s", r[0]["title"])
+            if not test:
+                archive(r[0], "отсеяно", "софт, лимит постов", r[1])
             if not test:
                 remember_rejected(state, r[0], r[1], "софт, лимит постов", r[2])
         else:
@@ -965,12 +1019,15 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
                 soft_today += 1
                 state["soft_day"] = {"date": today, "count": soft_today}
             log.info("Опубликовано [%s]: %s", item["source"], a["title"])
+            if not test:
+                archive(item, "опубликовано", "", a)
             save_state(state)
             time.sleep(0 if dry_run else POST_DELAY_SEC)
 
     if not test:
         send_review(state, tg)
     record_usage(state, posted + approved_posted)
+    flush_archive()
     if not test:
         send_daily_stats(state, tg)
     save_state(state)
