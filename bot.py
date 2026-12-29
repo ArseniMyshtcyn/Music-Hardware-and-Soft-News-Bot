@@ -141,7 +141,8 @@ def is_duplicate(state: dict, key: str, title: str) -> bool:
     nt = norm_title(title)
     nk = norm_key(key)
     for r in state["recent"]:
-        if nk and len(nk) >= 5 and nk == norm_key(r.get("key", "")):
+        rk = norm_key(r.get("key", ""))
+        if nk and rk and min(len(nk), len(rk)) >= 8 and (nk == rk or nk.endswith(rk) or rk.endswith(nk)):
             return True
         if SequenceMatcher(None, nt, r.get("title", "")).ratio() > 0.72:
             return True
@@ -323,9 +324,7 @@ MIDI-клавиатуры и MIDI-контроллеры (пэды, фейдер
                             //     Vital, Surge, Bitwig, Ableton и подобные признанные студии);
                             // 4 — заметное обновление продукта топ-разработчика; официальные или профессиональные
                             //     звуковые наборы для флагманских синтезаторов от известных студий
-                            //     (например, пресеты Expressive E для u-he Zebra 3); эмуляции известных
-                            //     аппаратных синтезаторов от признанных проектов (The Usual Suspects/Gearmulator,
-                            //     Surge, TAL, Arturia V и т.п.), особенно бесплатные; сильная новинка от
+                            //     (например, пресеты Expressive E для u-he Zebra 3); сильная новинка от
                             //     известного небольшого разработчика;
                             // 3 — интересная новинка толкового небольшого разработчика с внятной идеей,
                             //     сильный бесплатный плагин;
@@ -344,6 +343,10 @@ MIDI-клавиатуры и MIDI-контроллеры (пэды, фейдер
 (нового релиза, версии, цены, даты выхода).
 В summary НИКОГДА не пиши о самом тексте или его нехватке («в тексте нет», «известно только»,
 «подробностей нет», «из новости неясно») — либо пиши факты о продукте, либо ставь relevant=false.
+НЕ РЕЛИЗ → relevant=false (reason «альфа/бета, не релиз»): анонсы закрытого или открытого
+альфа- и бета-тестирования, «скоро», «в разработке», тизеры без даты и цены.
+Добавь поле "brand": производитель/разработчик латиницей в нижнем регистре, коротко
+(например «tal», «u-he», «korg», «the usual suspects»).
 Поля title и summary заполняй всегда, даже если relevant=false.
 Добавь поле "reason": если relevant=false — короткая причина по-русски (до 6 слов,
 например «неизвестный производитель», «хобби-проект для консоли», «видео-демо старого синта»),
@@ -989,7 +992,15 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
     soft.sort(key=importance, reverse=True)
     quota = max(0, min(SOFT_POSTS_PER_RUN, SOFT_POSTS_PER_DAY - soft_today))
     chosen_soft = []
+    brands_today = {b for b, d in state.get("soft_brands", {}).items() if d == today}
     for r in soft:
+        brand = (r[1].get("brand") or "").strip().lower()
+        if brand and brand in brands_today and importance(r) < 5:
+            log.info("Софт, этот разработчик уже был сегодня: %s", r[0]["title"])
+            if not test:
+                remember_rejected(state, r[0], r[1], "разработчик уже был сегодня", r[2])
+                archive(r[0], "отсеяно", "разработчик уже был сегодня", r[1])
+            continue
         if importance(r) < SOFT_MIN_IMPORTANCE:
             log.info("Софт, неважно (%s/5): %s", importance(r), r[0]["title"])
             if not test:
@@ -1004,6 +1015,9 @@ def run_once(dry_run: bool = False, force: bool = False, test: int = 0) -> None:
                 remember_rejected(state, r[0], r[1], "софт, лимит постов", r[2])
         else:
             chosen_soft.append(r)
+            if brand:
+                brands_today.add(brand)
+                state.setdefault("soft_brands", {})[brand] = today
     queue = (hard + chosen_soft)[:limit]
     for r in (hard + chosen_soft)[limit:]:          # не влезло — попробуем в следующий раз
         state["seen"].pop(r[0]["id"], None)
