@@ -570,7 +570,8 @@
   "048fd1090dcd95c9": 1798559187.2285078,
   "3afdeda8497c34de": 1798559187.2285078,
   "d4e921904fb66b30": 1798559187.2285078,
-  "1627595a04ae1764": 1798559187.2285078
+  "1627595a04ae1764": 1798559187.2285078,
+  "8f3487ffe325e369": 1798561326.4307249
  },
  "recent": [
   {
@@ -727,6 +728,11 @@
    "key": "the usual suspects nodalred3",
    "title": "usual suspects nodalred3 nord lead rack 3 synth emulator in closed alpha",
    "ts": 1798550546.7150333
+  },
+  {
+   "key": "the usual suspects draco",
+   "title": "usual suspects draco roland d 70 super la emulator in closed alpha",
+   "ts": 1798561339.2208786
   }
  ],
  "deals": [],
@@ -748,7 +754,7 @@
  ],
  "soft_day": {
   "date": "2026-12-29",
-  "count": 2
+  "count": 3
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
@@ -2864,9 +2870,9 @@
    "posts": 13
   },
   "2026-12-29": {
-   "usd": 0.01804,
-   "calls": 23,
-   "posts": 4
+   "usd": 0.018869,
+   "calls": 24,
+   "posts": 5
   }
  },
  "last_stats": "2026-12-29",
@@ -2920,8 +2926,8 @@
    "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"29942a391c5a9ec66d6a1756e7d8e394\"",
-   "lm": "Tue, 29 Dec 2026 12:06:02 GMT"
+   "etag": "W/\"a904552df0d86f491cdac09f9aa589a3\"",
+   "lm": "Tue, 29 Dec 2026 13:58:12 GMT"
   }
  }
 }
