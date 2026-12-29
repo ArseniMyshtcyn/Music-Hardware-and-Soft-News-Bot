@@ -566,7 +566,11 @@
   "e7a5ce7f862b07e2": 1798550522.1393828,
   "91c8f34dcf08a63a": 1798550522.1393828,
   "45de80cbccb2c348": 1798550522.1393828,
-  "f7e519e334f60e0a": 1798550522.1393828
+  "f7e519e334f60e0a": 1798550522.1393828,
+  "048fd1090dcd95c9": 1798559187.2285078,
+  "3afdeda8497c34de": 1798559187.2285078,
+  "d4e921904fb66b30": 1798559187.2285078,
+  "1627595a04ae1764": 1798559187.2285078
  },
  "recent": [
   {
@@ -749,36 +753,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "cbcb99075d54c14e": {
-   "id": "cbcb99075d54c14e",
-   "title": "EXVOTO Seeks Community Support To Bring Its First Eurorack Module, Écorché, Into Production",
-   "url": "https://www.synthtopia.com/content/2026/12/26/exvoto-seeks-community-support-to-bring-its-first-eurorack-module-ecorche-into-production/",
-   "source": "Synthtopia",
-   "summary": "Independent Eurorack project EXVOTO is gauging interest in Écorché, its first planned module, with a free waiting list that will help determine whether production can move forward.… Read More EXVOTO Seeks Community Support To Bring Its First Eurorack Module, Écorché, Into Production",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/exvoto-ecorche.jpg",
-   "ts": 1798290794,
-   "reason": "неизвестный производитель, первый продукт",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "exvoto ecorche",
-    "title": "EXVOTO Écorché: лист ожидания для первого eurorack-модуля независимого проекта",
-    "summary": "Независимый eurorack-проект EXVOTO, который ведёт один человек, собирает лист ожидания для своего первого модуля Écorché. Запись бесплатна и ни к чему не обязывает, она нужна, чтобы оценить спрос перед первым тиражом. Без достаточной поддержки первая партия может не состояться, а другие модули в разработке могут остаться нереализованными.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "eurorack",
-     "модульныйсинтезатор",
-     "инди",
-     "листожидания"
-    ],
-    "reason": "неизвестный производитель, первый продукт"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798294249.872107
-  },
   "35b608a1b997af27": {
    "id": "35b608a1b997af27",
    "title": "Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
@@ -2779,6 +2753,98 @@
    "reported": true,
    "approved": false,
    "at": 1798550545.4391584
+  },
+  "3afdeda8497c34de": {
+   "id": "3afdeda8497c34de",
+   "title": "Home Records Label Introduces The Infinity GPU-Powered Hybrid Synth",
+   "url": "https://www.synthtopia.com/content/2026/12/29/home-records-label-introduces-the-infinity-gpu-powered-hybrid-synth/",
+   "source": "Synthtopia",
+   "summary": "The Infinity is a GPU-accelerated hybrid synthesizer for Windows, with two layers of partial-based sound, patch morphing, WAV spectral editing, MPE support and 1,775 presets.… Read More Home Records Label Introduces The Infinity GPU-Powered Hybrid Synth",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/infinity-synthesizer.jpg",
+   "ts": 1798550423,
+   "reason": "неизвестный разработчик софта",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "home records the infinity",
+    "title": "Home Records выпустила гибридный синт The Infinity с вычислениями на GPU NVIDIA",
+    "summary": "The Infinity — гибридный синтезатор для Windows 11 x64 в форматах VST3 и standalone. Двухслойный движок считает до 4096 партиалов на слой с помощью GPU NVIDIA RTX. Live Blend позволяет плавно переходить между двумя патчами во время игры с автоматизацией в DAW, а Source Studio анализирует WAV-файлы и редактирует их спектр по отдельным партиалам. Поддерживается MPE.",
+    "price": "US$149 до 31 декабря 2026 года, затем US$199; доступен бесплатный триал на 72 часа",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "vst",
+     "гибридный синтез",
+     "gpu",
+     "mpe"
+    ],
+    "reason": "неизвестный разработчик софта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798559198.2481167
+  },
+  "d4e921904fb66b30": {
+   "id": "d4e921904fb66b30",
+   "title": "ATUM Studio Brings Analogue-Inspired Recording And Mixing To macOS",
+   "url": "https://www.synthtopia.com/content/2026/12/29/atum-studio-brings-analogue-inspired-recording-and-mixing-to-macos/",
+   "source": "Synthtopia",
+   "summary": "ATUM Studio is an analogue-inspired macOS recording and mixing application with up to 64 mono channels, console-style processing, nine built-in effects and a measurement-based Mix Assistant.… Read More ATUM Studio Brings Analogue-Inspired Recording And Mixing To macOS",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/open-highway-console-motion.jpg",
+   "ts": 1798552068,
+   "reason": "DAW-приложение от неизвестного разработчика",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "atum studio",
+    "title": "ATUM Studio: многодорожечная запись и микширование в стиле аналоговой консоли для macOS",
+    "summary": "ATUM Studio — приложение для macOS с многодорожечной записью, редактированием и микшером в стиле аналоговой консоли. Полная версия поддерживает до 64 моно-каналов и включает девять встроенных эффектов, а также Mix Assistant, который предлагает уровни, панорамирование, EQ и обработку. Полная версия стоит £69 с единовременной оплатой без подписки.",
+    "price": "£69, единовременная покупка без подписки; ограниченная версия на 16 дорожек бесплатно при регистрации на рассылку",
+    "importance": 2,
+    "hashtags": [
+     "daw",
+     "запись",
+     "микширование",
+     "macos",
+     "бесплатно"
+    ],
+    "reason": "DAW-приложение от неизвестного разработчика"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798559203.1429584
+  },
+  "1627595a04ae1764": {
+   "id": "1627595a04ae1764",
+   "title": "1894 Salon Grand Piano: Free Virtual Instrument Samples A 130-Year-Old Blüthner Grand",
+   "url": "https://www.synthtopia.com/content/2026/12/29/1894-salon-grand-piano-free-virtual-instrument-samples-a-130-year-old-bluthner-grand/",
+   "source": "Synthtopia",
+   "summary": "Noah-Benedikt Hahn’s free 1894 Salon Grand Piano samples a restored Blüthner Model 6, with more than 1,300 samples, detailed performance controls and standalone operation.… Read More 1894 Salon Grand Piano: Free Virtual Instrument Samples A 130-Year-Old Blüthner Grand",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/fre-salon-grand-piano-vst.jpg",
+   "ts": 1798552805,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "noah-benedikt hahn 1894 salon grand piano",
+    "title": "1894 Salon Grand Piano: бесплатное виртуальное пианино по сэмплам Blüthner Model 6",
+    "summary": "Бесплатный виртуальный инструмент на основе сэмплов отреставрированного рояля Blüthner Model 6 1894 года выпуска из Лейпцига. Записан с сохранением струн Aliquot, которые добавляют симпатическое резонирование в верхнем регистре. Библиотека содержит более 1300 сэмплов 24 бит, пять слоёв динамики и три round robin, а также звуки молоточков, отпускания и педалей. Доступны VST3 (Windows, macOS), AU (macOS) и standalone. Для использования в личных и коммерческих проектах не требует роялти, перепродажа и распространение запрещены.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "фортепиано",
+     "сэмплы"
+    ],
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798559207.0538168
   }
  },
  "stats": {
@@ -2798,16 +2864,16 @@
    "posts": 13
   },
   "2026-12-29": {
-   "usd": 0.01581,
-   "calls": 20,
+   "usd": 0.01804,
+   "calls": 23,
    "posts": 4
   }
  },
  "last_stats": "2026-12-29",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"b98632cf26ef0bdfa54ae1d84d82c153\"",
-   "lm": "Tue, 29 Dec 2026 13:16:45 GMT"
+   "etag": "W/\"411a2a1439af24aa96038def66aa7963\"",
+   "lm": "Tue, 29 Dec 2026 14:00:05 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"10020d6b6f4ca1d7aafa919fafe89d5d879f4999c16527e88fc834821e5c5543\"",
@@ -2826,8 +2892,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798547849-0\"",
-   "lm": "Tue, 29 Dec 2026 12:37:29 GMT"
+   "etag": "\"1798558652-0\"",
+   "lm": "Tue, 29 Dec 2026 15:37:32 GMT"
   },
   "Production Expert": {
    "etag": "W/\"e34cee7e3b9f4a46242d8adf5738d6b5\"",
