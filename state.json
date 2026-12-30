@@ -664,7 +664,24 @@
   "4c91028ecdda3b71": 1798658526.4811752,
   "94ca81f7d18c834f": 1798658526.4811752,
   "f967ce51eed88aa0": 1798658526.4811752,
-  "dfa9a3d461b6abcb": 1798658526.4811752
+  "dfa9a3d461b6abcb": 1798658526.4811752,
+  "ab76893211c305f5": 1798668294.709764,
+  "c2eff3de7aeea350": 1798668294.709764,
+  "de4b8d8a5b2561ee": 1798668294.709764,
+  "40360dc8f9f922f9": 1798668294.709764,
+  "84efcd5b308fcb62": 1798668294.709764,
+  "14b752757ff07640": 1798668294.709764,
+  "09cc3e8f3d0ccfdb": 1798668294.709764,
+  "21d7a68369b4702e": 1798668294.709764,
+  "6b883a16303b592f": 1798668294.709764,
+  "2eca6e0bb0a4eb75": 1798668294.709764,
+  "ec14450a8570b916": 1798668294.709764,
+  "5965ed60736e55e0": 1798668294.709764,
+  "5d6c2b8efbe0cbb0": 1798668294.709764,
+  "cab9033addcb9744": 1798668294.709764,
+  "d7a380477ef75afb": 1798668294.709764,
+  "afc85c7ca0d9789b": 1798668294.709764,
+  "29f5540fdd7d1c94": 1798668294.709764
  },
  "recent": [
   {
@@ -912,6 +929,14 @@
    "source": "Bedroom Producers Blog",
    "summary": "A $25 Plugin Alliance voucher brings the price of Unfiltered Audio’s Battalion drum machine or Three-Body Technology’s Kirchhoff-EQ down to $24.99 before tax, according to BPB readers. Thanks to Christian H for sharing the tip in our Deals & Freebies thread! To get the voucher, fill out the five-minute survey linked below. Plugin Alliance asks [...] View post: Plugin Alliance’s five-minute survey ",
    "ts": 1798652741
+  },
+  {
+   "id": "21d7a68369b4702e",
+   "title": "Evolve Dark Matter by Excite Audio on sale for $39 USD",
+   "url": "https://rekkerd.org/excite-audio-evolve-dark-matter-virtual-instrument-on-sale/",
+   "source": "Rekkerd",
+   "summary": "Plugin Boutique has launched an exclusive “Plugin of the Week” promotion on Excite Audio’s sample-based synthesizer that is built around the heavy and obscure qualities of dark matter. Delivering a core of dense, gravitational sound sources and synthesis, Evolve Dark Matter is offered at a 33% discount for the next few days. From sub-rumbling drones, [...] The post Evolve Dark Matter by Excite Aud",
+   "ts": 1798662011
   }
  ],
  "last_digest": "2026-12-30",
@@ -3120,6 +3145,102 @@
    "reported": true,
    "approved": false,
    "at": 1798658597.0109322
+  },
+  "afc85c7ca0d9789b": {
+   "id": "afc85c7ca0d9789b",
+   "title": "Beyond the FM-1: The Hackable VIBE Box Synth – FM-1 Firmware Makers Built 50 Instruments.",
+   "url": "https://www.matrixsynth.com/2026/12/beyond-fm-1-hackable-vibe-box-synth-fm.html",
+   "source": "MATRIXSYNTH",
+   "summary": "Beyond the FM-1 – for Firmware Makers: Build a Vibe, Win a VIBE FM Box 🎛️ video upload by zvenson \"What is VIBE FM? An open music device made for custom firmware. The FM-1 community has written more than 200 firmwares for the little FM-1 – VIBE FM is the next step: a bigger screen, pads, knobs, audio in, MIDI, much more memory and storage, up to 16 tracks, and every firmware stays on the device",
+   "image": "https://img.youtube.com/vi/VfJZs6g2DF4/default.jpg",
+   "ts": 1798665365,
+   "reason": "альфа/бета, не релиз",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "firmware makers vibe fm",
+    "title": "VIBE FM: открытый синтезатор с кастомными прошивками от авторов FM-1",
+    "summary": "VIBE FM описан как открытое музыкальное устройство для пользовательских прошивок и следующий шаг после FM-1. Заявлены больший экран, пэды, энкодеры, аудиовход, MIDI, значительно больше памяти и накопителя, до 16 треков. Каждая прошивка остаётся на устройстве. Сообщество FM-1 уже написало более 200 прошивок.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "открытое железо",
+     "миди",
+     "прошивка",
+     "грувбокс"
+    ],
+    "brand": "firmware makers",
+    "reason": "альфа/бета, не релиз"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798668344.1835017
+  },
+  "29f5540fdd7d1c94": {
+   "id": "29f5540fdd7d1c94",
+   "title": "He made a MINI sampler inspired by the SP-1200!!!",
+   "url": "https://www.matrixsynth.com/2026/12/he-made-mini-sampler-inspired-by-sp-1200.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Low Hiss \"Quick demo on the 1st #eSPi Mini Prototype Showing the built in analog filter inspired by the one in the Akai S950 & S900 (still working on improving the filter design to be an even closer match). Also a little tour of a few of the live effects, those are still a work in progress, there will be many more and better ones in the final version. eSPi Mini will also have",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tCTyJwCiiJ_B2ec9kyT4aK-9Rj4f4DycTUVO3kNLMsw1FfTQ6Wuv6nKZrrPu4ElvMumUV0JFu_sgT0pm_aD-vZDb88RAlH5iMVwxfT23IZC0_bSQ=w1200-h630-n-k-no-nu",
+   "ts": 1798665420,
+   "reason": "прототип, нет планов продаж",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "espi mini",
+    "title": "eSPi Mini: мини-семплер-прототип с аналоговым фильтром в духе Akai S950",
+    "summary": "Прототип мини-семплера eSPi Mini, показанный в видеодемо. В нём есть встроенный аналоговый фильтр, который автор ориентирует на Akai S950 и S900, и несколько эффектов реального времени. Автор говорит, что фильтр и эффекты ещё дорабатываются.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "семплер",
+     "прототип",
+     "akai",
+     "аналоговыйфильтр",
+     "железо"
+    ],
+    "brand": "espi",
+    "reason": "прототип, нет планов продаж"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798668348.9483266
+  },
+  "6b883a16303b592f": {
+   "id": "6b883a16303b592f",
+   "title": "FREE: RhyGenerator One MK2 MIDI Rhythm Generator by HoRNet Plugins",
+   "url": "https://rekkerd.org/free-rhygenerator-one-mk2-midi-rhythm-generator-by-hornet-plugins/",
+   "source": "Rekkerd",
+   "summary": "HoRNet Plugins has released an updated version of its free MIDI rhythm generator and sequencer for Windows and macOS (VST3, AU and AAX). RhyGenerator One MK2 lets you set the number of steps and hits to create an evenly distributed Euclidean pattern, shift the cycle while keeping its spacing, or edit individual steps and accents [...] The post FREE: RhyGenerator One MK2 MIDI Rhythm Generator by HoRNet Plugins appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/HoRNet-RhyGenerator-One-MK2.jpg",
+   "ts": 1798658847,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "hornet plugins rhygenerator one mk2",
+    "title": "FREE: RhyGenerator One MK2 — MIDI-генератор ритмов от HoRNet Plugins",
+    "summary": "HoRNet Plugins выпустила обновлённую версию бесплатного MIDI-генератора ритмов и секвенсора для Windows и macOS (VST3, AU, AAX). Плагин строит равномерные евклидовы паттерны по числу шагов и ударов, сдвигает цикл с сохранением интервалов и позволяет редактировать отдельные шаги и акценты в режиме Custom. Выходом может быть нота, CC, арпеджио вверх или вниз либо аккорд; арпеджио и аккорды строятся по входящим MIDI-нотам. Автономное приложение включает Play, BPM и пресеты.",
+    "price": "бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "midi",
+     "vst",
+     "бесплатно",
+     "секвенсор",
+     "генератор-ритмов"
+    ],
+    "brand": "hornet",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798668348.948428
   }
  },
  "stats": {
@@ -3144,8 +3265,8 @@
    "posts": 10
   },
   "2026-12-30": {
-   "usd": 0.034206,
-   "calls": 42,
+   "usd": 0.040437,
+   "calls": 51,
    "posts": 7
   }
  },
@@ -3156,8 +3277,8 @@
    "lm": "Wed, 30 Dec 2026 18:46:25 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"d7805ace5d553f4ea1bc6b56eb2d455a875a22fc230ed444f6f43eaa3a86eba6\"",
-   "lm": "Wed, 30 Dec 2026 19:21:56 GMT"
+   "etag": "W/\"72c838ff1cbdd32801ff132604e775e5323613d61b78951c8ab683a88439af1f\"",
+   "lm": "Wed, 30 Dec 2026 21:29:26 GMT"
   },
   "Gearnews": {
    "etag": "W/\"e6bb9c36f35e124f8f0e34c357cf9fce\"",
@@ -3172,8 +3293,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798655514-0\"",
-   "lm": "Wed, 30 Dec 2026 18:31:54 GMT"
+   "etag": "\"1798666470-0\"",
+   "lm": "Wed, 30 Dec 2026 21:34:30 GMT"
   },
   "Production Expert": {
    "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
@@ -3192,8 +3313,8 @@
    "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"477c01c54c5549402bee973cae67a57f\"",
-   "lm": "Wed, 30 Dec 2026 18:29:24 GMT"
+   "etag": "\"ccc43bde35dd398cd851340e60a1b41d\"",
+   "lm": "Wed, 30 Dec 2026 20:20:11 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"08da80e473a0a9b2f7ae77cd00b3e756\"",
