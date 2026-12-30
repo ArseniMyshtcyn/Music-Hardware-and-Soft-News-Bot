@@ -646,7 +646,25 @@
   "75c9549afbd55e12": 1798647748.217697,
   "7d2dd18e5ecf3c25": 1798647748.217697,
   "259d64c6e37c3cd4": 1798647748.217697,
-  "dc11e7ded4406cff": 1798647748.217697
+  "dc11e7ded4406cff": 1798647748.217697,
+  "084b3d659be63876": 1798658526.4811752,
+  "8a648dbe66ff8b3b": 1798658526.4811752,
+  "cb1b61b442939b4f": 1798658526.4811752,
+  "110d221d5409a6fb": 1798658526.4811752,
+  "a60832dda53b941e": 1798658526.4811752,
+  "b805359110d2b40e": 1798658526.4811752,
+  "d9b380bbdd654723": 1798658526.4811752,
+  "cf0469433c38588e": 1798658526.4811752,
+  "daccb3dc247ac1d3": 1798658526.4811752,
+  "43413031c23be14a": 1798658526.4811752,
+  "98412ea0f09818e8": 1798658526.4811752,
+  "1dae3bf913d14650": 1798658526.4811752,
+  "422c3bb62cedd565": 1798658526.4811752,
+  "2cefb7ec90458d01": 1798658526.4811752,
+  "4c91028ecdda3b71": 1798658526.4811752,
+  "94ca81f7d18c834f": 1798658526.4811752,
+  "f967ce51eed88aa0": 1798658526.4811752,
+  "dfa9a3d461b6abcb": 1798658526.4811752
  },
  "recent": [
   {
@@ -858,6 +876,16 @@
    "key": "arturia spark 2",
    "title": "arturia spark 2 5 final drum machine modular heart",
    "ts": 1798643291.6357598
+  },
+  {
+   "key": "heritage audio lang electronics inc. 500 series collection",
+   "title": "heritage audio lang electronics inc 500 series collection",
+   "ts": 1798658599.127237
+  },
+  {
+   "key": "mp controller",
+   "title": "mp controller control surface fl studio",
+   "ts": 1798658605.7055295
   }
  ],
  "deals": [
@@ -868,6 +896,22 @@
    "source": "Rekkerd",
    "summary": "Leap Into Void has announced the launch of a limited time promotion on soundsets by sound designer Mikael Adle in celebration of the New Year. With 40% off storewide, the sale includes experimental, ambient, cinematic, and modular soundsets for Absynth, Bazille, Falcon, Alchemy, Repro-5, Serum and Massive. The promotion expires January 11th, 2027. More information: [...] The post Leap Into Void la",
    "ts": 1798645997
+  },
+  {
+   "id": "b805359110d2b40e",
+   "title": "Empirical Labs EL8 Distressor Compressor on sale for $29 USD",
+   "url": "https://rekkerd.org/empirical-labs-el8-distressor-compressor-on-sale/",
+   "source": "Rekkerd",
+   "summary": "AudioDeluxe is offering 85% off on Universal Audio’s native plugin which brings the colorful sound of the world’s most popular compressor. The Empirical Labs EL8 Distressor lets you radically shape guitars, drums, and vocals with nearly infinite gain reduction variations. The Empirical Labs EL8 Distressor is revered in studios the world over as the modern, [...] The post Empirical Labs EL8 Distres",
+   "ts": 1798648117
+  },
+  {
+   "id": "43413031c23be14a",
+   "title": "Plugin Alliance’s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more",
+   "url": "https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/",
+   "source": "Bedroom Producers Blog",
+   "summary": "A $25 Plugin Alliance voucher brings the price of Unfiltered Audio’s Battalion drum machine or Three-Body Technology’s Kirchhoff-EQ down to $24.99 before tax, according to BPB readers. Thanks to Christian H for sharing the tip in our Deals & Freebies thread! To get the voucher, fill out the five-minute survey linked below. Plugin Alliance asks [...] View post: Plugin Alliance’s five-minute survey ",
+   "ts": 1798652741
   }
  ],
  "last_digest": "2026-12-30",
@@ -893,221 +937,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "45e07c974984df56": {
-   "id": "45e07c974984df56",
-   "title": "ACID-1: free 303-style acid bass firmware for the M-VAVE FM-1 (beta)",
-   "url": "https://www.matrixsynth.com/2026/12/acid-1-free-303-style-acid-bass.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Kuoppa You can find the M-VAVE FM-1 on Amazon. \"ACID-1 turns the M-VAVE FM-1 into a 303-style acid bass line box. Free, open source, beta. Install (Chrome or Edge, USB data cable): https://seppolanden-debug.github.io/303/ Bugs and ideas: https://github.com/seppolanden-debug/... Source: https://github.com/seppolanden-debug/303 Custom firmware, no warranty, install at your own",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vf3by4kILxaSbltgeVDamDOTeof6CLXXg6rJQ2UaaEdoE6_nRXhzNIR7f91WqW2uiZc2xZGFag6tCcpEn3J87D828C4tjV9tfvWPhZP3hp6Lnj=w1200-h630-n-k-no-nu",
-   "ts": 1798389505,
-   "reason": "хобби-проект неизвестного автора",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "m-vave fm-1 acid-1 firmware",
-    "title": "ACID-1: бесплатная бета-прошивка 303-style баса для M-VAVE FM-1",
-    "summary": "Бесплатная открытая бета-прошивка ACID-1 превращает M-VAVE FM-1 в генератор басовых линий в стиле TB-303. Установка выполняется через Chrome или Edge по USB-кабелю передачи данных. Исходный код опубликован на GitHub, прошивка неофициальная и поставляется без гарантии.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "303",
-     "acid",
-     "прошивка",
-     "миди",
-     "бесплатно"
-    ],
-    "reason": "хобби-проект неизвестного автора"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798399347.2183514
-  },
-  "901ea70dcc955c25": {
-   "id": "901ea70dcc955c25",
-   "title": "2026 in Review: The Year Vibe-Coding Broke the Software Industry",
-   "url": "https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/",
-   "source": "Gearnews",
-   "summary": "Looking back at the year 2026, Adam ponders the vibe-coding music production plugin onslaught and wonders what comes next. 2026 in Review: The Year Vibe-Coding Broke the Software Industry Vibe-Coding Broke the Software Industry Vibe-Coding is Not Punk Rock I Need a Nap Making Sandwiches Why So Much Vibe-Coding? Not All Software Some Advice if I May More Information Vibe-Coding Broke the Software Industry When the editors at Gearnews.com asked me to share my highlights of 2026 , I honestly had a hard time thinking of anything beyond the last few months. With the arrival of vibe-coding and homem",
-   "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/bestforbest-Alamy-Stock-Photo-1024x532.jpg",
-   "ts": 1798390800,
-   "reason": "колонка-размышление, не анонс продукта",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "software",
-    "product_key": "",
-    "title": "Вайб-кодинг и поток плагинов: итоги 2026 года по версии Gearnews",
-    "summary": "Колонка о том, как вайб-кодинг и ИИ-ассистированная разработка резко увеличили число плагинов для DAW. Песочница Amorph от Artists in DSP упоминается как ранний пример. По словам автора, почта редакции выросла в два-три раза, и почти все новые письма касаются однотипных плагинов с чёрным интерфейсом.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "vst",
-     "плагины",
-     "вайбкодинг",
-     "индустрия"
-    ],
-    "reason": "колонка-размышление, не анонс продукта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798399351.1728177
-  },
-  "14ca50858965d92c": {
-   "id": "14ca50858965d92c",
-   "title": "Morphoice Polymorph: a Formanta Polivoks emulation free for a limited time",
-   "url": "https://synthanatomy.com/2026/12/morphoice-polymorph-a-formanta-polivoks-emulation-free-for-a-limited-time.html",
-   "source": "Synth Anatomy",
-   "summary": "Morphoice Polymorph is a new Formanta Polivoks Synthesizer emulation for macOS, Linux, and Windows, and it’s free for a limited time. Since 2025, Morphoice has released a wide variety of synth plugins, including emulations of [...] The post Morphoice Polymorph: a Formanta Polivoks emulation free for a limited time appeared first on SYNTH ANATOMY .",
-   "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Morphoice-Polymorph-synth.jpg",
-   "ts": 1798392297,
-   "reason": "неизвестный разработчик с короткой историей",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "morphoice polymorph",
-    "title": "Morphoice Polymorph: эмуляция Formanta Polivoks, бесплатно до конца 2026 года",
-    "summary": "Morphoice Polymorph — эмуляция советского субтрактивного синтезатора Formanta Polivoks 1982 года с двумя осцилляторами и дуофонией. Плагин использует схемотехническое моделирование оригинального железа и работает как VST3 на macOS, Linux и Windows. Включает многорежимный фильтр, два ADSR-огибающих и мультиволновой LFO.",
-    "price": "бесплатно до 31 декабря 2026 года, с 1 января 2027 года лицензия стоит 49€",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "эмуляция",
-     "polivoks",
-     "vst",
-     "бесплатно"
-    ],
-    "reason": "неизвестный разработчик с короткой историей"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798399364.3426611
-  },
-  "16bf0eb22524e3ce": {
-   "id": "16bf0eb22524e3ce",
-   "title": "The Legendary Ensoniq ASR-10 is Back! FREE Emulator – No Talking Demo",
-   "url": "https://www.matrixsynth.com/2026/12/the-legendary-ensoniq-asr-10-is-back.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Autodafe \"The legendary Ensoniq ASR-10 is back – this time as a free, open-source software emulator!Released in 1992, the Ensoniq ASR-10 (Advanced Sampling Recorder) was one of the most iconic samplers of the '90s. Combining 16-bit sampling, powerful sound manipulation, a built-in sequencer and outstanding digital effects, it became a favourite among electronic music and hip-hop",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uO6p0NNqrAK8rxmISW8o_k4ToglDCDP_gX-UWYH_zwC13cFYj2KO_pnvjhPUOX4US3itkCvAI_BYeRcQMabEUnQKAx2loF3SZy0rTsQ91Llf6cOQ=w1200-h630-n-k-no-nu",
-   "ts": 1798392372,
-   "reason": "неизвестный разработчик софта",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "autodafe ensoniq asr-10 emulator",
-    "title": "Бесплатный эмулятор семплера Ensoniq ASR-10 с открытым кодом",
-    "summary": "Бесплатный эмулятор семплера Ensoniq ASR-10 с открытым исходным кодом, который распространяет Autodafe. Оригинальный ASR-10 вышел в 1992 году и был известен 16-битной записью, встроенным секвенсором и цифровыми эффектами. Эмулятор показан в видео-демо.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "семплер",
-     "бесплатно",
-     "эмулятор",
-     "ensoniq",
-     "vst"
-    ],
-    "reason": "неизвестный разработчик софта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798399369.9367924
-  },
-  "f0143ad1d2b5ec20": {
-   "id": "f0143ad1d2b5ec20",
-   "title": "Modulisme Is An Online Library For Left-Field Modular Synth Music",
-   "url": "https://www.synthtopia.com/content/2026/12/27/modulisme-is-an-online-library-for-left-field-modular-synth-music/",
-   "source": "Synthtopia",
-   "summary": "Modulisme is an online library of left-field electronic music, featuring original modular synth compositions, interviews with instrument designers, archival recordings and radio programs distributed through an international network of stations.… Read More Modulisme Is An Online Library For Left-Field Modular Synth Music",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/modulisme.webp",
-   "ts": 1798395339,
-   "reason": "не анонс инструмента или эффекта",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "software",
-    "product_key": "modulisme online library",
-    "title": "Modulisme — онлайн-библиотека экспериментальной музыки для модульных синтезаторов",
-    "summary": "Modulisme — новая онлайн-платформа для архива и прослушивания «левацкой» электронной музыки, в первую очередь композиций, созданных на модульных синтезаторах. В каталоге есть эксклюзивные работы композиторов, интервью, исторические записи и радиопрограммы. Каталог также доступен на Bandcamp по схеме «плати сколько хочешь».",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "modulisme",
-     "модульныйсинтез",
-     "eurorack",
-     "электроника",
-     "музыка"
-    ],
-    "reason": "не анонс инструмента или эффекта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798399379.4084666
-  },
-  "09929b7676a0f329": {
-   "id": "09929b7676a0f329",
-   "title": "The Usual Suspects – 3 More Classic Synths Are Now FREE!",
-   "url": "https://www.matrixsynth.com/2026/12/the-usual-suspects-3-more-classic.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Autodafe \"Three more legendary digital synthesizer emulators are now publicly available from The Usual Suspects! 🔹 BlueGiant – Novation Supernova II [additional posts] 🔹 Goldfinger – Waldorf Q 🔹 SoniqVX – Ensoniq VFX, VFX-SD and SD-1 Previously available exclusively to supporters, all three emulators are now available as free public betas for Windows, macOS and Linux. As",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tqrb4_pD08s0wQyQrx0NN3XpJ8StZfwzBnnvM194B8lq3CgvBa-bMqeEio30Kw1z9js6IKcOkwiaPmkJRaefEWhyMdHGaxBJHusRHyh0twY5TqWQ=w1200-h630-n-k-no-nu",
-   "ts": 1798392546,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "the usual suspects supernova ii, waldorf q, ensoniq vfx",
-    "title": "Бесплатные эмуляторы Novation Supernova II, Waldorf Q и Ensoniq VFX от The Usual Suspects",
-    "summary": "The Usual Suspects открыли публичный доступ к трём эмуляциям цифровых синтезаторов: BlueGiant Supernova II для Novation, Goldfinger для Waldorf Q и SoniqVX для Ensoniq VFX, VFX-SD и SD-1. Ранее они были доступны только сторонникам проекта. Теперь эмуляторы выходят как бесплатные публичные беты для Windows, macOS и Linux.",
-    "price": "Бесплатно, публичная бета",
-    "importance": 3,
-    "hashtags": [
-     "бесплатно",
-     "vst",
-     "синтезатор",
-     "эмуляция"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798399385.5717256
-  },
-  "f2f9d6a007f410c3": {
-   "id": "f2f9d6a007f410c3",
-   "title": "Free Bespoke Virtual Modular Synthesizer For Linux, Mac & Windows",
-   "url": "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/",
-   "source": "Synthtopia",
-   "summary": "Bespoke is a free, open-source modular music environment with more than 190 modules, plug-in hosting and Python livecoding. Version 1.3.0 adds new sequencers, performance tools and workflow improvements.… Read More Free Bespoke Virtual Modular Synthesizer For Linux, Mac & Windows",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2021/09/bespoke-modular-synthesizer.jpg",
-   "ts": 1798395730,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "reason": "",
-    "kind": "update",
-    "category": "software",
-    "product_key": "sound codex bespoke",
-    "title": "Bespoke 1.3.0: бесплатная модульная среда с открытым кодом для macOS, Windows и Linux",
-    "summary": "Bespoke от Sound Codex — бесплатная модульная среда с открытым кодом для импровизации и экспериментов, которая разрабатывается с 2011 года и работает по лицензии GPL v3. В ней более 190 модулей для генерации звука, сэмплинга, секвенирования и модуляции, поддерживается хостинг VST, VST3 и LV2, MIDI и OSC-маппинг, Python-скриптинг и синхронизация через Ableton Link. Версия 1.3.0 добавляет точечный, ритмический и евклидов секвенсоры, рекордер контроллеров и мультитрековый рекордер для сведения во внешней DAW.",
-    "price": "Бесплатно; платные версии за $20 и $40 поддерживают проект, доход идёт в NAACP Legal Defense and Educational Fund",
-    "importance": 3,
-    "hashtags": [
-     "модульныйсинтез",
-     "бесплатно",
-     "vst",
-     "опенсорс",
-     "секвенсор"
-    ]
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798399385.571759
-  },
   "a30a11e090da1174": {
    "id": "a30a11e090da1174",
    "title": "o3Chords Is A DIY MIDI Controller For Chords, Strums And Arpeggios",
@@ -3133,6 +2962,164 @@
    "reported": true,
    "approved": false,
    "at": 1798647769.9842112
+  },
+  "98412ea0f09818e8": {
+   "id": "98412ea0f09818e8",
+   "title": "Gooey Audio releases creative delay effect plugin (VST3, AU & AAX)",
+   "url": "https://rekkerd.org/gooey-audio-releases-creative-delay-effect-plugin-vst3-au-aax/",
+   "source": "Rekkerd",
+   "summary": "Gooey Audio has introduced a new audio plugin that is designed to go beyond traditional delay. Gooey Delay blends the authentic character of vintage hardware with a collection of creative, forward-thinking effects. From the warmth of Bucket Brigade circuits to the subtle imperfections of tape wow and flutter, every echo has a character of its [...] The post Gooey Audio releases creative delay effect plugin (VST3, AU & AAX) appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Gooey-Delay.jpg",
+   "ts": 1798653043,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "gooey audio gooey delay",
+    "brand": "gooey audio",
+    "title": "Gooey Delay: креативный дилей-плагин от Gooey Audio (VST3, AU, AAX)",
+    "summary": "Gooey Delay — дилей-плагин с семью режимами: от аналоговых эхо на Bucket Brigade и эмуляции ленты с wow and flutter до granular-подобного режима Eroded и Pitch Mode с обратной связью через pitch-shift. Также есть классические режимы Digital Clean, Transparent и Analog Vintage. Выпущен для Windows и macOS в форматах VST3, AU и AAX.",
+    "price": "$11.99 со скидкой на ограниченное время (MSRP $49.99)",
+    "importance": 2,
+    "hashtags": [
+     "дилей",
+     "эффекты",
+     "vst",
+     "au",
+     "плагин"
+    ],
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798658562.546373
+  },
+  "94ca81f7d18c834f": {
+   "id": "94ca81f7d18c834f",
+   "title": "Panel Designer Offers Free Browser-Based Tool For Custom Eurorack Panels",
+   "url": "https://www.synthtopia.com/content/2026/12/30/panel-designer-offers-free-browser-based-tool-for-custom-eurorack-panels/",
+   "source": "Synthtopia",
+   "summary": "GeoSonicHaze’s free Panel Designer lets Eurorack builders create custom front panels from photos or PDFs, preview designs in 3D, and export fabrication files.… Read More Panel Designer Offers Free Browser-Based Tool For Custom Eurorack Panels",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/panel-designer.png",
+   "ts": 1798656385,
+   "reason": "публичная бета, не релиз",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "geosonichaze panel designer",
+    "title": "Panel Designer: бесплатный браузерный редактор панелей Eurorack (бета)",
+    "summary": "GeoSonicHaze выпустила Panel Designer, бесплатный редактор лицевых панелей для Eurorack, который работает в браузере. Можно создавать панели по фото или PDF-референсу, размечать отверстия под компоненты, добавлять надписи и графику, просматривать дизайн в 3D. Поддерживаются форматы 3U и Intellijel 1U, а также произвольные размеры. Экспорт включает Gerber- и drill-файлы для заказа FR-4 панелей.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "eurorack",
+     "панели",
+     "браузер",
+     "бесплатно",
+     "модульный синтез"
+    ],
+    "brand": "geosonichaze",
+    "reason": "публичная бета, не релиз"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798658588.269819
+  },
+  "dfa9a3d461b6abcb": {
+   "id": "dfa9a3d461b6abcb",
+   "title": "Polyend: What’s Inside? New Ideas, Features & More",
+   "url": "https://www.matrixsynth.com/2026/12/polyend-whats-inside-new-ideas-features.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Polyend \"In this video, you’ll learn about some of the new features we’re working on for our products. All of them are still work-in-progress and it's not guaranteed they will release to the public. Anyway - we thought they're worth sharing.\"",
+   "image": "https://img.youtube.com/vi/b25Qnp6FNHY/default.jpg",
+   "ts": 1798657407,
+   "reason": "альфа/бета, не релиз",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "polyend",
+    "title": "Polyend показал видео с новыми функциями в разработке",
+    "summary": "Polyend опубликовал видео о новых функциях, над которыми компания работает для своих продуктов. Все они находятся в стадии разработки, и их выпуск для публики не гарантирован.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "polyend",
+     "грувбокс",
+     "секвенсор",
+     "новинки"
+    ],
+    "brand": "polyend",
+    "reason": "альфа/бета, не релиз"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798658597.0107994
+  },
+  "daccb3dc247ac1d3": {
+   "id": "daccb3dc247ac1d3",
+   "title": "Rast Sound releases NewLimit limiter effect plugin for Windows and macOS",
+   "url": "https://rekkerd.org/rast-sound-releases-newlimit-limiter-effect-plugin-for-windows-and-macos/",
+   "source": "Rekkerd",
+   "summary": "Rast Sound has announced the release of a new limiter plugin that is designed to bring a new way to limit. Featuring “Touch” and “Lift”, NewLimit lets users shape peaks with precision and reveal the musical details hidden beneath them. We weren’t entirely happy with the limiters we were using. So over the last few [...] The post Rast Sound releases NewLimit limiter effect plugin for Windows and macOS appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Rast-Sound-NewLimit.jpg",
+   "ts": 1798651384,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "rast sound newlimit",
+    "title": "Rast Sound NewLimit: лимитер с Peak Touch и Dynamic Lift",
+    "summary": "Rast Sound выпустила лимитер NewLimit для Windows и macOS в форматах VST3, AU и AAX. Два движка (Shape и Adaptive), шесть характеров и оверсэмплинг до 16×. Функция Peak Touch задаёт обработку каждого пика в музыкальном контексте, Dynamic Lift выводит на передний план детали, которые теряются в плотном миксе. Доступны True Peak, gain link, stereo link, delta, A/B и bypass.",
+    "price": "Обычная цена €129, при ограниченной акции €79",
+    "importance": 3,
+    "hashtags": [
+     "лимитер",
+     "мастеринг",
+     "плагин",
+     "vst"
+    ],
+    "brand": "rast sound",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798658597.0108933
+  },
+  "4c91028ecdda3b71": {
+   "id": "4c91028ecdda3b71",
+   "title": "Audio Spices releases Spice Kits drum instrument for Windows & Mac",
+   "url": "https://rekkerd.org/audio-spices-releases-spice-kits-drum-instrument-for-windows-mac/",
+   "source": "Rekkerd",
+   "summary": "Audio Spices has announced the release of its new Spice Kits virtual drum instrument (VST3, AU and AAX). Five acoustic drum kits, recorded very professionally, to play from pads, keys or an electronic kit, or let the built in drummer play for you. Every kit opens with its own mix, so it sounds finished as [...] The post Audio Spices releases Spice Kits drum instrument for Windows & Mac appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Spice-Kits.jpg",
+   "ts": 1798655364,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "audio spices spice kits",
+    "brand": "audio spices",
+    "title": "Audio Spices Spice Kits: виртуальная ударная установка VST3, AU, AAX",
+    "summary": "Spice Kits это виртуальный барабанный инструмент с пятью записанными акустическими установками, которые можно играть с пэдов, клавиатуры или электронной ударной установки либо поручить встроенному барабанщику. Каждый кит загружается со своим готовым микшем, а для каждого барабана доступны фейдер, оверхеды, комната, пять ревербераторов и пять драйвов, а также мастер-секция. Roll Maker позволяет создать дробь на снэре из одного пэда, в комплекте 40 грувов в трёх стилях игры барабанщиков.",
+    "price": "Промоцена $49.99 на ограниченное время (обычно $69.99). Также входит в Spice Rack, сейчас $94.99 (обычно $159)",
+    "importance": 3,
+    "hashtags": [
+     "виртуальныеударные",
+     "vst",
+     "драмсэмплы",
+     "барабаны",
+     "audiospices"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798658597.0109322
   }
  },
  "stats": {
@@ -3157,24 +3144,24 @@
    "posts": 10
   },
   "2026-12-30": {
-   "usd": 0.024681,
-   "calls": 30,
-   "posts": 5
+   "usd": 0.034206,
+   "calls": 42,
+   "posts": 7
   }
  },
  "last_stats": "2026-12-30",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"0738767363891523d89820bf3abf5aa1\"",
-   "lm": "Wed, 30 Dec 2026 16:21:47 GMT"
+   "etag": "W/\"c2e3fc9bf2d4dd70333d573ee1ef3dea\"",
+   "lm": "Wed, 30 Dec 2026 18:46:25 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"ee869a1dcd816edc11d5a944466d0017944e5b597893d389cc3dc61e0d776be7\"",
-   "lm": "Wed, 30 Dec 2026 07:54:45 GMT"
+   "etag": "W/\"d7805ace5d553f4ea1bc6b56eb2d455a875a22fc230ed444f6f43eaa3a86eba6\"",
+   "lm": "Wed, 30 Dec 2026 19:21:56 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"5b690f17b534c52b814bbfda93d299ae\"",
-   "lm": "Wed, 30 Dec 2026 06:00:03 GMT"
+   "etag": "W/\"e6bb9c36f35e124f8f0e34c357cf9fce\"",
+   "lm": "Wed, 30 Dec 2026 19:00:02 GMT"
   },
   "CDM": {
    "etag": "\"0dc076e8363c207e7a50b92df01fc398\"",
@@ -3185,16 +3172,16 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798645085-0\"",
-   "lm": "Wed, 30 Dec 2026 15:38:05 GMT"
+   "etag": "\"1798655514-0\"",
+   "lm": "Wed, 30 Dec 2026 18:31:54 GMT"
   },
   "Production Expert": {
    "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
    "lm": ""
   },
   "Mix": {
-   "etag": "\"92738831d4e67969673a5ef41bd29746\"",
-   "lm": "Wed, 30 Dec 2026 00:28:27 GMT"
+   "etag": "\"3207d8e79ef76d025b9964a95cdc88e2\"",
+   "lm": "Wed, 30 Dec 2026 18:35:16 GMT"
   },
   "KVR Audio": {
    "etag": "",
@@ -3205,16 +3192,16 @@
    "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"cafceb0cf7fc9b9c46b8891731175718\"",
-   "lm": "Wed, 30 Dec 2026 16:21:59 GMT"
+   "etag": "\"477c01c54c5549402bee973cae67a57f\"",
+   "lm": "Wed, 30 Dec 2026 18:29:24 GMT"
   },
   "Bedroom Producers Blog": {
-   "etag": "W/\"634a625e46e02fa90f4c70266053bfd6\"",
-   "lm": "Wed, 30 Dec 2026 12:07:26 GMT"
+   "etag": "W/\"08da80e473a0a9b2f7ae77cd00b3e756\"",
+   "lm": "Wed, 30 Dec 2026 18:10:58 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"eeea67f6f0afb3868724f32ed5e8f4fe\"",
-   "lm": "Wed, 30 Dec 2026 13:47:28 GMT"
+   "etag": "W/\"68c233406c10cd433baab75c02d1a0a0\"",
+   "lm": "Wed, 30 Dec 2026 16:17:16 GMT"
   }
  },
  "soft_brands": {
