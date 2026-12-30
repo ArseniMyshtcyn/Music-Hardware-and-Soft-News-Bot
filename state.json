@@ -633,7 +633,15 @@
   "490da7cdc40022ed": 1798636927.1678827,
   "b43d180d100e7e09": 1798636927.1678827,
   "914671edbd77a998": 1798636927.1678827,
-  "21943c6f0a0e8769": 1798636927.1678827
+  "21943c6f0a0e8769": 1798636927.1678827,
+  "375e1b8b3d55ce04": 1798643231.6137307,
+  "e16ffe81bb97da56": 1798643231.6137307,
+  "1d650c9542fa3236": 1798643231.6137307,
+  "37ffd695b7efe6df": 1798643231.6137307,
+  "9b5d5ad3988599e1": 1798643231.6137307,
+  "23b6a51030176628": 1798643231.6137307,
+  "b8ecb313ab9bc417": 1798643231.6137307,
+  "55256dc5044491ac": 1798643231.6137307
  },
  "recent": [
   {
@@ -830,6 +838,21 @@
    "key": "ujam schmidt vi",
    "title": "ujam release schmidt vi",
    "ts": 1798626142.316385
+  },
+  {
+   "key": "melatonin sine machine",
+   "title": "melatonin sine machine v28 also on ipad",
+   "ts": 1798643279.9899282
+  },
+  {
+   "key": "m-vave fm-1 l/rry",
+   "title": "l rry 1 0 turns m vave fm 1 into stereo field morphing synthesizer",
+   "ts": 1798643285.3060005
+  },
+  {
+   "key": "arturia spark 2",
+   "title": "arturia spark 2 5 final drum machine modular heart",
+   "ts": 1798643291.6357598
   }
  ],
  "deals": [],
@@ -851,7 +874,7 @@
  ],
  "soft_day": {
   "date": "2026-12-30",
-  "count": 2
+  "count": 4
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
@@ -2873,6 +2896,133 @@
    "reported": true,
    "approved": false,
    "at": 1798636985.3594096
+  },
+  "37ffd695b7efe6df": {
+   "id": "37ffd695b7efe6df",
+   "title": "Atix Universe releases Rotofield Orbital Panorama Modulation Plugin",
+   "url": "https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70909",
+   "source": "KVR Audio",
+   "summary": "Atix Universe has released Rotofield , an orbital panorama modulation plugin designed to move stereo placement beyond traditional left-and-right auto-panning. Built around a radar-guided Rotation core, Rotofield pairs independent AM and FM modulation depths with per-stage phase offsets and switchable Tempo Sync or free-running Hz waveform control to turn static stereo fields into controlled, three-dimensional motion. Features: Radar-Guided Rotation Core : Orbital spatial trajectory for musical, repeatable movement. Independent AM & FM Depths : Separate amplitude breathing and frequency-driven ",
+   "image": "https://static.kvraudio.com/i/b/rotofield_main_banner.png",
+   "ts": 1798636856,
+   "reason": "неизвестный производитель",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "atix universe rotofield",
+    "title": "Rotofield — орбитальный плагин модуляции панорамы от Atix Universe",
+    "summary": "Rotofield — плагин орбитальной модуляции панорамы, который выходит за рамки обычного автопана влево-вправо. Ядро Rotation с радарным наведением задаёт траекторию движения, а независимые глубины AM и FM, фазовые смещения по ступеням и синхронизация с темпом или свободная модуляция в Гц позволяют создавать многослойную стереобазу. Продаётся за $66 для Windows в формате VST3.",
+    "price": "$66, Windows, VST3",
+    "importance": 2,
+    "brand": "atix universe",
+    "reason": "неизвестный производитель",
+    "hashtags": [
+     "vst",
+     "эффекты",
+     "панорама",
+     "модуляция",
+     "студия"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798643254.6391652
+  },
+  "55256dc5044491ac": {
+   "id": "55256dc5044491ac",
+   "title": "New Software Synth, Natal, Turns Zodiac Signs Into Generative Music",
+   "url": "https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/",
+   "source": "Synthtopia",
+   "summary": "Natal is a generative synthesizer for iPhone, iPad and Mac that turns Sun and Moon signs into music, with 144 free pairings, AUv3 support and optional Pro features including MIDI.… Read More New Software Synth, Natal, Turns Zodiac Signs Into Generative Music",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/natal-celestial.webp",
+   "ts": 1798638687,
+   "reason": "неизвестный разработчик, дебютный софт",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "natal natal",
+    "title": "Natal — генеративный синтезатор на основе знаков зодиака для iPhone, iPad и Mac",
+    "summary": "Natal от независимого разработчика Мэтью Харви генерирует музыку в реальном времени по знакам Солнца и Луны: 144 пары задают тональность, лад, арпеджио, голос, темп, огибающую и пространственные эффекты. Базовая версия бесплатна и включает режим дуэта. Natal Pro добавляет натальную карту, MIDI-вход и выход, поддержку AUv3 и режим Inside the Sky для наушников.",
+    "price": "Базовая версия бесплатна; Natal Pro — разовая покупка или годовая подписка, пробный период 7 дней",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "ios",
+     "генеративная музыка",
+     "midi",
+     "бесплатно"
+    ],
+    "brand": "matthew harvey",
+    "reason": "неизвестный разработчик, дебютный софт"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798643276.8468022
+  },
+  "e16ffe81bb97da56": {
+   "id": "e16ffe81bb97da56",
+   "title": "Air-G Audio releases Air-G Tape 2",
+   "url": "https://www.kvraudio.com/news/air-g-audio-releases-air-g-tape-2-70904?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70904",
+   "source": "KVR Audio (free)",
+   "summary": "Air-G Audio has released Air-G Tape 2 , a free VST3 tape machine plug-in for Windows and Linux. It is the new version of Air-G Tape, built on the open-source ToTape9 algorithm by Airwindows (Chris Johnson). The plug-in features seven tape types: Stock, which is the tape of the original Air-G Tape, three cassette types (Ferric, Chrome and Metal) and three studio open-reel types (456, 911 and 900). Each one can run at 7.5, 15 or 30 ips. Tape type and speed change the frequency response, the saturation and the flutter. A Mode section applies the tape to the full stereo signal, to the center only ",
+   "image": "https://static.kvraudio.com/i/b/air-g-tape-2-silver---kvr.jpg",
+   "ts": 1798597641,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "air-g audio air-g tape 2",
+    "title": "Air-G Tape 2: бесплатный VST3-эмулятор ленточного магнитофона",
+    "summary": "Air-G Audio выпустила Air-G Tape 2, бесплатный VST3-плагин эмуляции ленточного магнитофона для Windows и Linux, построенный на открытом алгоритме ToTape9 от Airwindows. Доступны семь типов ленты (Stock, кассетные Ferric, Chrome и Metal, студийные катушечные 456, 911 и 900) и три скорости 7.5, 15 или 30 ips. В плагине есть шестиполосный эквалайзер, режимы обработки mid/side, 8x-оверсэмплинг с отключением и 71 фабричный пресет.",
+    "price": "Бесплатно (плати сколько хочешь), необязательные пожертвования. Windows 10 и новее, Linux (glibc 2.35 или выше), формат VST3",
+    "importance": 3,
+    "hashtags": [
+     "бесплатно",
+     "vst",
+     "ленточныйэмулятор",
+     "эффекты"
+    ],
+    "brand": "air-g audio",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798643276.8469083
+  },
+  "9b5d5ad3988599e1": {
+   "id": "9b5d5ad3988599e1",
+   "title": "UnsetLab updates Hertz Sync to v1.8.0 with faster audio analysis and Audio-to-MIDI",
+   "url": "https://www.kvraudio.com/news/unsetlab-updates-hertz-sync-to-v1-8-0-with-faster-audio-analysis-and-audio-to-midi-70912?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70912",
+   "source": "KVR Audio (free)",
+   "summary": "UnsetLab has updated Hertz Sync to v1.8.0 for Windows (x64) and macOS (Apple Silicon), bringing upgraded offline audio analysis, faster performance, and higher output quality across core workflows. New in v1.8.0: Faster, more accurate offline sorting & similar-sound discovery: Upgraded local analysis improves speed and matching precision across large sample libraries. Improved chord detection: Higher recognition accuracy, including on dense, full loops. Offline Audio-to-MIDI export: Convert drum, melodic, and chord loops into editable .mid files matched to session tempo. 808 root tuning & live",
+   "image": "https://static.kvraudio.com/i/b/thumbnail-1x1.png",
+   "ts": 1798637207,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "unsetlab hertz sync",
+    "title": "UnsetLab Hertz Sync 1.8.0: быстрее анализ, Audio-to-MIDI и тюнинг 808",
+    "summary": "UnsetLab выпустила обновление Hertz Sync 1.8.0 для Windows (x64) и macOS (Apple Silicon). Офлайн-анализ семплов ускорен и стал точнее при поиске похожих звуков в больших библиотеках. Улучшено распознавание аккордов, появился экспорт барабанных, мелодических и аккордовых лупов в редактируемые .mid-файлы под темп сессии. Также добавлены автоматическое определение корня и тюнинг баса 808 к C одним кликом и синхронизация темпа и тональности с DAW в реальном времени.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "плагин",
+     "семплы",
+     "аудио в миди",
+     "vst",
+     "миди"
+    ],
+    "brand": "unsetlab",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798643276.8469582
   }
  },
  "stats": {
@@ -2897,16 +3047,16 @@
    "posts": 10
   },
   "2026-12-30": {
-   "usd": 0.016396,
-   "calls": 20,
-   "posts": 2
+   "usd": 0.022344,
+   "calls": 27,
+   "posts": 5
   }
  },
  "last_stats": "2026-12-30",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"9dadb9ca0dcd293405dfca311ba3acb0\"",
-   "lm": "Wed, 30 Dec 2026 13:11:17 GMT"
+   "etag": "W/\"87e79d4ca60b8d758ecb2292079049f5\"",
+   "lm": "Wed, 30 Dec 2026 13:51:27 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"ee869a1dcd816edc11d5a944466d0017944e5b597893d389cc3dc61e0d776be7\"",
@@ -2938,11 +3088,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 13:21:02 GMT"
+   "lm": "Wed, 30 Dec 2026 13:51:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 13:21:02 GMT"
+   "lm": "Wed, 30 Dec 2026 13:51:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"4deb84c79202b9d3b19dc64260b357f6\"",
@@ -2953,12 +3103,14 @@
    "lm": "Wed, 30 Dec 2026 12:07:26 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"9f071286b089cad882137d1a5a5393cc\"",
-   "lm": "Wed, 30 Dec 2026 04:30:54 GMT"
+   "etag": "W/\"eeea67f6f0afb3868724f32ed5e8f4fe\"",
+   "lm": "Wed, 30 Dec 2026 13:47:28 GMT"
   }
  },
  "soft_brands": {
   "audiokit": "2026-12-30",
-  "ujam": "2026-12-30"
+  "ujam": "2026-12-30",
+  "melatonin": "2026-12-30",
+  "arturia": "2026-12-30"
  }
 }
