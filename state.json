@@ -641,7 +641,12 @@
   "9b5d5ad3988599e1": 1798643231.6137307,
   "23b6a51030176628": 1798643231.6137307,
   "b8ecb313ab9bc417": 1798643231.6137307,
-  "55256dc5044491ac": 1798643231.6137307
+  "55256dc5044491ac": 1798643231.6137307,
+  "9e284f2ebc624cb1": 1798647748.217697,
+  "75c9549afbd55e12": 1798647748.217697,
+  "7d2dd18e5ecf3c25": 1798647748.217697,
+  "259d64c6e37c3cd4": 1798647748.217697,
+  "dc11e7ded4406cff": 1798647748.217697
  },
  "recent": [
   {
@@ -855,7 +860,16 @@
    "ts": 1798643291.6357598
   }
  ],
- "deals": [],
+ "deals": [
+  {
+   "id": "75c9549afbd55e12",
+   "title": "Leap Into Void launches New Year celebration soundset sale",
+   "url": "https://rekkerd.org/leap-into-void-launches-new-year-celebration-soundset-sale/",
+   "source": "Rekkerd",
+   "summary": "Leap Into Void has announced the launch of a limited time promotion on soundsets by sound designer Mikael Adle in celebration of the New Year. With 40% off storewide, the sale includes experimental, ambient, cinematic, and modular soundsets for Absynth, Bazille, Falcon, Alchemy, Repro-5, Serum and Massive. The promotion expires January 11th, 2027. More information: [...] The post Leap Into Void la",
+   "ts": 1798645997
+  }
+ ],
  "last_digest": "2026-12-30",
  "sources": [
   "Bedroom Producers Blog",
@@ -3023,6 +3037,102 @@
    "reported": true,
    "approved": false,
    "at": 1798643276.8469582
+  },
+  "7d2dd18e5ecf3c25": {
+   "id": "7d2dd18e5ecf3c25",
+   "title": "FREE: Sum1 console and tape plugin by Swivel Audio (limited time)",
+   "url": "https://rekkerd.org/free-sum1-console-and-tape-plugin-by-swivel-audio-limited-time/",
+   "source": "Rekkerd",
+   "summary": "Swivel Audio has announced the release of a new audio plugin that aims to bring the character and richness of a vintage console and analog tape to every track in your mix. Modeling three stages of an analog mix, Sum1 features a channel mode in which audio passes through 15 ips multitrack tape and a [...] The post FREE: Sum1 console and tape plugin by Swivel Audio (limited time) appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Swivel-Audio-Sum1.jpg",
+   "ts": 1798646881,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "swivel audio sum1",
+    "title": "FREE: Sum1 — консоль и лента для сведения от Swivel Audio",
+    "summary": "Sum1 — бесплатный плагин, который моделирует три этапа аналогового микса: канал с 15 ips многодорожечной лентой и линейкой консоли, шинный режим с групповым усилителем и мастер-режим с выводом на полудюймовую ленту на 30 ips. Консоль и ленту можно регулировать от 0 до 200%, есть общая синхронизация параметров по сессии. Плагин доступен для Windows и macOS в форматах VST3, AU и AAX, лицензия бессрочная, предложение ограничено по времени.",
+    "price": "бесплатно, лицензия бессрочная; предложение ограничено по времени",
+    "importance": 2,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "консоль",
+     "лента",
+     "сведение"
+    ],
+    "brand": "swivel audio",
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798647760.6129522
+  },
+  "dc11e7ded4406cff": {
+   "id": "dc11e7ded4406cff",
+   "title": "AudioKit Pro Releases Super 808 Drum Machine For iPhone, iPad And Mac",
+   "url": "https://www.synthtopia.com/content/2026/12/30/audiokit-pro-releases-super-808-drum-machine-for-iphone-ipad-and-mac/",
+   "source": "Synthtopia",
+   "summary": "AudioKit Pro’s Super 808 is a synth-based drum machine for iPhone, iPad and Mac, with per-step tuning and velocity, pattern generation, AUv3 support and VoiceOver accessibility.… Read More AudioKit Pro Releases Super 808 Drum Machine For iPhone, iPad And Mac",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/super-808-step-sequencer-featured.webp",
+   "ts": 1798647707,
+   "reason": "разработчик уже был сегодня",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "release",
+    "category": "software",
+    "brand": "audiokit",
+    "product_key": "audiokit super 808",
+    "title": "AudioKit Pro Super 808 — синтезаторная драм-машина для iPhone, iPad и Mac",
+    "summary": "AudioKit Pro выпустила Super 808, драм-машину на основе синтеза для iPhone, iPad и Mac, с AUv3-версией инструмента. В составе 11 синтезированных барабанных партий, пошаговый секвенсор с редактированием питча и велосити по каждому шагу, генераторы паттернов, филлов и драм-китов, работающие локально, в том числе офлайн. Поддерживаются MIDI-вход и выход, MIDI Clock, Ableton Link, запись в WAV и экспорт стемов.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "драммашина",
+     "ios",
+     "auv3",
+     "секвенсор",
+     "синтез"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798647769.9841568
+  },
+  "259d64c6e37c3cd4": {
+   "id": "259d64c6e37c3cd4",
+   "title": "Alonso Sound releases Alonso Showcase [2026 Edition]",
+   "url": "https://rekkerd.org/alonso-sound-releases-alonso-showcase-2026-edition/",
+   "source": "Rekkerd",
+   "summary": "Alonso Sound has announced Alonso Showcase [2026 Edition], a collection of 128 presets for Serum 2, Diva, Spire, and Sylenth1. A taste of the sounds shaping electronic dance music today. Each soundset contains 32 original presets and is available individually or as part of the complete collection. The full soundset is on sale for the [...] The post Alonso Sound releases Alonso Showcase [2026 Edition] appeared first on Rekkerd.org .",
+   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Alonso-Showcase-2026-Edition.jpg",
+   "ts": 1798647643,
+   "reason": "софт, важность 2/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "release",
+    "category": "software",
+    "brand": "alonso sound",
+    "product_key": "alonso sound alonso showcase 2026 edition",
+    "title": "Alonso Showcase [2026 Edition]: 128 пресетов для Serum 2, Diva, Spire, Sylenth1",
+    "summary": "Alonso Sound выпустила Alonso Showcase [2026 Edition], сборку из 128 пресетов для Serum 2, Diva, Spire и Sylenth1. Набор состоит из четырёх саундсетов по 32 оригинальных пресета, которые можно купить отдельно или целиком. Пресеты задуманы как срез звуков, которые сейчас формируют электронную танцевальную музыку.",
+    "price": "$20 при покупке всей коллекции по промоцене до 1 января 2027 года (обычная цена $40); отдельные паки за $10 во время акции",
+    "importance": 2,
+    "hashtags": [
+     "пресеты",
+     "vst",
+     "serum",
+     "sylenth1",
+     "электронная музыка"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798647769.9842112
   }
  },
  "stats": {
@@ -3047,16 +3157,16 @@
    "posts": 10
   },
   "2026-12-30": {
-   "usd": 0.022344,
-   "calls": 27,
+   "usd": 0.024681,
+   "calls": 30,
    "posts": 5
   }
  },
  "last_stats": "2026-12-30",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"87e79d4ca60b8d758ecb2292079049f5\"",
-   "lm": "Wed, 30 Dec 2026 13:51:27 GMT"
+   "etag": "W/\"0738767363891523d89820bf3abf5aa1\"",
+   "lm": "Wed, 30 Dec 2026 16:21:47 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"ee869a1dcd816edc11d5a944466d0017944e5b597893d389cc3dc61e0d776be7\"",
@@ -3075,8 +3185,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798634282-0\"",
-   "lm": "Wed, 30 Dec 2026 12:38:02 GMT"
+   "etag": "\"1798645085-0\"",
+   "lm": "Wed, 30 Dec 2026 15:38:05 GMT"
   },
   "Production Expert": {
    "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
@@ -3088,15 +3198,15 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 13:51:02 GMT"
+   "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 13:51:02 GMT"
+   "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"4deb84c79202b9d3b19dc64260b357f6\"",
-   "lm": "Tue, 29 Dec 2026 12:26:00 GMT"
+   "etag": "\"cafceb0cf7fc9b9c46b8891731175718\"",
+   "lm": "Wed, 30 Dec 2026 16:21:59 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"634a625e46e02fa90f4c70266053bfd6\"",
