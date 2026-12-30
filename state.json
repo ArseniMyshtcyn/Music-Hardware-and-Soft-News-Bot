@@ -619,7 +619,10 @@
   "94740aa4f7da77ee": 1798598551.3247125,
   "139b1ece0fbf3e24": 1798598551.3247125,
   "dfd637403b3bee34": 1798598551.3247125,
-  "0dfb3794426fe814": 1798598551.3247125
+  "0dfb3794426fe814": 1798598551.3247125,
+  "a5f25a2b9a7217d6": 1798615333.5650294,
+  "282af3e81babf999": 1798615333.5650294,
+  "42699e6477f42344": 1798615333.5650294
  },
  "recent": [
   {
@@ -814,7 +817,7 @@
   }
  ],
  "deals": [],
- "last_digest": "2026-12-29",
+ "last_digest": "2026-12-30",
  "sources": [
   "Bedroom Producers Blog",
   "CDM",
@@ -2627,6 +2630,39 @@
    "reported": true,
    "approved": false,
    "at": 1798598588.088003
+  },
+  "282af3e81babf999": {
+   "id": "282af3e81babf999",
+   "title": "APU Software updates Loudness Series to v7.0.1",
+   "url": "https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v7-0-1-70901?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70901",
+   "source": "KVR Audio",
+   "summary": "APU Software has updated Loudness Sync , Loudness Leveler , TrueGain , Loudness Contour , Spectrum Analyzer , Loudness Meter , Loudness Compressor , Dynamics Optimizer , and Loudness Limiter to version 7.0.1. Changes in this update Fix Track processing being lost when a DAW saves ARA clips separately (leveler/optimizer). Remember the selected ARA level (Clip, Source or Track) when switching clips and reopening projects (leveler/optimizer). Disable the limiter by default in ARA versions and their factory presets, preserving existing project settings (leveler/optimizer). Redesigned user interfac",
+   "image": "https://static.kvraudio.com/i/b/demo-compressor-720p.1798122933.jpg",
+   "ts": 1798566036,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "apu software loudness series",
+    "title": "APU Software Loudness Series 7.0.1: новый интерфейс и обновления ARA",
+    "summary": "APU Software выпустила версию 7.0.1 для набора Loudness Series, куда входят Loudness Leveler, Dynamics Optimizer, Loudness Meter, Loudness Limiter и другие плагины. Обновление добавляет переработанный интерфейс со светлой и темной темами, вкладки под дисплеем и более четкие гистограммы. В ARA-версиях исправлены ошибки обработки треков и сохранения проектов, а также добавлена поддержка Ableton Live 13 Beta. Пакетный экспорт теперь проверяет имена файлов и дубликаты и защищает исходные файлы от перезаписи.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "мастеринг",
+     "громкость",
+     "vst",
+     "ara",
+     "плагин"
+    ],
+    "brand": "apu software",
+    "reason": "",
+    "title_check": "ok"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798615348.2757676
   }
  },
  "stats": {
@@ -2651,24 +2687,24 @@
    "posts": 10
   },
   "2026-12-30": {
-   "usd": 0.004694,
-   "calls": 6,
+   "usd": 0.00626,
+   "calls": 8,
    "posts": 1
   }
  },
- "last_stats": "2026-12-29",
+ "last_stats": "2026-12-30",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"37bff168613c480958bd83bc73d22866\"",
-   "lm": "Tue, 29 Dec 2026 23:01:43 GMT"
+   "etag": "W/\"742066869aa866a5d0464a5a44043bf7\"",
+   "lm": "Wed, 30 Dec 2026 05:09:43 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"57468f82ae2b26dd8ba4a9964578310d3a7a5dfe7dcf326b30dd5c16075f8d48\"",
-   "lm": "Wed, 30 Dec 2026 01:12:34 GMT"
+   "etag": "W/\"80e41da99bbe8c0627ed3a3747c339b365b40199ce97655cdbe8fd9c0acc703a\"",
+   "lm": "Wed, 30 Dec 2026 02:50:06 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"a38b683eb04a1fb29cdffaa5aa7a214c\"",
-   "lm": "Tue, 29 Dec 2026 18:00:02 GMT"
+   "etag": "W/\"5b690f17b534c52b814bbfda93d299ae\"",
+   "lm": "Wed, 30 Dec 2026 06:00:03 GMT"
   },
   "CDM": {
    "etag": "\"0dc076e8363c207e7a50b92df01fc398\"",
@@ -2679,8 +2715,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798589786-0\"",
-   "lm": "Wed, 30 Dec 2026 00:16:26 GMT"
+   "etag": "\"1798612671-0\"",
+   "lm": "Wed, 30 Dec 2026 06:37:51 GMT"
   },
   "Production Expert": {
    "etag": "W/\"f1a44840575c867d3b70cd90e14f1845\"",
@@ -2692,11 +2728,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Tue, 29 Dec 2026 20:00:02 GMT"
+   "lm": "Wed, 30 Dec 2026 06:02:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Tue, 29 Dec 2026 20:00:02 GMT"
+   "lm": "Wed, 30 Dec 2026 06:02:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"4deb84c79202b9d3b19dc64260b357f6\"",
