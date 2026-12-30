@@ -622,7 +622,9 @@
   "0dfb3794426fe814": 1798598551.3247125,
   "a5f25a2b9a7217d6": 1798615333.5650294,
   "282af3e81babf999": 1798615333.5650294,
-  "42699e6477f42344": 1798615333.5650294
+  "42699e6477f42344": 1798615333.5650294,
+  "e5d5adf12ed73884": 1798626121.3912833,
+  "d98ecfcdeb4b6040": 1798626121.3912833
  },
  "recent": [
   {
@@ -814,6 +816,11 @@
    "key": "audiokit pro super 808 drums",
    "title": "audiokit pro super 808 drums tr 808 emulation ios macos",
    "ts": 1798598588.8434389
+  },
+  {
+   "key": "ujam schmidt vi",
+   "title": "ujam release schmidt vi",
+   "ts": 1798626142.316385
   }
  ],
  "deals": [],
@@ -835,41 +842,11 @@
  ],
  "soft_day": {
   "date": "2026-12-30",
-  "count": 1
+  "count": 2
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "0ad412f660121a89": {
-   "id": "0ad412f660121a89",
-   "title": "Modor DR-2 OS 16.097 Justin Maxwell UNOFFICIAL Firmware",
-   "url": "https://www.matrixsynth.com/2026/12/modor-dr-2-os-16097-justin-maxwell.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by TB303 Modor Music on AI Vibe Coded Firmware \"The Modor is amaznig, but sometimes I just want a damn 808 kick.Download my unofficial Modor DR-2 OS 16 firmware and guideshttps://code404.com/modor/The DR-2 is one of my favorite drum machines. I love how much room there is to get my hands in there and mess with things. I also love how weird some of the drum models are. I just wanted",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_t7AHS6F8IfivxCLACtoNo5iRtRrgsiGtCFaoCZNtW216iQvZsqeteZLS3RkCFXKZNLlCnLDdcRsSDhjqMkQ7qIOghZUUI2jiUpjKLCb1Vv7RodIA=w1200-h630-n-k-no-nu",
-   "ts": 1798341181,
-   "reason": "неофициальная ИИ-прошивка",
-   "a": {
-    "relevant": false,
-    "kind": "update",
-    "category": "hardware",
-    "product_key": "modor dr-2",
-    "title": "Modor DR-2 OS 16.097 Justin Maxwell: неофициальная прошивка",
-    "summary": "Justin Maxwell выпустил неофициальную прошивку OS 16 для драм-машины Modor DR-2, с которой можно получить звук бочки 808. Автор описывает её как сгенерированную ИИ-инструментом (AI vibe coded). Прошивка и инструкция размещены на code404.com.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "драммашина",
-     "прошивка",
-     "modor",
-     "808"
-    ],
-    "reason": "неофициальная ИИ-прошивка"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798356159.5105531
-  },
   "6e51820129d17f5a": {
    "id": "6e51820129d17f5a",
    "title": "IK Multimedia announce Parametric Tonex Tone Partner Collections",
@@ -2687,9 +2664,9 @@
    "posts": 10
   },
   "2026-12-30": {
-   "usd": 0.00626,
-   "calls": 8,
-   "posts": 1
+   "usd": 0.00835,
+   "calls": 10,
+   "posts": 2
   }
  },
  "last_stats": "2026-12-30",
@@ -2699,8 +2676,8 @@
    "lm": "Wed, 30 Dec 2026 05:09:43 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"80e41da99bbe8c0627ed3a3747c339b365b40199ce97655cdbe8fd9c0acc703a\"",
-   "lm": "Wed, 30 Dec 2026 02:50:06 GMT"
+   "etag": "W/\"ee869a1dcd816edc11d5a944466d0017944e5b597893d389cc3dc61e0d776be7\"",
+   "lm": "Wed, 30 Dec 2026 07:54:45 GMT"
   },
   "Gearnews": {
    "etag": "W/\"5b690f17b534c52b814bbfda93d299ae\"",
@@ -2715,11 +2692,11 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798612671-0\"",
-   "lm": "Wed, 30 Dec 2026 06:37:51 GMT"
+   "etag": "\"1798623391-0\"",
+   "lm": "Wed, 30 Dec 2026 09:36:31 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"f1a44840575c867d3b70cd90e14f1845\"",
+   "etag": "W/\"6384a264da81eadbf4ed3165560217a3\"",
    "lm": ""
   },
   "Mix": {
@@ -2743,11 +2720,12 @@
    "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"a76cccc518af9dc82eed25a13a8e6837\"",
-   "lm": "Wed, 30 Dec 2026 02:17:26 GMT"
+   "etag": "W/\"9f071286b089cad882137d1a5a5393cc\"",
+   "lm": "Wed, 30 Dec 2026 04:30:54 GMT"
   }
  },
  "soft_brands": {
-  "audiokit": "2026-12-30"
+  "audiokit": "2026-12-30",
+  "ujam": "2026-12-30"
  }
 }
