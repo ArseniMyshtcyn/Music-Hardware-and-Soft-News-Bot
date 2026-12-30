@@ -962,37 +962,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "a30a11e090da1174": {
-   "id": "a30a11e090da1174",
-   "title": "o3Chords Is A DIY MIDI Controller For Chords, Strums And Arpeggios",
-   "url": "https://www.synthtopia.com/content/2026/12/27/o3chords-is-a-diy-midi-controller-for-chords-strums-and-arpeggios/",
-   "source": "Synthtopia",
-   "summary": "o3Chords is an ESP32-S3 DIY MIDI controller that turns single-key chord playing into expressive harmony, with 22 styles, strumming, arpeggios and joystick control for live music making.… Read More o3Chords Is A DIY MIDI Controller For Chords, Strums And Arpeggios",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/03chords.jpg",
-   "ts": 1798403521,
-   "reason": "DIY-проект без продажи",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "o3chords",
-    "title": "o3Chords: DIY MIDI-контроллер для аккордов, страмов и арпеджио",
-    "summary": "Открытый DIY-проект MIDI-контроллера на базе ESP32-S3, который запускает полные аккорды одной клавишей, а джойстик добавляет мелодические ноты или модуляцию. Движок аккордов включает 22 лада и жанровых настройки, от сальсы и боссановы до джаза и neo soul, а также режимы аккордов, страмов и арпеджио. Инструмент отправляет MIDI по USB или Bluetooth, исходники прошивки опубликованы на GitHub.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "midi",
-     "миди-контроллер",
-     "diy",
-     "аккорды",
-     "esp32"
-    ],
-    "reason": "DIY-проект без продажи"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798410134.4019177
-  },
   "9ee2824dd69327db": {
    "id": "9ee2824dd69327db",
    "title": "Get Your Hands on Kai Tracid’s TB-303 as a Free Plugin",
