@@ -624,7 +624,16 @@
   "282af3e81babf999": 1798615333.5650294,
   "42699e6477f42344": 1798615333.5650294,
   "e5d5adf12ed73884": 1798626121.3912833,
-  "d98ecfcdeb4b6040": 1798626121.3912833
+  "d98ecfcdeb4b6040": 1798626121.3912833,
+  "80ae1e2f41270286": 1798636927.1678827,
+  "9a4e46534ec6868f": 1798636927.1678827,
+  "d261a14aa2736d42": 1798636927.1678827,
+  "38aea57d59461dfa": 1798636927.1678827,
+  "7cb1094ed7dad3de": 1798636927.1678827,
+  "490da7cdc40022ed": 1798636927.1678827,
+  "b43d180d100e7e09": 1798636927.1678827,
+  "914671edbd77a998": 1798636927.1678827,
+  "21943c6f0a0e8769": 1798636927.1678827
  },
  "recent": [
   {
@@ -847,37 +856,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "6e51820129d17f5a": {
-   "id": "6e51820129d17f5a",
-   "title": "IK Multimedia announce Parametric Tonex Tone Partner Collections",
-   "url": "https://www.soundonsound.com/news/ik-multimedia-announce-parametric-tonex-tone-partner-collections",
-   "source": "Sound On Sound",
-   "summary": "IK Multimedia have announced the launch of the first nine Tone Partner releases to embrace the company’s Parametric Tone Model technology.",
-   "image": "https://dt7v1i9vyp3mf.cloudfront.net/styles/thumbnail/s3/imagelibrary/i/ik_multimedia_0-CkeDuzJDdjO03Oz1JiRhMq7NyVQbPbyg.jpg",
-   "ts": 1798356600,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "release",
-    "category": "software",
-    "product_key": "ik multimedia tonex tone partner collections",
-    "title": "IK Multimedia Tonex: девять новых Parametric Tone Partner коллекций",
-    "summary": "IK Multimedia выпустила первые девять коллекций Tone Partner с технологией Parametric Tone Model для Tonex. Авторы пакетов: Amalgam Audio, Boutique Tones, Custom Guitar Tones, Jason Sadites и Tone Junkie. Нейросеть Tonex изучает, как взаимодействуют регуляторы оригинального усилителя, и позволяет менять их на захваченных моделях с предсказуемым звуковым откликом, а не только выбирать фиксированные пресеты.",
-    "price": "каждая коллекция продаётся отдельно, цены указаны на ToneNET",
-    "importance": 3,
-    "hashtags": [
-     "tonex",
-     "vst",
-     "моделирование",
-     "усилитель",
-     "ikmultimedia"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798366953.5554676
-  },
   "45e07c974984df56": {
    "id": "45e07c974984df56",
    "title": "ACID-1: free 303-style acid bass firmware for the M-VAVE FM-1 (beta)",
@@ -2640,6 +2618,261 @@
    "reported": true,
    "approved": false,
    "at": 1798615348.2757676
+  },
+  "7cb1094ed7dad3de": {
+   "id": "7cb1094ed7dad3de",
+   "title": "TCB Music Media releases TCB SL Guitar Amp and free TCB H3R-M35 Preamp Plug-ins",
+   "url": "https://www.kvraudio.com/news/tcb-music-media-releases-tcb-sl-guitar-amp-and-free-tcb-h3r-m35-preamp-plug-ins-70638?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70638",
+   "source": "KVR Audio (free)",
+   "summary": "TCB Music Media has released TCB SL , a plexi-style guitar amp plug-in, and TCB H3R-M35 , a free guitar preamp plug-in. Both are made for guitarists who shape their sound with picking dynamics and the guitar's volume control. TCB SL places a transient shaper ahead of the amp stage, so the pick attack is handled separately from the sustained note. This is intended to keep fast picking and full chords defined at high gain. The amp cleans up as the guitar is turned down, so one setting can cover clean, crunch and lead. TCB H3R-M35 is inspired by the preamp stage of vintage tape echo units and is ",
+   "image": "https://static.kvraudio.com/i/b/tcb_sl_interface.jpg",
+   "ts": 1798635905,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "tcb sl",
+    "title": "TCB SL: плагин гитарного усилителя в стиле plexi и бесплатный TCB H3R-M35",
+    "summary": "TCB Music Media выпустила плагин гитарного усилителя TCB SL в стиле plexi и бесплатный преамп TCB H3R-M35. TCB SL содержит шейпер атаки перед усилительным каскадом, секцию ELASTIC для регулировки sag, snap и bloom, три варианта кабинетов и загрузчик IR-файлов WAV и AIFF. H3R-M35 вдохновлён преампом винтажных ленточных эхо-устройств, имеет три режима атаки и ставится в начало цепочки.",
+    "price": "TCB SL стоит 79 USD, вводная цена 59 USD до 31 января 2027. TCB H3R-M35 бесплатный. Доступны форматы AU и VST3 для macOS",
+    "importance": 2,
+    "brand": "tcb music media",
+    "hashtags": [
+     "vst",
+     "плагины",
+     "гитарныйусилитель",
+     "бесплатно",
+     "преамп"
+    ],
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636956.0684235
+  },
+  "b43d180d100e7e09": {
+   "id": "b43d180d100e7e09",
+   "title": "Comet Sound releases Af-Loat Chorus - Free Chorus Effect for macOS and Windows (AU & VST3)",
+   "url": "https://www.kvraudio.com/news/comet-sound-releases-af-loat-chorus---free-chorus-effect-for-macos-and-windows-au-and-vst3-70878?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70878",
+   "source": "KVR Audio (free)",
+   "summary": "Comet Sound has released Af-Loat Chorus , a free chorus plug-in with four controls (Rate, Depth, Width and Mix) and a display that changes in real time as you move them. It all started from an image, not a sound. While designing the interface, Comet Sound had a puffy orange object that looked like a life ring, and the name came from there: Af-Loat, staying afloat. A chorus does just that: it takes a still, slightly flat sound and makes it float. The graphics then changed completely, but the name stayed. The sound Comet Sound wanted was the wide, soft movement of clean guitars and synths from t",
+   "image": "https://static.kvraudio.com/i/b/af-loat-chorus-gui.jpg",
+   "ts": 1798636120,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "comet sound af-loat chorus",
+    "title": "Af-Loat Chorus: бесплатный хорус от Comet Sound для macOS и Windows",
+    "summary": "Af-Loat Chorus — бесплатный плагин-хорус в форматах VST3 и AU с четырьмя регуляторами: Rate, Depth, Width и Mix. Эффект работает выше примерно 150 Гц, поэтому бас остаётся чистым. В комплекте 100 пресетов, для Windows 10/11 (64-bit) и macOS 11 и новее, включая Apple silicon и Intel.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "хорус",
+     "эффекты",
+     "au"
+    ],
+    "brand": "comet sound",
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636972.04437
+  },
+  "914671edbd77a998": {
+   "id": "914671edbd77a998",
+   "title": "Korg Electribe EMX-1 Workflow Comes To Ableton Live",
+   "url": "https://www.synthtopia.com/content/2026/12/30/korg-electribe-emx-1-workflow-comes-to-ableton-live/",
+   "source": "Synthtopia",
+   "summary": "Sisas My Pai’s ELECTRIBE MX brings the Korg Electribe EMX-1 workflow to Ableton Live 12, with five synth parts, drum sequencing, sample loading, pattern automation and MIDI control.… Read More Korg Electribe EMX-1 Workflow Comes To Ableton Live",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/electribe-mx-live.jpg",
+   "ts": 1798636277,
+   "reason": "неизвестный разработчик, софт",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "sisas my pai electribe mx",
+    "title": "ELECTRIBE MX: грувбокс в стиле Korg Electribe EMX-1 для Ableton Live 12",
+    "summary": "Max for Live устройство, которое переносит рабочий процесс Korg Electribe EMX-1 в Ableton Live 12. Объединяет программирование ударных, пять синтезаторных партий и пошаговый секвенсор в одном устройстве. Есть 76 слотов для пользовательских PCM-семплов, переключение паттернов через автоматизацию и сцены Live, индивидуальные аудиовыходы. Паттерны, семплы и настройки сохраняются в проекте Ableton Live.",
+    "price": "€12",
+    "importance": 2,
+    "brand": "sisas my pai",
+    "hashtags": [
+     "грувбокс",
+     "семплер",
+     "ableton",
+     "maxforlive",
+     "синтезатор"
+    ],
+    "reason": "неизвестный разработчик, софт"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636976.1723905
+  },
+  "21943c6f0a0e8769": {
+   "id": "21943c6f0a0e8769",
+   "title": "Swivel Audio releases Sum1 Console and Tape Plug-in - free for a limited time",
+   "url": "https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70908",
+   "source": "KVR Audio",
+   "summary": "Swivel Audio has released Sum1 , a plug-in that models different stages of an analog recording and mixing chain across a DAW session. In Channel mode, Sum1 models a 15 ips multitrack tape machine and a console channel. Bus mode applies a group amplifier to the DAW's summed signal. Master mode models the stereo output stage and a 30 ips tape print. With Sum1 on the tracks, buses and master, more than 20 parameters vary across the signal path. Each channel and bus gets its own randomized calibration, so no two channels sound exactly alike even at the same settings. Those variations are saved wit",
+   "image": "https://static.kvraudio.com/i/b/sum1-main-gui.jpg",
+   "ts": 1798636747,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "swivel audio sum1",
+    "title": "Sum1 от Swivel Audio: эмуляция консоли и ленты для сессии, бесплатно на ограниченное время",
+    "summary": "Sum1 — плагин, который моделирует аналоговую цепочку записи и сведения в DAW. В режиме Channel он эмулирует 15 ips многодорожечный магнитофон и канал консоли, в режиме Bus — групповой усилитель, в режиме Master — выходной каскад стерео и печать на 30 ips. Каждый канал и шина получают собственную случайную калибровку, которая сохраняется в проекте. Плагин доступен для macOS и Windows в форматах VST3 и AAX Native, на macOS также AU.",
+    "price": "бесплатно на ограниченное время, при получении остаётся бессрочная лицензия",
+    "importance": 3,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "эмуляция",
+     "сведение",
+     "лента"
+    ],
+    "brand": "swivel audio",
+    "title_check": "",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636985.3593814
+  },
+  "9a4e46534ec6868f": {
+   "id": "9a4e46534ec6868f",
+   "title": "MKS Mixing releases DelayU-42 v2.0 - free 80s-inspired delay plugin, now also on macOS",
+   "url": "https://www.kvraudio.com/news/mks-mixing-releases-delayu-42-v2-0---free-80s-inspired-delay-plugin-now-also-on-macos-70892?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70892",
+   "source": "KVR Audio (free)",
+   "summary": "MKS Mixing has released version 2.0 of DelayU-42 , its free digital delay inspired by the famous 42-style rack delays of the 80s. The delay engine is rebuilt from scratch, and the plug-in now runs on macOS as well as Windows and Linux. New in version 2 macOS version as an AU, VST3 and CLAP, with one signed and notarized installer for Apple silicon and Intel (macOS 10.14 or later). Rebuilt delay engine with an input limiter, a 12-bit converter and a feedback filter. Delay times go up to 4,800 ms. Hi cut and Filter controls set how dark the repeats get. A VCO section sweeps the delay time for ch",
+   "image": "https://static.kvraudio.com/i/b/delayu-42-v2.png",
+   "ts": 1798629405,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "mks mixing delayu-42",
+    "title": "MKS Mixing DelayU-42 v2.0: бесплатный дилей в стиле 80-х, теперь и на macOS",
+    "summary": "Вышла версия 2.0 бесплатного цифрового дилея DelayU-42, вдохновлённого рэковыми дилеями 42-го типа 80-х. Движок переписан с нуля, появились входной лимитер, 12-битный конвертер и фильтр обратной связи, время задержки до 4800 мс. Есть VCO-секция для хоруса, фленжера и варбла, синхронизация с темпом DAW по 42 длительностям, 13 фабричных пресетов. Плагин работает в AU, VST3 и CLAP под macOS, Windows и Linux. Версия 2 ставится рядом с версией 1, настройки и проекты v1 не переносятся.",
+    "price": "бесплатно; скачать можно на mksmixing.com (Windows 10/11, macOS 10.14+, x86-64 Linux)",
+    "importance": 3,
+    "hashtags": [
+     "бесплатно",
+     "vst",
+     "дилей",
+     "плагин",
+     "macos"
+    ],
+    "brand": "mks mixing",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636985.3592422
+  },
+  "d261a14aa2736d42": {
+   "id": "d261a14aa2736d42",
+   "title": "Venus Theory releases forms:tines FREE Edition for Decent Sampler",
+   "url": "https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/",
+   "source": "Bedroom Producers Blog",
+   "summary": "Developer Venus Theory has released the free edition of forms:tines for Decent Sampler. Venus Theory’s Forms series has been around long enough that we can safely make a few assumptions with each new addition. The first assumption is that each library is created with the musicality and attention to detail that produce consistently high quality. [...] View post: Venus Theory releases forms:tines FREE Edition for Decent Sampler",
+   "image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/VenusTheory-formstines.jpg",
+   "ts": 1798632446,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "free",
+    "category": "software",
+    "product_key": "venus theory forms:tines free edition",
+    "brand": "venus theory",
+    "title": "Venus Theory forms:tines FREE Edition для Decent Sampler",
+    "summary": "Venus Theory выпустила бесплатную версию библиотеки forms:tines для Decent Sampler. Это новое дополнение к серии Forms, которую разработчик выпускает достаточно давно. Автор отмечает, что каждая библиотека серии создаётся с вниманием к музыкальности и деталям.",
+    "price": "бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "сэмплы",
+     "decentsampler",
+     "бесплатно",
+     "библиотека"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636985.3592975
+  },
+  "38aea57d59461dfa": {
+   "id": "38aea57d59461dfa",
+   "title": "ADB Records releases ADB Stereo Field v2.0 with eight-band Width Curve and AAX Support",
+   "url": "https://www.kvraudio.com/news/adb-records-releases-adb-stereo-field-v2-0-with-eight-band-width-curve-and-aax-support-69757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=69757",
+   "source": "KVR Audio (free)",
+   "summary": "ADB Records has updated ADB Stereo Field , its free stereo imaging plug-in for Windows, macOS and Linux, to version 2.0. The update adds an eight-band Width Curve and AAX support for Pro Tools on Windows and macOS. The new curve lets users narrow the low end while widening higher frequencies, with a correlation meter for each band. Changes in Version 2.0 Width Curve provides eight draggable points and a live spectrum of the centre and side signals. Mono Guard helps prevent phase cancellation when the mix is summed to mono. Auto-Center corrects recordings that lean to the left or right. Linear ",
+   "image": "https://static.kvraudio.com/i/b/unknown-2.jpg",
+   "ts": 1798635792,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "adb records adb stereo field",
+    "title": "ADB Stereo Field 2.0: бесплатный стереоимиджер с восьмиполосной кривой ширины",
+    "summary": "ADB Stereo Field — бесплатный плагин для работы со стереобазой, доступный для Windows, macOS и Linux. Версия 2.0 добавляет восьмиполосную кривую ширины с индикатором корреляции для каждой полосы, а также функции Mono Guard для контроля суммирования в моно, Auto-Center для коррекции смещённых записей и линейно-фазовый режим, который убирает фазовые сдвиги на точках раздела полос. Добавлена поддержка AAX для Pro Tools на Windows и macOS, общее число пресетов достигло 32.",
+    "price": "Бесплатно для личного и коммерческого использования",
+    "importance": 3,
+    "hashtags": [
+     "стереоимиджер",
+     "бесплатно",
+     "vst",
+     "сведение"
+    ],
+    "brand": "adb records",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636985.3593497
+  },
+  "490da7cdc40022ed": {
+   "id": "490da7cdc40022ed",
+   "title": "Mercuriall Audio updates Ampbox with two free effects: Distortus Maximus and Reverb Next",
+   "url": "https://www.kvraudio.com/news/mercuriall-audio-updates-ampbox-with-two-free-effects-distortus-maximus-and-reverb-next-70896?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70896",
+   "source": "KVR Audio",
+   "summary": "To celebrate the New Year, Mercuriall Audio Software has released a holiday update for its Ampbox platform, adding two new free effects modules: Distortus Maximus and Reverb Next: Distortus Maximus is a high-gain distortion pedal designed for tight rhythm and lead guitar tones. Reverb Next is a stereo reverb effect built for studio ambience and spatial depth. Distortus Maximus and Reverb Next are free and available now in Ampbox for Windows and macOS, in VST2, VST3, AU and AAX plug-in formats and as a standalone application. Read More",
+   "image": "https://static.kvraudio.com/i/b/ny2026-new-pedals2.jpg",
+   "ts": 1798636015,
+   "reason": "софт, важность 2/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "mercuriall ampbox",
+    "brand": "mercuriall audio",
+    "title": "Mercuriall Ampbox: бесплатные Distortus Maximus и Reverb Next",
+    "summary": "Mercuriall Audio выпустила праздничное обновление платформы Ampbox, добавив два бесплатных модуля эффектов. Distortus Maximus — high-gain дисторшн для тight-ритм и соло-гитары, а Reverb Next — стереоревербератор для студийной атмосферы и глубины пространства. Плагины доступны в Windows и macOS в форматах VST2, VST3, AU, AAX и как автономное приложение.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "vst",
+     "бесплатно",
+     "ревербератор",
+     "дисторшн",
+     "ampbox"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798636985.3594096
   }
  },
  "stats": {
@@ -2664,16 +2897,16 @@
    "posts": 10
   },
   "2026-12-30": {
-   "usd": 0.00835,
-   "calls": 10,
+   "usd": 0.016396,
+   "calls": 20,
    "posts": 2
   }
  },
  "last_stats": "2026-12-30",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"742066869aa866a5d0464a5a44043bf7\"",
-   "lm": "Wed, 30 Dec 2026 05:09:43 GMT"
+   "etag": "W/\"9dadb9ca0dcd293405dfca311ba3acb0\"",
+   "lm": "Wed, 30 Dec 2026 13:11:17 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"ee869a1dcd816edc11d5a944466d0017944e5b597893d389cc3dc61e0d776be7\"",
@@ -2692,11 +2925,11 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798623391-0\"",
-   "lm": "Wed, 30 Dec 2026 09:36:31 GMT"
+   "etag": "\"1798634282-0\"",
+   "lm": "Wed, 30 Dec 2026 12:38:02 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"6384a264da81eadbf4ed3165560217a3\"",
+   "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
    "lm": ""
   },
   "Mix": {
@@ -2705,19 +2938,19 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 06:02:02 GMT"
+   "lm": "Wed, 30 Dec 2026 13:21:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 06:02:02 GMT"
+   "lm": "Wed, 30 Dec 2026 13:21:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"4deb84c79202b9d3b19dc64260b357f6\"",
    "lm": "Tue, 29 Dec 2026 12:26:00 GMT"
   },
   "Bedroom Producers Blog": {
-   "etag": "W/\"d41e2eca42360cdab4e2d2d9373d15c8\"",
-   "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
+   "etag": "W/\"634a625e46e02fa90f4c70266053bfd6\"",
+   "lm": "Wed, 30 Dec 2026 12:07:26 GMT"
   },
   "Synth Anatomy": {
    "etag": "W/\"9f071286b089cad882137d1a5a5393cc\"",
