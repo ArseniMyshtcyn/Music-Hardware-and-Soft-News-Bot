@@ -611,7 +611,15 @@
   "976e48b94ef1f735": 1798582428.154172,
   "96f9c70c95ba7dd3": 1798582428.154172,
   "36bd23e956cf79b6": 1798582428.154172,
-  "bd2f80d51aa56175": 1798582428.154172
+  "bd2f80d51aa56175": 1798582428.154172,
+  "f3d8b1ceddf87cd3": 1798598551.3247125,
+  "ddb42bae0efd4f1d": 1798598551.3247125,
+  "f3065df4ba6e8b8e": 1798598551.3247125,
+  "5187f80026067491": 1798598551.3247125,
+  "94740aa4f7da77ee": 1798598551.3247125,
+  "139b1ece0fbf3e24": 1798598551.3247125,
+  "dfd637403b3bee34": 1798598551.3247125,
+  "0dfb3794426fe814": 1798598551.3247125
  },
  "recent": [
   {
@@ -798,6 +806,11 @@
    "key": "togu audio line tal sampler v5",
    "title": "tal sampler v5 multi sampler plugin free major",
    "ts": 1798582495.4968343
+  },
+  {
+   "key": "audiokit pro super 808 drums",
+   "title": "audiokit pro super 808 drums tr 808 emulation ios macos",
+   "ts": 1798598588.8434389
   }
  ],
  "deals": [],
@@ -818,105 +831,12 @@
   "Synthtopia"
  ],
  "soft_day": {
-  "date": "2026-12-29",
-  "count": 6
+  "date": "2026-12-30",
+  "count": 1
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "513d264f8a36e490": {
-   "id": "513d264f8a36e490",
-   "title": "Chronologies Is A Max For Live Euclidean Sequencer With Eight Long-Form Patterns",
-   "url": "https://www.synthtopia.com/content/2026/12/26/chronologies-is-a-max-for-live-euclidean-sequencer-with-eight-long-form-patterns/",
-   "source": "Synthtopia",
-   "summary": "Chronologies is a Max for Live Euclidean sequencer that generates up to eight patterns of 100 steps, making it possible to build long, evolving rhythmic cycles.… Read More Chronologies Is A Max For Live Euclidean Sequencer With Eight Long-Form Patterns",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/chronologies-max-for-live-midi-sequencer-preview.jpg",
-   "ts": 1798316343,
-   "reason": "неизвестный разработчик",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "chronologies max for live",
-    "title": "Chronologies — Max for Live эвклидов секвенсор с восемью паттернами до 100 шагов",
-    "summary": "Chronologies — устройство Max for Live, которое генерирует эвклидовы ритмы и воспроизводит их в Ableton Live. Поддерживается до восьми паттернов длиной до 100 шагов, что позволяет строить длинные циклы и меняющиеся последовательности. Проект, по словам автора, начинался как патч для Korg Electribe ER-1.",
-    "price": "$8 USD, доступно сейчас",
-    "importance": 2,
-    "hashtags": [
-     "max4live",
-     "секвенсор",
-     "эвклидовы ритмы",
-     "ableton",
-     "бесплатно"
-    ],
-    "reason": "неизвестный разработчик"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798323750.3463657
-  },
-  "6272e6010e7c3437": {
-   "id": "6272e6010e7c3437",
-   "title": "BLEASS Releases Free Spectral Gate Plugin For Mac, Windows & Linux",
-   "url": "https://www.synthtopia.com/content/2026/12/26/bleass-releases-free-spectral-gate-plugin-for-mac-windows-linux/",
-   "source": "Synthtopia",
-   "summary": "BLEASS Spectral Gate is a free spectral-processing plugin for Mac, Windows and Linux, offering frequency-by-frequency gating, Mid/Side control, external sidechaining and creative sound-design tools too.… Read More BLEASS Releases Free Spectral Gate Plugin For Mac, Windows & Linux",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/bleass-spectral-gate-interface.png",
-   "ts": 1798316837,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "bleass spectral gate",
-    "title": "BLEASS Spectral Gate: бесплатный спектральный гейт для macOS, Windows и Linux",
-    "summary": "BLEASS Spectral Gate обрабатывает сигнал покотно по частотным полосам, а не широкополосным гейтом. Плагин подходит и для тонкой коррекции, и для шумоподавления, и для экспериментального дизайна звука: стеклянные пэды, роботизированные лиды, глитчевые ударные. Среди функций есть Automatic-режим с внешним сайдчейном, раздельная обработка Mid и Side, Freeze, Delta и Energy Compensation.",
-    "price": "бесплатно для macOS, Windows и Linux; версия для iPhone и iPad anонсирована как скоро",
-    "importance": 3,
-    "hashtags": [
-     "vst",
-     "бесплатно",
-     "спектральныйгейт",
-     "плагин",
-     "sounddesign"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798323762.206857
-  },
-  "d1e565e13aff5099": {
-   "id": "d1e565e13aff5099",
-   "title": "OCTO8R releases free \"Starter\" packs for Knifonium and bx_oberhausen by Plugin Alliance",
-   "url": "https://www.kvraudio.com/news/octo8r-releases-free-starter-packs-for-knifonium-and-bx_oberhausen-by-plugin-alliance-70837?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70837",
-   "source": "KVR Audio (free)",
-   "summary": "OCTO8R has released the free Knifonium Starter pack and Oberhausen Starter pack. Here is what they say: Knifonium Starter is picked to capture the thick, oil-slick character this synth does better than almost anything else. Oberhausen Starter is chosen to show the range of what this synth does well. Each pack includes 25 presets : Arp - 5. Bass - 5. Lead - 5. Pad - 5. Pluck - 5. These Starter packs are just a smaller, curated selections for people who haven't heard these sounds yet and are compiled of early released packs for these synthesizers. Read More",
-   "image": "https://static.kvraudio.com/i/b/77-knifonium-starter-logo.jpg",
-   "ts": 1798321598,
-   "reason": "софт, важность 2/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "octo8r knifonium starter",
-    "title": "OCTO8R выпустила бесплатные стартовые наборы пресетов для Knifonium и bx_oberhausen",
-    "summary": "OCTO8R опубликовала два бесплатных стартовых набора пресетов: Knifonium Starter и Oberhausen Starter для синтезаторов Knifonium и bx_oberhausen от Plugin Alliance. В каждом наборе по 25 пресетов, по пять в категориях Arp, Bass, Lead, Pad и Pluck. Наборы составлены из более ранних выпусков пресетов для этих синтезаторов и предназначены для знакомства с их звучанием.",
-    "price": "бесплатно",
-    "importance": 2,
-    "hashtags": [
-     "пресеты",
-     "синтезатор",
-     "бесплатно",
-     "plugin alliance",
-     "vst"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798323762.2068863
-  },
   "0ad412f660121a89": {
    "id": "0ad412f660121a89",
    "title": "Modor DR-2 OS 16.097 Justin Maxwell UNOFFICIAL Firmware",
@@ -2613,6 +2533,100 @@
    "reported": true,
    "approved": false,
    "at": 1798582485.9247336
+  },
+  "94740aa4f7da77ee": {
+   "id": "94740aa4f7da77ee",
+   "title": "Ziggy Calibration Choir",
+   "url": "https://www.matrixsynth.com/2026/12/ziggy-calibration-choir.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Joel Davel \"Is this an alien invasion? Many Ziggy production units are currently going through built in calibration routines to contain the energy in these analog electronics to the levels and frequencies that mere humans can handle. This is what that sounds like. I call it the Ziggy Calibration Choir ©Dan McAnulty 2026 (Since Dan wrote the calibration firmware) arr. Joel Davel",
+   "image": "https://img.youtube.com/vi/rPyk0i5BENw/default.jpg",
+   "ts": 1798593021,
+   "reason": "видео без описания продукта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "ziggy",
+    "title": "Ziggy Calibration Choir: запись калибровочных процедур аналоговых устройств Ziggy",
+    "summary": "Видео показывает звучание встроенных процедур калибровки, которые проходят многие устройства Ziggy. Калибровка приводит энергию аналоговой электроники к заданным уровням и частотам. Прошивку калибровки написал Dan McAnulty, аранжировка Joel Davel.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "ziggy",
+     "аналог",
+     "видео",
+     "калибровка"
+    ],
+    "brand": "ziggy",
+    "reason": "видео без описания продукта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798598573.987377
+  },
+  "f3065df4ba6e8b8e": {
+   "id": "f3065df4ba6e8b8e",
+   "title": "COPRIMIA Pairs Subharmonic Synthesis With Polyrhythmic Sequencing On iPhone And iPad",
+   "url": "https://www.synthtopia.com/content/2026/12/29/coprimia-pairs-subharmonic-synthesis-with-polyrhythmic-sequencing-on-iphone-and-ipad/",
+   "source": "Synthtopia",
+   "summary": "Trambustissimo’s COPRIMIA combines six-tone subharmonic synthesis, two four-step pitch sequencers and four clock dividers in a patchable iPhone and iPad instrument, with standalone and AUv3 support.… Read More COPRIMIA Pairs Subharmonic Synthesis With Polyrhythmic Sequencing On iPhone And iPad",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/COPRIMIA-iPad-jam-main-panel.jpg",
+   "ts": 1798585303,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "trambustissimo coprimia",
+    "title": "COPRIMIA: патчевый синтезатор с субгармониками и полиритмами для iPhone и iPad",
+    "summary": "COPRIMIA — патчевый синтезатор для iPhone и iPad от Alessandro Guardascione (Trambustissimo), вдохновлённый Moog Subharmonicon. Два осциллятора формируют шесть тонов за счёт двух субгармонических голосов на каждый, два независимых четырёхшаговых секвенсора управляют нотами, а четыре генератора ритма делят общий клок до 1–16 и могут направляться на любой секвенсор. Коммутация на 32 гнезда, фильтр, семь слотов полного состояния и AUv3-формат.",
+    "price": "Для iPhone и iPad (standalone и AUv3) — $7.99; отдельная версия VST3 и standalone для macOS и Windows доступна, цена в тексте не указана",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "полиритмы",
+     "ios",
+     "au",
+     "плагин"
+    ],
+    "brand": "trambustissimo",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798598588.0879235
+  },
+  "5187f80026067491": {
+   "id": "5187f80026067491",
+   "title": "Dhrone: Drone Synth Plugin for Ableton Live | 14 Engines for Techno & Ambient",
+   "url": "https://www.matrixsynth.com/2026/12/dhrone-drone-synth-plugin-for-ableton.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Thoow \"Thoow Dhrone is a drone synthesizer plugin for techno, ambient and experimental music. One note becomes a living sound: it drifts, breathes and tears open, over seconds or many minutes.▶ Get Dhrone: https://www.thoow.com/plugins/dhrone/Introductory price €49 until January 15, 2027. After that €59.What you get:• 14 engines, from soft pads and choirs to harsh, distorted",
+   "image": "https://img.youtube.com/vi/mgNN7CFgCes/default.jpg",
+   "ts": 1798592903,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "thoow dhrone",
+    "brand": "thoow",
+    "title": "Dhrone — drone-синт (VST/AU) с 14 движками для техно и эмбиента",
+    "summary": "Dhrone — плагин-синтезатор для дроновых звуков в техно, эмбиенте и экспериментальной музыке. Одна нота превращается в живой звук, который дрейфует, «дышит» и раскрывается за секунды или несколько минут. В наборе 14 движков: от мягких пэдов и хоров до жёстких искажённых тембров.",
+    "price": "Вводная цена €49 до 15 января 2027 года, далее €59",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "vst",
+     "техно",
+     "эмбиент"
+    ],
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798598588.088003
   }
  },
  "stats": {
@@ -2635,41 +2649,46 @@
    "usd": 0.041012,
    "calls": 56,
    "posts": 10
+  },
+  "2026-12-30": {
+   "usd": 0.004694,
+   "calls": 6,
+   "posts": 1
   }
  },
  "last_stats": "2026-12-29",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"42759412751e06ed8fafe4e7aad4273c\"",
-   "lm": "Tue, 29 Dec 2026 21:29:02 GMT"
+   "etag": "W/\"37bff168613c480958bd83bc73d22866\"",
+   "lm": "Tue, 29 Dec 2026 23:01:43 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"d12661dcb411a99b48457d51b4f43d51c7baabb7e5b146b5ebc6924b357b43c9\"",
-   "lm": "Tue, 29 Dec 2026 21:07:00 GMT"
+   "etag": "W/\"57468f82ae2b26dd8ba4a9964578310d3a7a5dfe7dcf326b30dd5c16075f8d48\"",
+   "lm": "Wed, 30 Dec 2026 01:12:34 GMT"
   },
   "Gearnews": {
    "etag": "W/\"a38b683eb04a1fb29cdffaa5aa7a214c\"",
    "lm": "Tue, 29 Dec 2026 18:00:02 GMT"
   },
   "CDM": {
-   "etag": "\"6f5ec8981a43a5f08d2fff181228e01f\"",
-   "lm": "Tue, 29 Dec 2026 22:10:16 GMT"
+   "etag": "\"0dc076e8363c207e7a50b92df01fc398\"",
+   "lm": "Tue, 29 Dec 2026 23:12:03 GMT"
   },
   "MusicRadar": {
    "etag": "",
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798580259-0\"",
-   "lm": "Tue, 29 Dec 2026 21:37:39 GMT"
+   "etag": "\"1798589786-0\"",
+   "lm": "Wed, 30 Dec 2026 00:16:26 GMT"
   },
   "Production Expert": {
    "etag": "W/\"f1a44840575c867d3b70cd90e14f1845\"",
    "lm": ""
   },
   "Mix": {
-   "etag": "\"b05222230203e31db2027d5699c969b2\"",
-   "lm": "Tue, 29 Dec 2026 19:42:44 GMT"
+   "etag": "\"92738831d4e67969673a5ef41bd29746\"",
+   "lm": "Wed, 30 Dec 2026 00:28:27 GMT"
   },
   "KVR Audio": {
    "etag": "",
@@ -2688,8 +2707,11 @@
    "lm": "Mon, 28 Dec 2026 17:18:10 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"14d2bd4d27cb8a67962720830ee548a7\"",
-   "lm": "Tue, 29 Dec 2026 21:51:14 GMT"
+   "etag": "W/\"a76cccc518af9dc82eed25a13a8e6837\"",
+   "lm": "Wed, 30 Dec 2026 02:17:26 GMT"
   }
+ },
+ "soft_brands": {
+  "audiokit": "2026-12-30"
  }
 }
