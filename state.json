@@ -733,7 +733,14 @@
   "365244966ea05059": 1798744927.4756577,
   "3af41033fe7e636c": 1798744927.4756577,
   "e7d342cd76aeb9be": 1798744927.4756577,
-  "ddcf16f2da9cc3e5": 1798744927.4756577
+  "ddcf16f2da9cc3e5": 1798744927.4756577,
+  "56ffc831049993a7": 1798753946.6807172,
+  "e60be5df960c0552": 1798753946.6807172,
+  "2ca9546902417073": 1798753946.6807172,
+  "22cf5913960c75ab": 1798753946.6807172,
+  "2ad1c428e12cb7d8": 1798753946.6807172,
+  "5419a25097ba7587": 1798753946.6807172,
+  "0b726bf8aa42df18": 1798753946.6807172
  },
  "recent": [
   {
@@ -3297,6 +3304,69 @@
    "reported": true,
    "approved": false,
    "at": 1798744983.9436743
+  },
+  "2ca9546902417073": {
+   "id": "2ca9546902417073",
+   "title": "TangleSynth: a New Eurorack-Style Modular Synth That Runs in Your Browser",
+   "url": "https://www.matrixsynth.com/2026/12/tanglesynth-new-eurorack-style-modular.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video uploads by TailBiterz Synthesizers \"A Lite version of TangleSynth is available here (no audio input and 30 modules instead of 114 built in modules). https://tailbiterz.com/tanglesynthlite. There is a full version on the products page, that also includes a graphical module builder. There is also an add-on wave sequencer module and further module packs under development. Please check",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sZpKmm7zHOxXy5IiAUlD9iYswyCsQoN5rTzoGZkqH-OHO6HaDVDaSSkfND51MZnzPUhZhx9ra-ZW2xfSUuoiOWPx8eEV6HqiwZr95bAk95OXDQ2w=w1200-h630-n-k-no-nu",
+   "ts": 1798746155,
+   "reason": "неизвестный разработчик софта",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "tailbiterz tanglesynth",
+    "title": "TangleSynth — модульный синтезатор в браузере в стиле Eurorack",
+    "summary": "TangleSynth — браузерный модульный синтезатор в стиле Eurorack от TailBiterz. Полная версия содержит 114 встроенных модулей и конструктор графических модулей. Облегчённая версия включает 30 модулей, но без аудиовхода. Анонсирован дополнительный модуль-секвенсор волн и новые модульные пакеты.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "модульный",
+     "eurorack",
+     "vst",
+     "браузер"
+    ],
+    "brand": "tailbiterz",
+    "reason": "неизвестный разработчик софта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798753960.0883138
+  },
+  "0b726bf8aa42df18": {
+   "id": "0b726bf8aa42df18",
+   "title": "Der Weg II Glide Past Live Performance #synthwave #synthesizer #dance",
+   "url": "https://www.matrixsynth.com/2026/12/der-weg-ii-glide-past-live-performance.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by PawelBlaszczak_Composer \"Pawel Blaszczak – Glide Past (Live Performance) | Der Weg II I’d like to share a live performance of Glide Past, from my album Der Weg II. Link to the album Der Weg II - https://open.spotify.com/intl-pl/albu... It’s always a special experience to revisit my studio compositions and bring them to life through live performance. I hope you enjoy it.",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sLb21tjwkQvegVY6jwj0ohCWx25hI4_79TEt7SYulI1XskI65yHBiKlPjunAs1zqS_43wvB36uf9XSzsj0jVL8iODCi5hWp7dN6NyaeoeHsAN-=w1200-h630-n-k-no-nu",
+   "ts": 1798749076,
+   "reason": "музыкальное видео, не продукт",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "pawel blaszczak der weg ii",
+    "title": "Pawel Blaszczak – Glide Past: живое исполнение с альбома Der Weg II",
+    "summary": "Видео живого исполнения трека Glide Past с альбома Der Weg II польского композитора Павла Блащака. Это музыкальная запись, а не анонс инструмента или эффекта.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "synthwave",
+     "музыка",
+     "живоеисполнение"
+    ],
+    "brand": "pawel blaszczak",
+    "reason": "музыкальное видео, не продукт"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798753975.6789725
   }
  },
  "stats": {
@@ -3326,20 +3396,20 @@
    "posts": 7
   },
   "2026-12-31": {
-   "usd": 0.028931,
-   "calls": 37,
+   "usd": 0.032447,
+   "calls": 43,
    "posts": 3
   }
  },
  "last_stats": "2026-12-31",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"0eec351b96b2e29827574228a8231251\"",
-   "lm": "Thu, 31 Dec 2026 17:22:07 GMT"
+   "etag": "W/\"14a7bd7f354d468eb725ab8b3e42e6a4\"",
+   "lm": "Thu, 31 Dec 2026 20:40:36 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"e0bfed08d1899db3a610cbe0e4e8ce2afaa0dbcd82a4d19182a6e78e8ff16e72\"",
-   "lm": "Thu, 31 Dec 2026 19:17:47 GMT"
+   "etag": "W/\"73017a4222d558969ba6159e878aae18c4c6ceeae6f94cdcf77acad1a85fa840\"",
+   "lm": "Thu, 31 Dec 2026 21:43:47 GMT"
   },
   "Gearnews": {
    "etag": "W/\"f20f3b94cbeaa2adfc3035d908211a86\"",
@@ -3354,8 +3424,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798734746-0\"",
-   "lm": "Thu, 31 Dec 2026 16:32:26 GMT"
+   "etag": "\"1798745548-0\"",
+   "lm": "Thu, 31 Dec 2026 19:32:28 GMT"
   },
   "Production Expert": {
    "etag": "W/\"78381be67e1a1115e53aa4cd31010bbe\"",
