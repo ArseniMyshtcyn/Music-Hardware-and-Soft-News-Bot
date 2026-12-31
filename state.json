@@ -687,7 +687,14 @@
   "b051fe5862131d5d": 1798684845.1543138,
   "e75eba59c661479c": 1798684845.1543138,
   "87e6299b4b1344f7": 1798684845.1543138,
-  "c8f373b1ec6d2342": 1798684845.1543138
+  "c8f373b1ec6d2342": 1798684845.1543138,
+  "33fd9d33c1982e11": 1798701728.46908,
+  "a6f2b97de71a7bfd": 1798701728.46908,
+  "31fe090d2e002cc6": 1798701728.46908,
+  "691ee189d6e4e72b": 1798701728.46908,
+  "6b97c411c108d27d": 1798701728.46908,
+  "1ebe5c7db1a88d2a": 1798701728.46908,
+  "71efa6ab99683244": 1798701728.46908
  },
  "recent": [
   {
@@ -911,41 +918,8 @@
    "ts": 1798658605.7055295
   }
  ],
- "deals": [
-  {
-   "id": "75c9549afbd55e12",
-   "title": "Leap Into Void launches New Year celebration soundset sale",
-   "url": "https://rekkerd.org/leap-into-void-launches-new-year-celebration-soundset-sale/",
-   "source": "Rekkerd",
-   "summary": "Leap Into Void has announced the launch of a limited time promotion on soundsets by sound designer Mikael Adle in celebration of the New Year. With 40% off storewide, the sale includes experimental, ambient, cinematic, and modular soundsets for Absynth, Bazille, Falcon, Alchemy, Repro-5, Serum and Massive. The promotion expires January 11th, 2027. More information: [...] The post Leap Into Void la",
-   "ts": 1798645997
-  },
-  {
-   "id": "b805359110d2b40e",
-   "title": "Empirical Labs EL8 Distressor Compressor on sale for $29 USD",
-   "url": "https://rekkerd.org/empirical-labs-el8-distressor-compressor-on-sale/",
-   "source": "Rekkerd",
-   "summary": "AudioDeluxe is offering 85% off on Universal Audio’s native plugin which brings the colorful sound of the world’s most popular compressor. The Empirical Labs EL8 Distressor lets you radically shape guitars, drums, and vocals with nearly infinite gain reduction variations. The Empirical Labs EL8 Distressor is revered in studios the world over as the modern, [...] The post Empirical Labs EL8 Distres",
-   "ts": 1798648117
-  },
-  {
-   "id": "43413031c23be14a",
-   "title": "Plugin Alliance’s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more",
-   "url": "https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/",
-   "source": "Bedroom Producers Blog",
-   "summary": "A $25 Plugin Alliance voucher brings the price of Unfiltered Audio’s Battalion drum machine or Three-Body Technology’s Kirchhoff-EQ down to $24.99 before tax, according to BPB readers. Thanks to Christian H for sharing the tip in our Deals & Freebies thread! To get the voucher, fill out the five-minute survey linked below. Plugin Alliance asks [...] View post: Plugin Alliance’s five-minute survey ",
-   "ts": 1798652741
-  },
-  {
-   "id": "21d7a68369b4702e",
-   "title": "Evolve Dark Matter by Excite Audio on sale for $39 USD",
-   "url": "https://rekkerd.org/excite-audio-evolve-dark-matter-virtual-instrument-on-sale/",
-   "source": "Rekkerd",
-   "summary": "Plugin Boutique has launched an exclusive “Plugin of the Week” promotion on Excite Audio’s sample-based synthesizer that is built around the heavy and obscure qualities of dark matter. Delivering a core of dense, gravitational sound sources and synthesis, Evolve Dark Matter is offered at a 33% discount for the next few days. From sub-rumbling drones, [...] The post Evolve Dark Matter by Excite Aud",
-   "ts": 1798662011
-  }
- ],
- "last_digest": "2026-12-30",
+ "deals": [],
+ "last_digest": "2026-12-31",
  "sources": [
   "Bedroom Producers Blog",
   "CDM",
@@ -968,37 +942,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "2b63b9bcd580d692": {
-   "id": "2b63b9bcd580d692",
-   "title": "Six Channel Chorus Effect",
-   "url": "https://www.matrixsynth.com/2026/12/six-channel-chorus-effect.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by George B. \"Using a circuit board from a early 90's Lowrey Organ (MX-2) I repurposed the board as a stand alone chorus effect processor. (Analog) 6-channels of BBD delay lines with NE571 Companders. It even has a gate circuit on the output side. Each of the 6 LFO's can be speed adjusted independently. Each channel can be turned on or off. It's possible to send direct signals to",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uFBPj-5Y7jqUmJ8Dv86pKfqmHPv-W1axPvQxqEDVw-tfsBxc6RGqdM0fx7PuNf7kcfQBl5Dzgbevtmyc3iNtz90tDToY1JzjKikIb8Krk2rcAr=w1200-h630-n-k-no-nu",
-   "ts": 1798424088,
-   "reason": "самоделка в одном экземпляре",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "lowrey mx-2 six channel chorus",
-    "title": "Six Channel Chorus Effect: самодельный хорус на плате Lowrey MX-2",
-    "summary": "Самодельный аналоговый шестиканальный хорус, собранный на плате из органа Lowrey MX-2 начала 90-х. В нём шесть линий задержки на BBD с компандерами NE571, у каждого канала свой LFO с регулируемой скоростью и возможность включать или выключать канал. На выходе есть гейт.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "хорус",
-     "самоделка",
-     "аналог",
-     "эффекты",
-     "bbd"
-    ],
-    "reason": "самоделка в одном экземпляре"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798442553.8144577
-  },
   "307a473f56c9cdda": {
    "id": "307a473f56c9cdda",
    "title": "FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)",
@@ -3280,6 +3223,70 @@
    "reported": true,
    "approved": false,
    "at": 1798684875.6055958
+  },
+  "6b97c411c108d27d": {
+   "id": "6b97c411c108d27d",
+   "title": "PhotonDSP releases 3D GammaDelay & 3D WideEngine fully interactive 3D virtual audio devices",
+   "url": "https://rekkerd.org/photondsp-releases-3d-gammadelay-3d-wideengine-fully-interactive-3d-virtual-audio-devices/",
+   "source": "Rekkerd",
+   "summary": "PhotonDSP has announced the release of two VST3 plugins for engineers and musicians. 3D GammaDelay combines tape echo with spectral unmasking to keep the source clear as repeats build, while 3D WideEngine gives each of five frequency bands its own pan, Haas delay and detune controls. Its Advanced Spatial section uses psychoacoustic effects to shape [...] The post PhotonDSP releases 3D GammaDelay & 3D WideEngine fully interactive 3D virtual audio devices appeared first on Rekkerd.org .",
+   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/3D-GammaDelay.jpg",
+   "ts": 1798696124,
+   "reason": "неизвестный производитель",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "photondsp 3d gammadelay",
+    "title": "PhotonDSP выпустила VST3-плагины 3D GammaDelay и 3D WideEngine",
+    "summary": "3D GammaDelay — дилей с ленточной эмуляцией из 20 процессов (wow and flutter, азимут головки, перекрёстные помехи, выпадения, магнитное насыщение) и спектральным подавлением повторов, которые маскируют основной сигнал. 3D WideEngine делит сигнал на пять полос и даёт каждой свои Pan, Haas, Detune и Advanced Spatial. Оба плагина работают в Windows 10 и 11 как VST3, стоят $49 каждый, доступна пробная версия на 14 дней.",
+    "price": "$49 USD за каждый плагин, бесплатная пробная версия 14 дней",
+    "importance": 2,
+    "brand": "photondsp",
+    "reason": "неизвестный производитель",
+    "hashtags": [
+     "vst",
+     "дилей",
+     "стерео",
+     "эффекты",
+     "плагин"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798701761.4336205
+  },
+  "1ebe5c7db1a88d2a": {
+   "id": "1ebe5c7db1a88d2a",
+   "title": "AMXOS brings Ghostprint and Grave Static to Akai MPC + AMX Nimbus and Stereo Utility released",
+   "url": "https://rekkerd.org/amxos-brings-ghostprint-and-grave-static-to-akai-mpc-amx-nimbus-and-stereo-utility-released/",
+   "source": "Rekkerd",
+   "summary": "AMXOS has released two stereo effects for standalone Akai MPC hardware and MPC 3 Desktop. Joining them on Windows and macOS are a new four-band upward expander and a free stereo imaging and monitoring plugin. AMX Ghostprint for MPC ($30 USD) lets you capture the tone of one sound, save it as a Spirit and [...] The post AMXOS brings Ghostprint and Grave Static to Akai MPC + AMX Nimbus and Stereo Utility released appeared first on Rekkerd.org .",
+   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/AMX-Ghostprint-FX-for-MPC.jpg",
+   "ts": 1798698151,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "amxos ghostprint",
+    "title": "AMXOS Ghostprint и Grave Static для Akai MPC, Nimbus и Stereo Utility",
+    "summary": "AMXOS выпустила два стереоэффекта для автономных Akai MPC и MPC 3 Desktop, а также плагины для Windows и macOS: четырёхполосный апвард-экспандер AMX Nimbus и бесплатный инструмент для стерео-сведения AMX Stereo Utility. Ghostprint переносит спектральный характер одного звука на другой через сохранённый Spirit, а Grave Static создаёт гранулярные, реверсивные и затухающие повторы из входящего аудио. Nimbus поднимает детали, которые теряются в миксе, а Stereo Utility позволяет сузить бас, разделив сигнал на три полосы с отдельным контролем ширины и корреляции.",
+    "price": "AMX Ghostprint for MPC — $30, AMX Grave Static for MPC — $20, AMX Nimbus — $30, AMX Stereo Utility — бесплатно",
+    "importance": 3,
+    "brand": "amxos",
+    "reason": "",
+    "hashtags": [
+     "мпс",
+     "плагин",
+     "бесплатно",
+     "vst",
+     "эффекты"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798701771.320751
   }
  },
  "stats": {
@@ -3309,36 +3316,36 @@
    "posts": 7
   },
   "2026-12-31": {
-   "usd": 0.004117,
-   "calls": 6,
+   "usd": 0.009584,
+   "calls": 13,
    "posts": 0
   }
  },
- "last_stats": "2026-12-30",
+ "last_stats": "2026-12-31",
  "feed_cache": {
   "Synthtopia": {
    "etag": "W/\"ac944d946a42f99b6ce4c2a33047c005\"",
    "lm": "Thu, 31 Dec 2026 00:28:32 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"3bd61473215b2fac01d2512e887e26b44877ef762fcc2a191e1baa68344ef493\"",
-   "lm": "Wed, 30 Dec 2026 23:57:00 GMT"
+   "etag": "W/\"4b67055c7d313fb99fe03457aec1b1b5f3f2f8fb9b44c9ec87283cc100acf2c6\"",
+   "lm": "Thu, 31 Dec 2026 04:45:00 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"e6bb9c36f35e124f8f0e34c357cf9fce\"",
-   "lm": "Wed, 30 Dec 2026 19:00:02 GMT"
+   "etag": "W/\"99f6e526a0bb97eeb9db884574e66e6c\"",
+   "lm": "Thu, 31 Dec 2026 07:00:02 GMT"
   },
   "CDM": {
-   "etag": "\"0dc076e8363c207e7a50b92df01fc398\"",
-   "lm": "Tue, 29 Dec 2026 23:12:03 GMT"
+   "etag": "\"411d6345e6dd52ded2a5f75d719b0081\"",
+   "lm": "Thu, 31 Dec 2026 03:29:54 GMT"
   },
   "MusicRadar": {
    "etag": "",
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798680722-0\"",
-   "lm": "Thu, 31 Dec 2026 01:32:02 GMT"
+   "etag": "\"1798691523-0\"",
+   "lm": "Thu, 31 Dec 2026 04:32:03 GMT"
   },
   "Production Expert": {
    "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
@@ -3357,8 +3364,8 @@
    "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"ccc43bde35dd398cd851340e60a1b41d\"",
-   "lm": "Wed, 30 Dec 2026 20:20:11 GMT"
+   "etag": "\"3a91803cee03abd7d9fea2158cf6fb8b\"",
+   "lm": "Thu, 31 Dec 2026 06:22:31 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"08da80e473a0a9b2f7ae77cd00b3e756\"",
