@@ -716,7 +716,24 @@
   "3fbe8ee579105901": 1798730247.401807,
   "e9f207da9d267f61": 1798730247.401807,
   "0860747a0c114c80": 1798734128.9404016,
-  "ef196f9a13e62f9c": 1798734128.9404016
+  "ef196f9a13e62f9c": 1798734128.9404016,
+  "1b1802bd8063eb46": 1798744927.4756577,
+  "e0da093639c43aae": 1798744927.4756577,
+  "c44844f873ce267f": 1798744927.4756577,
+  "a5b4fb0c60915769": 1798744927.4756577,
+  "8ac06706a78e7181": 1798744927.4756577,
+  "c2417084f5da72e2": 1798744927.4756577,
+  "e49b474b5b7c4ddc": 1798744927.4756577,
+  "4a2f855d3606f086": 1798744927.4756577,
+  "d157825d35bbd9c7": 1798744927.4756577,
+  "1b49ee261ebb93bd": 1798744927.4756577,
+  "f67fbe885caee32c": 1798744927.4756577,
+  "bb6a927984daa790": 1798744927.4756577,
+  "a66c4cdbaf0788f7": 1798744927.4756577,
+  "365244966ea05059": 1798744927.4756577,
+  "3af41033fe7e636c": 1798744927.4756577,
+  "e7d342cd76aeb9be": 1798744927.4756577,
+  "ddcf16f2da9cc3e5": 1798744927.4756577
  },
  "recent": [
   {
@@ -1012,158 +1029,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "2d3f1e48a8e83b40": {
-   "id": "2d3f1e48a8e83b40",
-   "title": "FX Rig Solo: Bardscape",
-   "url": "https://www.matrixsynth.com/2026/12/fx-rig-solo-bardscape.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Infin-D \"I designed this small rig as an effects processor for my stand-alone and semi-modular gear. Then I decided to switch the firmware on the Bastl Citadel module from the FX Wizard to the Wave Bard, an eccentric sample player with integrated effects and an LFO (thanks Bastl Instruments for letting us do that!). So with a sound source, this rig can now be a stand-alone system,",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vcDGpSvPNxp1ssT1mW2N4oZ2AgAlxqcAW0lJ9aSdbRtjNbw6TPJCxzDNUDrjQRc_ZQRjZnBwulUni7TgjKzkrAFY_o9y9eVhwP5MfjdtE0mJRgDA=w1200-h630-n-k-no-nu",
-   "ts": 1798477038,
-   "reason": "самоделка в одном экземпляре",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "bastl citadel",
-    "title": "FX Rig Solo: Bardscape — стойка эффектов на Bastl Citadel с прошивкой Wave Bard",
-    "summary": "Личная стойка-процессор эффектов Infin-D на базе модуля Bastl Citadel, в котором прошивку FX Wizard заменили на Wave Bard, семплер-плеер со встроенными эффектами и LFO. С источником звука такая система может работать автономно.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "eurorack",
-     "процессор",
-     "самоделка",
-     "bastl",
-     "семплер"
-    ],
-    "reason": "самоделка в одном экземпляре"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798480010.2194214
-  },
-  "c942666a4ad06078": {
-   "id": "c942666a4ad06078",
-   "title": "Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds",
-   "url": "https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/",
-   "source": "Bedroom Producers Blog",
-   "summary": "With Numa Player 3, Studiologic has given its free virtual instrument a new sound engine, bigger knobs, and a new browser for your sound libraries. If you’re upgrading from Numa Player 2, you might wonder where all the free sounds went. It was a bit of a mystery for me, too, but the answer is [...] View post: Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds",
-   "image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/Studiologic-Numa-Player-3.jpg",
-   "ts": 1798476530,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "update",
-    "category": "software",
-    "product_key": "studiologic numa player 3",
-    "title": "Numa Player 3 от Studiologic: новый движок и 47 бесплатных звуков",
-    "summary": "Studiologic выпустила Numa Player 3, обновлённую версию своего бесплатного виртуального инструмента. Главные изменения: новый звуковой движок, увеличенные ручки и новый браузер для звуковых библиотек. Также в обновлении доступно 47 бесплатных звуков.",
-    "price": "бесплатно",
-    "importance": 3,
-    "hashtags": [
-     "vst",
-     "бесплатно",
-     "семплы",
-     "studiologic"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798480030.7345626
-  },
-  "894151c5e3dad2d8": {
-   "id": "894151c5e3dad2d8",
-   "title": "Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",
-   "url": "https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/",
-   "source": "Bedroom Producers Blog",
-   "summary": "Morphoice’s Polymorph has that raw sound I’d expect from a Polivoks, and I think it’s well worth downloading if you’re looking for something a bit different from standard virtual analog synths. You can get this emulation of the Soviet analog synth for free through December 31. Thanks to BPB reader Nipun for sharing the offer [...] View post: Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",
-   "image": "https://bedroomproducersblog.com/wp-content/uploads/2026/12/Morphoice-Polymorph.jpg",
-   "ts": 1798478290,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "morphoice polymorph",
-    "title": "Morphoice Polymorph: эмуляция советского синтезатора Polivoks бесплатно до 31 декабря",
-    "summary": "Morphoice Polymorph — эмуляция советского аналогового синтезатора Polivoks. По описанию, плагин передаёт характерное грубое звучание оригинала и подойдёт тем, кто ищет альтернативу стандартным виртуальным аналоговым синтезаторам. Предложение действует бесплатно до 31 декабря.",
-    "price": "бесплатно до 31 декабря",
-    "importance": 3,
-    "hashtags": [
-     "vst",
-     "бесплатно",
-     "синтезатор",
-     "polivoks",
-     "эмуляция"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798480030.734596
-  },
-  "eb84b49802a98305": {
-   "id": "eb84b49802a98305",
-   "title": "New Art Prints For Your Electronic Music Studio",
-   "url": "https://www.synthtopia.com/content/2026/12/28/new-art-prints-for-your-electronic-music-studio/",
-   "source": "Synthtopia",
-   "summary": "Dorothy shares three detailed prints for electronic music studios: a history of electronic music, an illustrated map of acid house and rave culture, and a Moog Claravox theremin collaboration.… Read More New Art Prints For Your Electronic Music Studio",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/dorothy-electric-love-blueprint.jpg",
-   "ts": 1798482254,
-   "reason": "арт-постеры, не музыкальное оборудование",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "studio",
-    "product_key": "dorothy electric love blueprint",
-    "title": "Electric Love Blueprint: постер-история электронной музыки от Dorothy",
-    "summary": "Dorothy выпустила третье издание постера Electric Love Blueprint, где история электронной музыки нанесена на схему терменвокса. На плакате более 375 деятелей, от musique concrète и Krautrock до French Touch и early dubstep. Формат 60 x 80 см, шелкография, цена £40.",
-    "price": "£40",
-    "importance": 1,
-    "hashtags": [
-     "постер",
-     "история",
-     "терменвокс",
-     "арт",
-     "электронная музыка"
-    ],
-    "reason": "арт-постеры, не музыкальное оборудование"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798485757.759107
-  },
-  "171cbf5d651abf32": {
-   "id": "171cbf5d651abf32",
-   "title": "ARP 3620 Keyboard Controller - Original - Serviced",
-   "url": "https://www.matrixsynth.com/2026/12/arp-3620-keyboard-controller-original_0890021905.html",
-   "source": "MATRIXSYNTH",
-   "summary": "via this eBay listing Additional Analog U.S. Listings \"This one is in good cosmetic condition and working great. I found this along with a number of 3604s that I've had for at least 20 years. This is for the Arp 3620 Keyboard and not the synth. It does not include the lid. It will be properly packaged when sold and will arrive in the condition as stated. Proof of the actual shipping cost",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgEEuhbGICleDegxmiTld6bOyIaMbiUvGo18ET3t1bn5g4IWmF8EjyPUMWg0IkPq1S3dnH00Bk7uwYuW-saHXmGdFpYdVGicPFjPbvDHiGLaOjX-zP9DYHVwxbrhoH6DtF4cvVkXQui9FG0QxHLtkKk1JQiV4S_O6rsnxlDhmMXltjgSXnKCnH/w1200-h630-p-k-no-nu/1.jpg",
-   "ts": 1798484843,
-   "reason": "объявление о продаже б/у",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "arp 3620",
-    "title": "ARP 3620 Keyboard Controller — б/у, после сервиса",
-    "summary": "Объявление о продаже б/у клавиатуры ARP 3620 отдельно от синтезатора, без крышки. Устройство в хорошем внешнем состоянии и работает, прошло сервис. Продавец указывает, что это лот на eBay.",
-    "price": "",
-    "hashtags": [
-     "arp",
-     "синтезатор",
-     "клавиатура",
-     "б/у"
-    ],
-    "reason": "объявление о продаже б/у"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798485774.0279675
-  },
   "935adcdfa4613a74": {
    "id": "935adcdfa4613a74",
    "title": "Hens Hensen Intros SyncTune, An ARA Plug-In For Vocal Tuning, Timing And Comping",
@@ -3273,6 +3138,165 @@
    "reported": true,
    "approved": false,
    "at": 1798723384.8920639
+  },
+  "1b49ee261ebb93bd": {
+   "id": "1b49ee261ebb93bd",
+   "title": "Aphex Twin Authorized Biography Set For 2027 Release",
+   "url": "https://www.synthtopia.com/content/2026/12/31/aphex-twin-authorized-biography-2027-release/",
+   "source": "Synthtopia",
+   "summary": "John Doran’s first authorized Aphex Twin biography, Selected Ambient Words, will explore Richard D. James’s life, music and Cornish roots, with UK and US editions due in September 2027.… Read More Aphex Twin Authorized Biography Set For 2027 Release",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/aphex-twin-biography.jpg",
+   "ts": 1798737727,
+   "reason": "книга, не инструмент или эффект",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "aphex twin biography",
+    "brand": "white rabbit books",
+    "title": "Aphex Twin: авторская биография Джона Доррана выйдет в 2027 году",
+    "summary": "Журналист Джон Доран написал первую авторизованную биографию Aphex Twin с одобрения Ричарда Д. Джеймса и лейбла Warp Records. Книга под названием «Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words» выйдет в сентябре 2027 года; издатель в Великобритании — White Rabbit Books, в США — Astra House, объём американского издания 352 страницы. Книга рассказывает о жизни и музыке Джеймса через культурную историю Корнуолла и влияние детройтского техно и чикагского хауса.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "книга",
+     "биография",
+     "aphextwin",
+     "электроника",
+     "история"
+    ],
+    "reason": "книга, не инструмент или эффект"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798744949.558124
+  },
+  "bb6a927984daa790": {
+   "id": "bb6a927984daa790",
+   "title": "Yam25 release version",
+   "url": "https://www.matrixsynth.com/2026/12/yam25-release-version.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by LMZ \"добавились регулировки питча для двух голосов, арпеджио, легато. Кнопка ручного переключения шагов увеличенного диаметра ахахах #lmzvuk #yam25 #synth\" Googlish: \"Pitch controls for two voices, arpeggio, and legato have been added. And the button for manually switching steps—it’s got an enlarged diameter, hahaha! #lmzvuk #yam25 #synth\" Follow-up to this post.",
+   "image": "https://img.youtube.com/vi/oE4XleChprA/default.jpg",
+   "ts": 1798740243,
+   "reason": "самоделка без данных о продаже",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "hardware",
+    "product_key": "lmz yam25",
+    "title": "Yam25: релизная версия с регулировкой питча, арпеджио и легато",
+    "summary": "Обновлённая версия синтезатора Yam25 от LMZ. По видео в ней добавлены регулировки питча для двух голосов, арпеджио и легато. Также появилась кнопка ручного переключения шагов увеличенного диаметра.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "yam25",
+     "lmz",
+     "midi"
+    ],
+    "brand": "lmz",
+    "reason": "самоделка без данных о продаже"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798744959.3702834
+  },
+  "365244966ea05059": {
+   "id": "365244966ea05059",
+   "title": "Velluto Synth - Free analog synth, drum machine and sequencer app",
+   "url": "https://www.matrixsynth.com/2026/12/velluto-synth-free-analog-synth-drum.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by e y l v y https://apps.apple.com/us/app/velluto... \"Velluto is a synthesizer for iPhone and iPad with real looking knobs, wooden cheeks and a warm sound. Three oscillators, a sequencer, a drum machine and a song mode work together on one panel. It also runs as an AUv3 instrument inside your music app.SYNTHESIZER• Three oscillators with triangle, saw, square and pulse waves•",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_ssEFdVKMNzMn_RNGIKbizdyF-mmHdDOA1udfU3bXneeM9kOp5Nxz5n-89ocHZ5a4GtXvHoTxD_iWASrJwDecQfMIaqOM-aaPsaqwGKqlFM266RJg=w1200-h630-n-k-no-nu",
+   "ts": 1798741279,
+   "reason": "неизвестный разработчик, дебютное приложение",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "velluto synth",
+    "title": "Velluto — бесплатный аналоговый синт, драм-машина и секвенсор для iPhone и iPad",
+    "summary": "Velluto — синтезатор для iPhone и iPad с имитацией ручек и деревянных боковин. На одной панели работают три осциллятора (треугольная, пилообразная, прямоугольная и импульсная волны), секвенсор, драм-машина и режим песни. Приложение также работает как AUv3-инструмент внутри музыкальных приложений.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "драммашина",
+     "секвенсор",
+     "ios",
+     "бесплатно"
+    ],
+    "brand": "velluto",
+    "reason": "неизвестный разработчик, дебютное приложение"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798744970.8321218
+  },
+  "ddcf16f2da9cc3e5": {
+   "id": "ddcf16f2da9cc3e5",
+   "title": "He Used AI to Upgrade My 40-Year-Old Kawai K3",
+   "url": "https://www.matrixsynth.com/2026/12/he-used-ai-to-upgrade-my-40-year-old.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Izhar Ashdot Sound & Vision Note: the video starts with a camera. The K3 comes in at :39. You can find timestamps below. \"When I produced Ofra Haza’s 'Im Nin’alu,' this Kawai K3 played the bass line. Forty years later, I wanted to do something the original synth couldn’t do — sweep the filter in real time from a MIDI controller. With Claude’s help, I reverse-engineered the",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_saSM6CLJQCO2VcZ_Txa2qzLRHV08AKS-p-k6vguV9itnw4dYNWoqTwKo7-KbDwdBRNmzfhvdmjawRriZgE9shcgxYFP9BOikqzbUpfMuwbD9_X0g=w1200-h630-n-k-no-nu",
+   "ts": 1798744667,
+   "reason": "самоделка в одном экземпляре",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "kawai k3",
+    "brand": "kawai",
+    "title": "Kawai K3 с ИИ-доработкой: управление фильтром по MIDI в реальном времени",
+    "summary": "Автор видео Izhar Ashdot модернизировал 40-летний синтезатор Kawai K3, который играл басовую линию в записи Ofra Haza «Im Nin'alu». С помощью Claude он реверс-инжинирил схему и добавил плавное изменение фильтра в реальном времени с MIDI-контроллера. Это разовая модификация одного инструмента, а не серийный продукт.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "kawai",
+     "модификация",
+     "midi",
+     "синтезатор",
+     "ии"
+    ],
+    "reason": "самоделка в одном экземпляре"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798744983.9435287
+  },
+  "d157825d35bbd9c7": {
+   "id": "d157825d35bbd9c7",
+   "title": "Peter Semiletov updates Drumlabooh (Free Open Source VST3/LV2) to v15.0 for Windows and Linux",
+   "url": "https://www.kvraudio.com/news/peter-semiletov-updates-drumlabooh-free-open-source-vst3-lv2-to-v15-0-for-windows-and-linux-70930?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70930",
+   "source": "KVR Audio (free)",
+   "summary": "Peter Semiletov has updated Drumlabooh to version 15.0. Main changes : Added a Tabla drumkit mapped for two-handed playing. Replaced the \"Ignore MIDI velocity\" toggle with a continuous \"Vel Sens\" slider (far right = old default, far left = ignore velocity). Simplified loading folders of one-shots as drumkits: you can now drag and drop a drumkit folder (containing one-shots or a drumkit in a supported format) directly onto the plugin window. Rewrote the stereo version's mixer engine architecture to match the multichannel version, updated internal DSP, and improved handling of invalid drumkits. ",
+   "image": "https://static.kvraudio.com/i/b/v15.jpg",
+   "ts": 1798726225,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "update",
+    "category": "software",
+    "product_key": "semiletov drumlabooh",
+    "title": "Drumlabooh 15.0: бесплатный ударный сэмплер VST3/LV2 получил обновление",
+    "summary": "Peter Semiletov выпустил версию 15.0 бесплатного open source драм-сэмплера Drumlabooh для Windows и Linux. В обновлении появился набор табла с раскладкой для игры двумя руками, а ползунок Vel Sens заменил переключатель игнорирования velocity. Теперь папку с one-shot или драм-китом можно перетащить прямо в окно плагина, добавлены опции сканирования китов Hydrogen и SFZ, а также новый GUI-инсталлятор для Linux.",
+    "price": "бесплатно",
+    "importance": 3,
+    "brand": "semiletov",
+    "hashtags": [
+     "драмсэмплер",
+     "бесплатно",
+     "vst",
+     "lv2",
+     "опенсорс"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798744983.9436743
   }
  },
  "stats": {
@@ -3302,24 +3326,24 @@
    "posts": 7
   },
   "2026-12-31": {
-   "usd": 0.021923,
-   "calls": 27,
+   "usd": 0.028931,
+   "calls": 37,
    "posts": 3
   }
  },
  "last_stats": "2026-12-31",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"89efdba50717b0b84c30887c14a8e705\"",
-   "lm": "Thu, 31 Dec 2026 13:42:01 GMT"
+   "etag": "W/\"0eec351b96b2e29827574228a8231251\"",
+   "lm": "Thu, 31 Dec 2026 17:22:07 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"3de085adee55ff1e25b83d1b839c8e9164c1917465e0ee27ec74d3a63ce72a8e\"",
-   "lm": "Thu, 31 Dec 2026 16:03:47 GMT"
+   "etag": "W/\"e0bfed08d1899db3a610cbe0e4e8ce2afaa0dbcd82a4d19182a6e78e8ff16e72\"",
+   "lm": "Thu, 31 Dec 2026 19:17:47 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"56ddd3078dede4ed4c589f950267bd37\"",
-   "lm": "Thu, 31 Dec 2026 09:28:41 GMT"
+   "etag": "W/\"f20f3b94cbeaa2adfc3035d908211a86\"",
+   "lm": "Thu, 31 Dec 2026 17:00:02 GMT"
   },
   "CDM": {
    "etag": "\"411d6345e6dd52ded2a5f75d719b0081\"",
@@ -3330,24 +3354,24 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798723942-0\"",
-   "lm": "Thu, 31 Dec 2026 13:32:22 GMT"
+   "etag": "\"1798734746-0\"",
+   "lm": "Thu, 31 Dec 2026 16:32:26 GMT"
   },
   "Production Expert": {
    "etag": "W/\"78381be67e1a1115e53aa4cd31010bbe\"",
    "lm": ""
   },
   "Mix": {
-   "etag": "\"3207d8e79ef76d025b9964a95cdc88e2\"",
-   "lm": "Wed, 30 Dec 2026 18:35:16 GMT"
+   "etag": "\"4d66a3f9acdf82f95ae316f576eed923\"",
+   "lm": "Thu, 31 Dec 2026 17:48:14 GMT"
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 16:00:02 GMT"
+   "lm": "Thu, 31 Dec 2026 16:41:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 16:00:02 GMT"
+   "lm": "Thu, 31 Dec 2026 16:41:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"5856a28a3ee0453909883285c047b5fc\"",
