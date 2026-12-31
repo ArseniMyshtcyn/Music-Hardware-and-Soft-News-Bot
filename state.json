@@ -712,7 +712,9 @@
   "8a5afa0b7d3c40c8": 1798723343.275691,
   "556f93f41de2fd5d": 1798723343.275691,
   "4f6d24d9d3a9afd4": 1798723343.275691,
-  "b4c9852e72754e15": 1798723343.275691
+  "b4c9852e72754e15": 1798723343.275691,
+  "3fbe8ee579105901": 1798730247.401807,
+  "e9f207da9d267f61": 1798730247.401807
  },
  "recent": [
   {
@@ -1008,191 +1010,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "34d2cd53157a9a6b": {
-   "id": "34d2cd53157a9a6b",
-   "title": "Nereus Audio updates Nereid guitar synth plugin to v1.3",
-   "url": "https://rekkerd.org/nereus-audio-updates-nereid-guitar-synth-plugin-to-v1-3/",
-   "source": "Rekkerd",
-   "summary": "Nereus Audio has released an update to its guitar synth plugin for Windows and macOS (VST3/AU and standalone). Version 1.3 of Nereid comes with a completely new look in light and dark, and tracking that hears more of your hammer-ons, pull-offs, slides and soft notes. Palm mutes and low notes start sooner, with fewer stray [...] The post Nereus Audio updates Nereid guitar synth plugin to v1.3 appeared first on Rekkerd.org .",
-   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Nereid-1.3-update.jpg",
-   "ts": 1798454888,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "update",
-    "category": "software",
-    "product_key": "nereus audio nereid",
-    "title": "Nereus Audio Nereid 1.3: гитарный синт с новым трекингом и эффектами",
-    "summary": "Nereus Audio выпустила версию 1.3 плагина Nereid для Windows и macOS (VST3/AU и standalone). Плагин превращает игру на гитаре в синтезаторные партии, включая аккорды. В обновлении новый интерфейс в светлой и тёмной теме, улучшенный трекинг хаммеров, пулл-оффов, слайдов и тихих нот, 23 спектральных тембра и три новых эффекта: PHASER, CRUSH и GRAVITY, которые работают с обертонами. Обновление бесплатно для существующих пользователей.",
-    "price": "Для новых покупателей 27 USD до 31 декабря 2026 года (обычная цена 39 USD). Доступна 7-дневная демоверсия.",
-    "importance": 3,
-    "hashtags": [
-     "плагин",
-     "гитарный синт",
-     "vst",
-     "синтезатор"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798464192.203535
-  },
-  "5bec5b24ef39e0c0": {
-   "id": "5bec5b24ef39e0c0",
-   "title": "FREE: Pianina Simplistic electric piano for DevOcean Player",
-   "url": "https://rekkerd.org/free-pianina-simplistic-electric-piano-for-devocean-player/",
-   "source": "Rekkerd",
-   "summary": "Ocean Swift has announced the release of a free electric piano for its DevOcean Player (also free). Pianina Simplistic is modeled from the hammer up, tine or reed, pickup and damper, with no samples, and it plays by touch: soft notes stay round and warm, hard notes bark and bite. Everything sits on one page, [...] The post FREE: Pianina Simplistic electric piano for DevOcean Player appeared first on Rekkerd.org .",
-   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Ocean-Swift-Pianina-Simplistic.jpg",
-   "ts": 1798455777,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "ocean swift pianina simplistic",
-    "title": "FREE: Pianina Simplistic, модельное электропиано для DevOcean Player",
-    "summary": "Ocean Swift выпустила бесплатное электропиано Pianina Simplistic для бесплатного плеера DevOcean Player. Инструмент смоделирован от молоточка до tine или reed, звукоснимателя и демпфера, без сэмплов, и реагирует на силу нажатия: мягкие ноты звучат округло, жёсткие становятся резкими. На одной панели три тембра (tine, bell, bass), педаль сустейна и хорус с широкой настройкой Dimension, а 27 пресетов охватывают от классических tine и reed до keys и bells. Это бесплатная версия Pianina Eclectric с металлическими и кольцевыми тонами, эффектами сцены и большим банком звуков.",
-    "price": "Бесплатно. Полная версия Pianina Eclectric продаётся за €21 (обычная цена €35) в течение ограниченного времени",
-    "importance": 3,
-    "hashtags": [
-     "электропиано",
-     "vst",
-     "бесплатно",
-     "плагин",
-     "au"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798464192.203581
-  },
-  "e3e9cca41359e33b": {
-   "id": "e3e9cca41359e33b",
-   "title": "YOU LOVE HER updates plugins + Plugin Bundle Giveaway",
-   "url": "https://rekkerd.org/you-love-her-updates-plugins-plugin-bundle-giveaway/",
-   "source": "Rekkerd",
-   "summary": "YOU LOVE HER has announced an update to its plugins for Windows and macOS (VST3/AU). The free FreeBasser synthesizer instrument now includes 42 real bass sounds sampled from the YOU LOVE HER songs, EQ’d for club speakers. The update also includes bug fixes across all 4 plugins, for a more stable, better-sounding engine. Additional changes [...] The post YOU LOVE HER updates plugins + Plugin Bundle Giveaway appeared first on Rekkerd.org .",
-   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/You-Love-Her-FreeBasser.jpg",
-   "ts": 1798458680,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "reason": "",
-    "kind": "update",
-    "category": "software",
-    "product_key": "you love her freebasser",
-    "title": "YOU LOVE HER обновила плагины FreeBasser, VOX 3000, Smart EQ и All Rise",
-    "summary": "YOU LOVE HER выпустила обновление четырёх VST3/AU-плагинов для Windows и macOS. Бесплатный синтезатор FreeBasser получил 42 басовых звука, семплированных из треков YOU LOVE HER и скорректированных под клубные системы. В обновлении исправлены ошибки во всех плагинах, добавлены новый аппаратный интерфейс и колёса pitch и mod в FreeBasser, Smart EQ и Analyse Vocal в VOX 3000, а также риззеры в All Rise, которые строятся в тональности трека.",
-    "price": "FreeBasser бесплатен до 15 января 2027 года, все плагины получают бесплатные обновления",
-    "importance": 3,
-    "hashtags": [
-     "vst",
-     "бесплатно",
-     "синтезатор",
-     "обновление",
-     "басовыесэмплы"
-    ]
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798464192.2036312
-  },
-  "5c79cd7e901a4941": {
-   "id": "5c79cd7e901a4941",
-   "title": "Melatonin updates Sine Machine synthesizer to v28 (incl. themes & iPad edition)",
-   "url": "https://rekkerd.org/melatonin-updates-sine-machine-synthesizer-to-v28-incl-themes-ipad-edition/",
-   "source": "Rekkerd",
-   "summary": "Melatonin has announced a recent update to its “purist” additive synthesizer instrument for Windows, macOS and Linux. Version 28 of Sine Machine comes with many new features as well as a release on iPad. All Sine Machine does is emit sine waves! That means that every single “effect” and filter is done within the additive [...] The post Melatonin updates Sine Machine synthesizer to v28 (incl. themes & iPad edition) appeared first on Rekkerd.org .",
-   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Melatonin-Sine-Machine-v28.jpg",
-   "ts": 1798460695,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "update",
-    "category": "software",
-    "product_key": "melatonin sine machine",
-    "title": "Melatonin Sine Machine v28: новые пресеты, Trem Sweep и версия для iPad",
-    "summary": "Melatonin выпустила версию 28 аддитивного синтезатора Sine Machine для Windows, macOS и Linux. Обновление добавляет 86 пресетов, режим Trem Sweep, редактор Pitch Ratio для микрохроматики и перкуссии, синхронизацию огибающих с темпом с режимом STEP и обновлённый браузер пресетов. Одновременно вышла версия для iPad с поддержкой AUv3 и хранением пресетов в iCloud Drive.",
-    "price": "Обновление бесплатное для существующих владельцев. Новым пользователям Sine Machine стоит от $60 USD, по коду REKKERD скидка 10%. iPad-версия продаётся за $5.99 до 15 января 2027 года.",
-    "importance": 3,
-    "hashtags": [
-     "синтезатор",
-     "vst",
-     "аддитивныйсинтез",
-     "ipad",
-     "обновление"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798464192.203657
-  },
-  "e677049aefe752f0": {
-   "id": "e677049aefe752f0",
-   "title": "FREE: Bloom Ensemble Strings Lite by Excite Audio (limited time)",
-   "url": "https://rekkerd.org/free-bloom-ensemble-strings-lite-by-excite-audio-limited-time/",
-   "source": "Rekkerd",
-   "summary": "Plugin Boutique has launched a limited time promotion on Excite Audio’s Bloom Ensemble Strings Lite, offering the virtual instrument for free through the end of the year. Experience the cinematic depth and emotional detail of orchestral strings with Bloom Ensemble Strings Lite, the first ensemble instrument in the Bloom series built specifically for classical and [...] The post FREE: Bloom Ensemble Strings Lite by Excite Audio (limited time) appeared first on Rekkerd.org .",
-   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Excite-Audio-Bloom-Ensemble-Strings-Lite-FREE.jpg",
-   "ts": 1798462251,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "excite audio bloom ensemble strings lite",
-    "title": "FREE: Bloom Ensemble Strings Lite от Excite Audio (ограниченная акция)",
-    "summary": "Бесплатная лайт-версия виртуального инструмента Bloom Ensemble Strings Lite, первого ансамблевого инструмента серии Bloom для классических и оркестровых слоёв. Собрана из басов, виолончелей и скрипок и включает ритмичные пиццикато, абстрактные текстуры, камерные слои и полные ансамблевые стеки. Доступна в форматах VST/VST3, AU и AAX, а также как автономное приложение для Windows и macOS.",
-    "price": "бесплатно по промокоду XMAS26 при оформлении заказа на Plugin Boutique до 31 декабря 2026",
-    "importance": 3,
-    "hashtags": [
-     "струнные",
-     "оркестр",
-     "vst",
-     "бесплатно",
-     "плагин"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798464192.2036757
-  },
-  "0ea93f5c8af75c11": {
-   "id": "0ea93f5c8af75c11",
-   "title": "Alonso Sound introduces Revealed Serum 2 Ambient Signal",
-   "url": "https://rekkerd.org/alonso-sound-introduces-revealed-serum-2-ambient-signal/",
-   "source": "Rekkerd",
-   "summary": "Alonso Sound has announced a new Revealed series soundset for the Serum 2 software synthesizer instrument. Ambient Signal features 50 presets and MIDI filled with celestial atmospheres, mysterious frequencies, and immersive soundscapes. Spanning four preset categories, you’ll discover an array of dreamlike arpeggios, pulsating bass, expansive drones, and evolving pads. As the opening chapter in [...] The post Alonso Sound introduces Revealed Serum 2 Ambient Signal appeared first on Rekkerd.org .",
-   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Revealed-Ambient-Signal.jpg",
-   "ts": 1798457083,
-   "reason": "софт, важность 2/5",
-   "a": {
-    "relevant": true,
-    "kind": "release",
-    "category": "software",
-    "product_key": "alonso sound revealed ambient signal serum 2",
-    "title": "Alonso Sound Revealed Ambient Signal: пресеты для Serum 2",
-    "summary": "Alonso Sound выпустила саундсет Ambient Signal из серии Revealed для синтезатора Serum 2. В наборе 50 пресетов с MIDI в четырёх категориях: арпеджио, пульсирующие басы, дроны и эволюционирующие пэды. Это первая часть новой трилогии.",
-    "price": "$20 USD промо-цена до 31 декабря 2026 года; купон HOLIDAY даёт дополнительную скидку 30%",
-    "importance": 2,
-    "hashtags": [
-     "serum",
-     "пресеты",
-     "vst",
-     "эмбиент",
-     "синтезатор"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798464192.2036908
-  },
   "2d3f1e48a8e83b40": {
    "id": "2d3f1e48a8e83b40",
    "title": "FX Rig Solo: Bardscape",
@@ -3483,16 +3300,16 @@
    "posts": 7
   },
   "2026-12-31": {
-   "usd": 0.020178,
-   "calls": 25,
+   "usd": 0.020913,
+   "calls": 26,
    "posts": 3
   }
  },
  "last_stats": "2026-12-31",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"bc78fe00100e8c9025342d2f3c3820be\"",
-   "lm": "Thu, 31 Dec 2026 11:22:23 GMT"
+   "etag": "W/\"89efdba50717b0b84c30887c14a8e705\"",
+   "lm": "Thu, 31 Dec 2026 13:42:01 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"48102459bce2dec7874cad5d59b22ea6b502411ee09baae76f3547ebdf51aaee\"",
@@ -3511,8 +3328,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798713136-0\"",
-   "lm": "Thu, 31 Dec 2026 10:32:16 GMT"
+   "etag": "\"1798723942-0\"",
+   "lm": "Thu, 31 Dec 2026 13:32:22 GMT"
   },
   "Production Expert": {
    "etag": "W/\"78381be67e1a1115e53aa4cd31010bbe\"",
