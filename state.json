@@ -702,7 +702,17 @@
   "598d71e35f7dbff8": 1798712532.5085282,
   "0e060970deeff9f6": 1798712532.5085282,
   "5c1ce9be46754baf": 1798712532.5085282,
-  "2550af5c1f2febce": 1798712532.5085282
+  "2550af5c1f2febce": 1798712532.5085282,
+  "ba56dbbc04bc42b0": 1798723343.275691,
+  "45cdba61e971514b": 1798723343.275691,
+  "97e44b71c9c2be8d": 1798723343.275691,
+  "c4fe0275b8a43dcb": 1798723343.275691,
+  "d36685b65bf912db": 1798723343.275691,
+  "583291e89b44500c": 1798723343.275691,
+  "8a5afa0b7d3c40c8": 1798723343.275691,
+  "556f93f41de2fd5d": 1798723343.275691,
+  "4f6d24d9d3a9afd4": 1798723343.275691,
+  "b4c9852e72754e15": 1798723343.275691
  },
  "recent": [
   {
@@ -934,6 +944,11 @@
    "key": "peavey nashville 400 preamp",
    "title": "peavey nashville 400 preamp legacy preamp series expands",
    "ts": 1798712570.5957427
+  },
+  {
+   "key": "dubspot sm-208",
+   "title": "dubspot sm 208 west coast synth modeled on buchla easel",
+   "ts": 1798723386.3754041
   }
  ],
  "deals": [
@@ -952,6 +967,22 @@
    "source": "Rekkerd",
    "summary": "VST Alarm has launched a limited time promotion on a bundle of two virtual instruments by Brandon Chapa, offering over 80% off for the next few weeks. Brandon has produced for: Paramount Network, Vh1, TvOne, Soulja Boy, Frank Lini and lots of upcoming artists all over the world. The bundle includes: Seance: 107 dark, atmospheric [...] The post Save 82% on Seance & 808 Lab instrument plugins by Bra",
    "ts": 1798706950
+  },
+  {
+   "id": "45cdba61e971514b",
+   "title": "Duovox synthesizer by Monosounds on sale for $39 USD",
+   "url": "https://rekkerd.org/duovox-software-polivoks-synthesizer-by-monosounds/",
+   "source": "Rekkerd",
+   "summary": "Plugin Boutique is offering a limited time discount on Monosounds’ virtual instrument that aims to bring the sounds of the 1982 Polivoks duophonic synthesizer. Rebuilt in code block by block, Duovox comes with the filter that screams. In 1982 a Soviet engineer built a filter out of two op-amp chips run without feedback. At low [...] The post Duovox synthesizer by Monosounds on sale for $39 USD app",
+   "ts": 1798719044
+  },
+  {
+   "id": "97e44b71c9c2be8d",
+   "title": "F.’em powerful FM synthesizer by Tracktion on sale for $39 USD",
+   "url": "https://rekkerd.org/tracktion-f-em-powerful-11-operator-fm-synthesizer-plugin-sale/",
+   "source": "Rekkerd",
+   "summary": "Tracktion has announced a limited time Holiday Deal on its versatile 11-operator FM synthesizer instrument F.’em, offering an 80% discount for the next few days. FM isn’t just a sound. It’s a whole universe. Ever chased that shimmering glow in Brian Eno’s ambient magic? Or felt the punch of Toto’s electric piano, the bite of [...] The post F.’em powerful FM synthesizer by Tracktion on sale for $39",
+   "ts": 1798717595
   }
  ],
  "last_digest": "2026-12-31",
@@ -971,43 +1002,12 @@
   "Synthtopia"
  ],
  "soft_day": {
-  "date": "2026-12-30",
-  "count": 4
+  "date": "2026-12-31",
+  "count": 1
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "d129e6c8c28a95de": {
-   "id": "d129e6c8c28a95de",
-   "title": "Creature from the Black releases Lamiera metal sheet synthesizer",
-   "url": "https://rekkerd.org/creature-from-the-black-releases-lamiera-metal-sheet-synthesizer/",
-   "source": "Rekkerd",
-   "summary": "Creature from the Black has announced a new synthesizer instrument made only of metal sheets. Lamiera simulates gongs, tam tams and plates in real-time, allowing you to strike, scrape, bow or drive them. Lamiera has no oscillators and no samples. Every sound is a sheet of metal simulated in real time, and you play it [...] The post Creature from the Black releases Lamiera metal sheet synthesizer appeared first on Rekkerd.org .",
-   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Lamiera.jpg",
-   "ts": 1798457958,
-   "reason": "неизвестный разработчик",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "creature from the black lamiera",
-    "title": "Creature from the Black Lamiera — синтезатор на основе металлических листов",
-    "summary": "Lamiera — VST3/AU-синтезатор без осцилляторов и сэмплов, который в реальном времени моделирует гонги, тамтамы и металлические пластины. Звук можно получить ударом, скрейпингом, смычком или через драйв, а материал (сталь, бронза, ртуть и др.) можно менять прямо во время звучания. В инструменте 16 педалей эффектов, поддержка MPE и 39 фабричных пресетов. Цена 9 долларов США, доступна для Windows и macOS.",
-    "price": "9 долларов США",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "vst",
-     "перкуссия",
-     "mpe",
-     "плагин"
-    ],
-    "reason": "неизвестный разработчик"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798464163.9246306
-  },
   "34d2cd53157a9a6b": {
    "id": "34d2cd53157a9a6b",
    "title": "Nereus Audio updates Nereid guitar synth plugin to v1.3",
@@ -3262,6 +3262,198 @@
    "reported": true,
    "approved": false,
    "at": 1798712566.0716443
+  },
+  "8a5afa0b7d3c40c8": {
+   "id": "8a5afa0b7d3c40c8",
+   "title": "Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+   "url": "https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/",
+   "source": "Synthtopia",
+   "summary": "Chimera is free alternative firmware for the preenFM3, adding five sound engines, six multitimbral Parts, a generative sequencer, effects and a browser-based editor.… Read More Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/preenfm3-chimera-firmware-e1798500197812.jpg",
+   "ts": 1798716143,
+   "reason": "альфа/бета, не релиз",
+   "a": {
+    "relevant": false,
+    "reason": "альфа/бета, не релиз",
+    "kind": "free",
+    "category": "software",
+    "product_key": "preenfm3 chimera firmware",
+    "brand": "joe giralt",
+    "title": "Chimera: альтернативная прошивка Chimera для preenFM3 с пятью движками",
+    "summary": "Джо Жиралт выпустил Chimera, открытую прошивку GPLv3 для шестиголосного синтезатора preenFM3, написанную на Rust. Прошивка добавляет пять движков (ALGO, MODAL, VA, TAPE, DRUM), генеративный секвенсор ORBIT с пятью ритмическими кольцами и микшер с эффектами. Версия 0.4.1 расширяет общий пул голосов до 12, добавляет 12 драм-китов и загрузку собственных WAV-файлов в TAPE, а сам разработчик называет прошивку альфа-версией.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "прошивка",
+     "preenfm3",
+     "бесплатно",
+     "midi"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798723371.8165956
+  },
+  "556f93f41de2fd5d": {
+   "id": "556f93f41de2fd5d",
+   "title": "Jago Audio releases Embolden mix enhancement plugin",
+   "url": "https://rekkerd.org/jago-audio-releases-embolden-mix-enhancement-plugin/",
+   "source": "Rekkerd",
+   "summary": "Jago Audio has released a mix enhancement plugin that is designed to bring body, depth, air, and presence together in six carefully voiced controls, for tracks, buses, and whole mixes. Embolden is aimed at a fuller vocal, drums with weight, and air and space around the whole mix, with every knob voiced to sound good [...] The post Jago Audio releases Embolden mix enhancement plugin appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Jago-Audio-Embolden.jpg",
+   "ts": 1798716278,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "jago audio embolden",
+    "title": "Embolden: плагин для улучшения микса от Jago Audio",
+    "summary": "Jago Audio выпустила плагин Embolden для обработки треков, шин и целых миксов. Шесть регуляторов (Embolden, Thicken, Deepen, Silken, Widen и переключатель Ripen/Tighten) отвечают за плотность, низ, воздух и присутствие. По заявлению разработчика, в основе лежат модели классического аналогового железа и проверенные приёмы сведения. Версия для Windows и macOS (VST3/AU) продаётся со стартовой ценой $49 на ограниченное время, доступна 14-дневная бесплатная пробная версия.",
+    "price": "$49 USD (стартовая цена на ограниченное время, без учёта НДС где применимо); 14-дневная пробная версия",
+    "importance": 2,
+    "brand": "jago audio",
+    "reason": "неизвестный разработчик",
+    "hashtags": [
+     "vst",
+     "плагин",
+     "сведение",
+     "обработка",
+     "бесплатно"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798723375.1305044
+  },
+  "b4c9852e72754e15": {
+   "id": "b4c9852e72754e15",
+   "title": "ACE Studio v2.3.0 update includes group tracks, parameter automation & more",
+   "url": "https://rekkerd.org/timedomain-updates-ace-studio-to-v2-3-0-incl-new-parameter-automation/",
+   "source": "Rekkerd",
+   "summary": "Timedomain has released an update to its all-in-one music studio software featuring AI vocals, AI instruments, voice cloning, stem splitter, music generator, and more. A free update for existing users, version 2.3.0 of ACE Studio comes with various new features and improvements, including group tracks, parameter automation, a redesigned plugins rack, and an embedded editor. [...] The post ACE Studio v2.3.0 update includes group tracks, parameter automation & more appeared first on Rekkerd.org .",
+   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/ACE-Studio-2.3.0-update.jpg",
+   "ts": 1798720225,
+   "reason": "новости DAW без новых плагинов",
+   "a": {
+    "relevant": false,
+    "kind": "update",
+    "category": "software",
+    "product_key": "timedomain ace studio",
+    "title": "ACE Studio 2.3.0: группы треков, автоматизация параметров и новый рэк плагинов",
+    "summary": "Timedomain выпустила бесплатное обновление ACE Studio 2.3.0 с групповыми треками, автоматизацией параметров на таймлайне и переработанной панелью плагинов. Также добавлен встроенный редактор клипов и поддержка MCP. Для текущих пользователей обновление бесплатное, на сайте действует праздничная скидка 20%.",
+    "price": "Скидка 20% во время праздничной распродажи, доступны две редакции",
+    "importance": 2,
+    "hashtags": [
+     "daw",
+     "ai",
+     "обновление",
+     "секвенсор",
+     "вокал"
+    ],
+    "brand": "timedomain",
+    "reason": "новости DAW без новых плагинов"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798723384.891908
+  },
+  "d36685b65bf912db": {
+   "id": "d36685b65bf912db",
+   "title": "FREE: Fat Cat 2 distortion effect plugin by Voximus Audio",
+   "url": "https://rekkerd.org/free-fat-cat-2-distortion-effect-plugin-by-voximus-audio/",
+   "source": "Rekkerd",
+   "summary": "Voximus Audio has recently released an update to its free distortion effect plugin for Windows and macOS (previously released at Vox Samples). Fat Cat 2 features 5 distortion types (Tube, Tape, Diode, Fuzz and Digital) and a single knob to dial in a sound from a little warm to completely broken. Fat Cat 2 makes [...] The post FREE: Fat Cat 2 distortion effect plugin by Voximus Audio appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Voximus-Audio-Fat-Cat-2.jpg",
+   "ts": 1798713727,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "update",
+    "category": "software",
+    "product_key": "voximus fat cat 2",
+    "title": "FREE: Fat Cat 2 — бесплатный дисторшн-плагин от Voximus Audio",
+    "summary": "Обновлённая версия бесплатного дисторшн-плагина Fat Cat 2 от Voximus Audio для Windows и macOS. Пять типов искажения: Tube, Tape, Diode, Fuzz и Digital, управление одной ручкой Drive от лёгкого тепла до полной поломки. Ручка Mix позволяет смешать эффект с сухим сигналом, а громкость при изменении Drive остаётся примерно прежней. Форматы VST3, AU и AAX, 21 пресет, оверсэмплинг до 16x.",
+    "price": "бесплатно",
+    "importance": 3,
+    "hashtags": [
+     "дисторшн",
+     "бесплатно",
+     "vst",
+     "плагин",
+     "au"
+    ],
+    "brand": "voximus audio",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798723384.8919914
+  },
+  "583291e89b44500c": {
+   "id": "583291e89b44500c",
+   "title": "Bunker Samples releases Soundbox editions of Sticks & Stones, Dan T’rung & Interlinked",
+   "url": "https://rekkerd.org/bunker-samples-releases-soundbox-editions-of-sticks-stones-dan-trung-interlinked/",
+   "source": "Rekkerd",
+   "summary": "Bunker Samples has announced the release of new editions of three libraries previously only available for Kontakt: Sticks & Stones, Dan T’rung and Interlinked (Off-World Vol. 2). All three run in the free Soundbox customizable MPE sampler from Audiomodern. Sticks & Stones is a lithopone, a tuned percussion instruments made from stone, which produces a [...] The post Bunker Samples releases Soundbox editions of Sticks & Stones, Dan T’rung & Interlinked appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/Bunker-Samples-Interlinked-Sticks-Stones-Trung-for-Soundbox.jpg",
+   "ts": 1798714472,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "release",
+    "category": "software",
+    "product_key": "bunker samples sticks & stones soundbox",
+    "brand": "bunker samples",
+    "title": "Bunker Samples: Sticks & Stones, Dan T'rung и Interlinked для Soundbox",
+    "summary": "Bunker Samples выпустила версии для бесплатного MPE-сэмплера Soundbox от Audiomodern трёх библиотек, ранее доступных только для Kontakt. Sticks & Stones и Dan T'rung записаны с вьетнамскими каменными и бамбуковыми перкуссионными инструментами литофон и T'rung, включают удары и роллы с аккуратно смонтированными кроссфейдами. Interlinked создана на основе одной струны вьетнамского монохорда Dan Bau и содержит 45 пэдов, текстур, лидов и саундскейпов. Версии содержат те же сэмплы, что и Kontakt-варианты, но с одной микрофонной перспективой вместо нескольких.",
+    "price": "Вводная цена $19 за каждую библиотеку до 10 января 2027 года (обычная цена $29). Набор из всех шести Soundbox-библиотек стоит $99 во время акции.",
+    "importance": 3,
+    "hashtags": [
+     "сэмплы",
+     "перкуссия",
+     "soundbox",
+     "библиотека",
+     "bunkersamples"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798723384.8920293
+  },
+  "4f6d24d9d3a9afd4": {
+   "id": "4f6d24d9d3a9afd4",
+   "title": "MIDIMood updates Kameleono to v2.5 with native Apple Silicon support",
+   "url": "https://www.kvraudio.com/news/midimood-updates-kameleono-to-v2-5-with-native-apple-silicon-support-70915?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70915",
+   "source": "KVR Audio",
+   "summary": "MIDIMood has updated Kameleono , its MIDI multi-effect plugin with an arpeggiator, sequencer and chord player, to version 2.5. New : Runs natively on Apple Silicon. New Triangle and Pulse waves in the synth, with a Pulse Width control. Small visual improvements to knobs, sliders and outlines. Fixed : Crashes when loading patterns or projects during playback. Crashes from notes outside the keyboard range. Hold and chord timing now follow the song, also in exports. Songs remember a pattern whose file is missing. Damaged chord or scale presets no longer replace your current ones. Opening the wind",
+   "image": "https://static.kvraudio.com/i/b/kameleono-2_0-plugin.png",
+   "ts": 1798716616,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "update",
+    "category": "software",
+    "product_key": "midimood kameleono",
+    "brand": "midimood",
+    "title": "Kameleono 2.5 от MIDIMood: нативная поддержка Apple Silicon и новые волны",
+    "summary": "MIDIMood выпустила версию 2.5 своего MIDI-мультиэффекта Kameleono с арпеджиатором, секвенсором и чорд-плеером. Плагин работает нативно на Apple Silicon, в встроенном синте появились волны Triangle и Pulse с регулятором ширины импульса. Исправлен ряд багов, в том числе вылеты при загрузке паттернов во время воспроизведения. Версия поставляется только в VST3 и AU для macOS 12 и новее и VST3 для Windows 10 и новее, VST2 больше не включён. Цена 49 долларов.",
+    "price": "$49",
+    "importance": 3,
+    "hashtags": [
+     "midi",
+     "vst",
+     "плагин",
+     "арпеджиатор",
+     "обновление"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798723384.8920639
   }
  },
  "stats": {
@@ -3291,16 +3483,16 @@
    "posts": 7
   },
   "2026-12-31": {
-   "usd": 0.014121,
-   "calls": 18,
-   "posts": 2
+   "usd": 0.020178,
+   "calls": 25,
+   "posts": 3
   }
  },
  "last_stats": "2026-12-31",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"ac944d946a42f99b6ce4c2a33047c005\"",
-   "lm": "Thu, 31 Dec 2026 00:28:32 GMT"
+   "etag": "W/\"bc78fe00100e8c9025342d2f3c3820be\"",
+   "lm": "Thu, 31 Dec 2026 11:22:23 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"48102459bce2dec7874cad5d59b22ea6b502411ee09baae76f3547ebdf51aaee\"",
@@ -3319,11 +3511,11 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798702333-0\"",
-   "lm": "Thu, 31 Dec 2026 07:32:13 GMT"
+   "etag": "\"1798713136-0\"",
+   "lm": "Thu, 31 Dec 2026 10:32:16 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
+   "etag": "W/\"78381be67e1a1115e53aa4cd31010bbe\"",
    "lm": ""
   },
   "Mix": {
@@ -3332,15 +3524,15 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
+   "lm": "Thu, 31 Dec 2026 12:08:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
+   "lm": "Thu, 31 Dec 2026 12:08:03 GMT"
   },
   "Rekkerd": {
-   "etag": "\"5103c7dbee5ed7f3d2d03d8b6c1f6cf5\"",
-   "lm": "Thu, 31 Dec 2026 10:17:43 GMT"
+   "etag": "\"5856a28a3ee0453909883285c047b5fc\"",
+   "lm": "Thu, 31 Dec 2026 12:30:25 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"9c60bf854c56210a6f531786e686c721\"",
@@ -3355,6 +3547,7 @@
   "audiokit": "2026-12-30",
   "ujam": "2026-12-30",
   "melatonin": "2026-12-30",
-  "arturia": "2026-12-30"
+  "arturia": "2026-12-30",
+  "dubspot": "2026-12-31"
  }
 }
