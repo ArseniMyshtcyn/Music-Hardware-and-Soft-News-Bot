@@ -714,7 +714,9 @@
   "4f6d24d9d3a9afd4": 1798723343.275691,
   "b4c9852e72754e15": 1798723343.275691,
   "3fbe8ee579105901": 1798730247.401807,
-  "e9f207da9d267f61": 1798730247.401807
+  "e9f207da9d267f61": 1798730247.401807,
+  "0860747a0c114c80": 1798734128.9404016,
+  "ef196f9a13e62f9c": 1798734128.9404016
  },
  "recent": [
   {
@@ -3300,8 +3302,8 @@
    "posts": 7
   },
   "2026-12-31": {
-   "usd": 0.020913,
-   "calls": 26,
+   "usd": 0.021923,
+   "calls": 27,
    "posts": 3
   }
  },
@@ -3312,8 +3314,8 @@
    "lm": "Thu, 31 Dec 2026 13:42:01 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"48102459bce2dec7874cad5d59b22ea6b502411ee09baae76f3547ebdf51aaee\"",
-   "lm": "Thu, 31 Dec 2026 08:45:44 GMT"
+   "etag": "W/\"3de085adee55ff1e25b83d1b839c8e9164c1917465e0ee27ec74d3a63ce72a8e\"",
+   "lm": "Thu, 31 Dec 2026 16:03:47 GMT"
   },
   "Gearnews": {
    "etag": "W/\"56ddd3078dede4ed4c589f950267bd37\"",
@@ -3341,23 +3343,23 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 12:08:02 GMT"
+   "lm": "Thu, 31 Dec 2026 16:00:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 12:08:03 GMT"
+   "lm": "Thu, 31 Dec 2026 16:00:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"5856a28a3ee0453909883285c047b5fc\"",
    "lm": "Thu, 31 Dec 2026 12:30:25 GMT"
   },
   "Bedroom Producers Blog": {
-   "etag": "W/\"9c60bf854c56210a6f531786e686c721\"",
-   "lm": "Thu, 31 Dec 2026 08:13:19 GMT"
+   "etag": "W/\"79132ac0c150856b211f97e6dd6d55c7\"",
+   "lm": "Thu, 31 Dec 2026 16:06:35 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"81ddfadd5d122031ae1d9adb6a912cff\"",
-   "lm": "Thu, 31 Dec 2026 09:44:40 GMT"
+   "etag": "W/\"9e7b90bd8ff2171c9e17380315b0321a\"",
+   "lm": "Thu, 31 Dec 2026 15:41:38 GMT"
   }
  },
  "soft_brands": {
