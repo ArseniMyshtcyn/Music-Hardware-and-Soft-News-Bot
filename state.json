@@ -694,7 +694,15 @@
   "691ee189d6e4e72b": 1798701728.46908,
   "6b97c411c108d27d": 1798701728.46908,
   "1ebe5c7db1a88d2a": 1798701728.46908,
-  "71efa6ab99683244": 1798701728.46908
+  "71efa6ab99683244": 1798701728.46908,
+  "af2a5d5c38aab679": 1798712532.5085282,
+  "ac8b40e422500559": 1798712532.5085282,
+  "d2c33c780ed0be68": 1798712532.5085282,
+  "be16fce0270ff782": 1798712532.5085282,
+  "598d71e35f7dbff8": 1798712532.5085282,
+  "0e060970deeff9f6": 1798712532.5085282,
+  "5c1ce9be46754baf": 1798712532.5085282,
+  "2550af5c1f2febce": 1798712532.5085282
  },
  "recent": [
   {
@@ -916,9 +924,36 @@
    "key": "mp controller",
    "title": "mp controller control surface fl studio",
    "ts": 1798658605.7055295
+  },
+  {
+   "key": "gc audio producer channel",
+   "title": "gc audio producer channel",
+   "ts": 1798712566.4320247
+  },
+  {
+   "key": "peavey nashville 400 preamp",
+   "title": "peavey nashville 400 preamp legacy preamp series expands",
+   "ts": 1798712570.5957427
   }
  ],
- "deals": [],
+ "deals": [
+  {
+   "id": "ac8b40e422500559",
+   "title": "Dan Dean Essential Bass Collection by Tracktion on sale for $19 USD",
+   "url": "https://rekkerd.org/dan-dean-essential-bass-collection-tracktion-sale/",
+   "source": "Rekkerd",
+   "summary": "Tracktion has launched a limited time Holiday Deal on its premium quality instrument which combines an advanced synthesis engine with a stunning array of sampled sounds from world famous electric bass guitars. The Dan Dean Essential Bass Collection virtual instrument is offered at an 80% discount for the next few days. Unlock the legendary sound [...] The post Dan Dean Essential Bass Collection by",
+   "ts": 1798708856
+  },
+  {
+   "id": "d2c33c780ed0be68",
+   "title": "Save 82% on Seance & 808 Lab instrument plugins by Brandon Chapa",
+   "url": "https://rekkerd.org/seance-808-lab-instrument-plugins-by-brandon-chapa-sale/",
+   "source": "Rekkerd",
+   "summary": "VST Alarm has launched a limited time promotion on a bundle of two virtual instruments by Brandon Chapa, offering over 80% off for the next few weeks. Brandon has produced for: Paramount Network, Vh1, TvOne, Soulja Boy, Frank Lini and lots of upcoming artists all over the world. The bundle includes: Seance: 107 dark, atmospheric [...] The post Save 82% on Seance & 808 Lab instrument plugins by Bra",
+   "ts": 1798706950
+  }
+ ],
  "last_digest": "2026-12-31",
  "sources": [
   "Bedroom Producers Blog",
@@ -942,130 +977,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "307a473f56c9cdda": {
-   "id": "307a473f56c9cdda",
-   "title": "FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)",
-   "url": "https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/",
-   "source": "Rekkerd",
-   "summary": "W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered for free for the next few days only. Celebrate the holidays with the Creative Producer Christmas Bundle – our gift to you, completely FREE for a limited time! This festive collection [...] The post FREE: Creative Producer Christmas Bundle by W.A. Production (limited time) appeared first on Rekkerd.org .",
-   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/WA-Production-Creative-Producer-Christmas-Bundle.jpg",
-   "ts": 1798435557,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "w.a. production creative producer christmas bundle",
-    "title": "FREE: Creative Producer Christmas Bundle от W.A. Production — бесплатный новогодний набор",
-    "summary": "W.A. Production выпустила бесплатный праздничный набор Creative Producer Christmas Bundle. В него входят 2 креативных плагина, 5 сэмплпаков разных жанров, пошаговый курс по UK Garage и 3 шаблона проекта для FL Studio, Ableton и Logic Pro. Общая стоимость входящих в набор продуктов указана как $288.90.",
-    "price": "бесплатно до 10 января 2027 года",
-    "importance": 3,
-    "hashtags": [
-     "бесплатно",
-     "vst",
-     "сэмплы",
-     "плагины",
-     "wamproduction"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798442580.323288
-  },
-  "c9683834cff5e1b3": {
-   "id": "c9683834cff5e1b3",
-   "title": "2Rule updates TugMultiEffect to v2.1",
-   "url": "https://www.kvraudio.com/news/2rule-updates-tugmultieffect-to-v2-1-70859?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70859",
-   "source": "KVR Audio",
-   "summary": "2Rule has released version 2.1 of TugMultiEffect , a multi-effect plug-in where you place effects on a canvas and wire them together freely instead of using a fixed chain. It has 16 effects, including reverb, delay, pitch shifter, resonator, modal bank, ducker and gate. New in version 2.1: Feedback loops: an effect can feed back into itself or into an earlier effect. The way back takes one sample, whatever the buffer size, or up to a second. Every cable has a Time, up to 1000 ms, that delays only that path. LFOs, macros and the sidechain envelope can modulate a cable's Level and Time. Hold the",
-   "image": "https://static.kvraudio.com/i/b/screenshot_2023-05-09_at_19_19_46.png",
-   "ts": 1798369001,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "reason": "",
-    "kind": "update",
-    "category": "software",
-    "product_key": "2rule tugmultieffect",
-    "title": "2Rule обновила TugMultiEffect до v2.1: обратные связи и задержки на кабелях",
-    "summary": "Вышла версия 2.1 мультиэффекта TugMultiEffect, в котором эффекты размещаются на холсте и соединяются произвольно, а не в фиксированной цепочке. Обновление добавляет петли обратной связи, задержку по времени (до 1000 мс) для каждого кабеля и модуляцию уровня и времени кабелей через LFO, макросы и сайдчейн-огибающую. В версии также исправлены расстройка ручки Semi у Pitch Shifter и изменение звучания нескольких эффектов на частотах 88,2 кГц и выше.",
-    "price": "",
-    "importance": 3,
-    "hashtags": [
-     "vst",
-     "мультиэффект",
-     "обновление",
-     "плагин",
-     "2rule"
-    ]
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798453363.4337125
-  },
-  "a9f54a2533018208": {
-   "id": "a9f54a2533018208",
-   "title": "UnsetLab updates Hertz Sync to v1.7.6 with VST3 DAW bridge and Factory upgrades",
-   "url": "https://www.kvraudio.com/news/unsetlab-updates-hertz-sync-to-v1-7-6-with-vst3-daw-bridge-and-factory-upgrades-70856?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70856",
-   "source": "KVR Audio (free)",
-   "summary": "UnsetLab has updated Hertz Sync , an offline sample, MIDI and preset manager for Windows x64 and macOS (Apple Silicon), to v1.7.6. The main addition is Hertz Sync Connect (VST3), a local real-time bridge that syncs tempo, key, tonal balance, and transients with your open DAW session so every audition stays locked to your track (Pro feature) . New in v1.7.6 Factory upgrades : One-click hardware sampler export presets for Elektron Digitakt, Octatrack, Akai MPC, Roland SP-404 MKII, and OP-1 / KO II; offline audio clean & repair with instant A/B preview; built-in system audio capture; reference-tr",
-   "image": "https://static.kvraudio.com/i/b/pro-shot-1-library-sync.png",
-   "ts": 1798451498,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "update",
-    "category": "software",
-    "product_key": "unsetlab hertz sync",
-    "title": "UnsetLab Hertz Sync 1.7.6: VST3-мост для DAW и обновление Factory",
-    "summary": "UnsetLab выпустила версию 1.7.6 своего офлайн-менеджера семплов, MIDI-файлов и пресетов для Windows x64 и macOS (Apple Silicon). Главное нововведение — Hertz Sync Connect (VST3), локальный мост в реальном времени, который синхронизирует темп, тональность, тональный баланс и транзиенты с открытым сеансом DAW (функция Pro). Также добавлены экспорт пресетов для Elektron Digitakt, Octatrack, Akai MPC, Roland SP-404 MKII и OP-1 / KO II, очистка и ремонт аудио с A/B-прослушиванием, сопоставление с эталонным треком и перетаскивание областей волновой формы прямо в DAW.",
-    "price": "",
-    "importance": 3,
-    "hashtags": [
-     "менеджерсэмплов",
-     "vst",
-     "семплы",
-     "миди",
-     "обновление"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798453363.4337564
-  },
-  "ab0afdef7451d4dc": {
-   "id": "ab0afdef7451d4dc",
-   "title": "MoReVoX releases WERKAN EQ effect plugin for macOS",
-   "url": "https://rekkerd.org/morevox-releases-werkan-eq-effect-plugin-for-macos/",
-   "source": "Rekkerd",
-   "summary": "MoReVoX has introduced a vintage studio equalizer effect plugin inspired by a rare German equalizer of the late seventies. The original unit has lived in the same studio for many years. It was sampled setting after setting, and the plug-in matches it curve on curve, within 0.1 dB. Wide curves that sound like music. Cuts [...] The post MoReVoX releases WERKAN EQ effect plugin for macOS appeared first on Rekkerd.org .",
-   "image": "https://rekkerd.org/wp-content/uploads/2026/12/MoReVoX-WERKAN-EQ.jpg",
-   "ts": 1798447338,
-   "reason": "софт, важность 2/5",
-   "a": {
-    "relevant": true,
-    "kind": "release",
-    "category": "software",
-    "product_key": "morevox werkan eq",
-    "title": "MoReVoX WERKAN EQ: эмуляция винтажного немецкого эквалайзера для macOS",
-    "summary": "Плагин WERKAN EQ эмулирует редкий немецкий студийный эквалайзер конца 70-х, снятый сэмплированием по настройкам и совпадающий с оригиналом в пределах 0,1 дБ. Есть два полки (60 Hz и 10 kHz) и до четырёх полностью перестраиваемых колоколов от 15 Hz до 20 kHz, а также регуляторы гармоник и аналоговости, добавленные Sabino Cannone. В комплекте 60 пресетов для разных инструментов, микшбуса и мастеринга. Доступен в форматах VST3, AU и AAX для macOS.",
-    "price": "$9 USD до 2 января 2027 года (обычно $39 USD), доступна бесплатная 20-дневная демо-версия; WERKAN EQ FREE с двумя полками и одним широким колоколом на 1 kHz",
-    "importance": 2,
-    "hashtags": [
-     "эквалайзер",
-     "vst",
-     "плагин",
-     "мастеринг",
-     "бесплатно"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798453363.4337864
-  },
   "d129e6c8c28a95de": {
    "id": "d129e6c8c28a95de",
    "title": "Creature from the Black releases Lamiera metal sheet synthesizer",
@@ -3287,6 +3198,70 @@
    "reported": true,
    "approved": false,
    "at": 1798701771.320751
+  },
+  "598d71e35f7dbff8": {
+   "id": "598d71e35f7dbff8",
+   "title": "FREE: LXC-90 stereo reverb and RMA PAN-WR88 channel strip",
+   "url": "https://rekkerd.org/free-lxc-90-stereo-reverb-and-rma-pan-wr88-channel-strip/",
+   "source": "Rekkerd",
+   "summary": "Luigi Favaro wrote in to share about two free effect plugins for Windows, macOS and Linux (VST3, AU and LV2). LXC-90 is a stereo reverb in the spirit of the 90s digital studio racks, with 5 algorithms, 31 presets, tempo-synced echo, ducking and oversampling up to 8x. RMA PAN-WR88 is a channel strip in the [...] The post FREE: LXC-90 stereo reverb and RMA PAN-WR88 channel strip appeared first on Rekkerd.org .",
+   "image": "https://rekkerd.org/wp-content/uploads/2026/12/LXC-90-Stereo-Reverb.jpg",
+   "ts": 1798703108,
+   "reason": "неизвестный разработчик, без истории релизов",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "rma lxc-90",
+    "title": "LXC-90 стерео ревербератор и PAN-WR88 канальная полоса от RMA бесплатно",
+    "summary": "Автор Luigi Favaro выпустил два бесплатных эффекта для Windows, macOS и Linux в форматах VST3, AU и LV2. LXC-90 — стерео-ревербератор в духе цифровых студийных стоек 90-х с 5 алгоритмами, 31 пресетом, синхронизированным по темпу эхо, дакингом и оверсемплингом до 8x. PAN-WR88 — канальная полоса в духе японских студийных пультов 1980-х с преампом и ручкой Bias, 3-полосным EQ, фильтром низких, пиковыми индикаторами, 27 пресетами и оверсемплингом до 8x.",
+    "price": "бесплатно, по желанию донат",
+    "importance": 2,
+    "hashtags": [
+     "бесплатно",
+     "vst",
+     "ревербератор",
+     "канальная полоса",
+     "эквалайзер"
+    ],
+    "brand": "rma",
+    "reason": "неизвестный разработчик, без истории релизов"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798712549.6641886
+  },
+  "0e060970deeff9f6": {
+   "id": "0e060970deeff9f6",
+   "title": "Chaos Audio launches Stratus Native for Mac, iPhone and iPad",
+   "url": "https://rekkerd.org/chaos-audio-launches-stratus-native-for-mac-iphone-and-ipad/",
+   "source": "Rekkerd",
+   "summary": "Chaos Audio is bringing the multi-effects platform behind its Stratus pedal and Nimbus smart amp to Apple silicon Mac, iPhone and iPad worldwide. A Windows version is coming soon and an Android version is in development. Stratus Native works with guitar, vocals, synths, drums and other sources, and no Chaos Audio hardware is required. On [...] The post Chaos Audio launches Stratus Native for Mac, iPhone and iPad appeared first on Rekkerd.org .",
+   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Chaos-Audio-Stratus-Native.jpg",
+   "ts": 1798707811,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "chaos audio stratus native",
+    "title": "Chaos Audio выпустила Stratus Native для Mac, iPhone и iPad",
+    "summary": "Stratus Native переносит мультиэффекторную платформу Chaos Audio из педали Stratus и умного усилителя Nimbus на Mac с Apple silicon, iPhone и iPad. Плагин работает как AU или VST3 и не требует железа Chaos Audio. Пользователи могут загружать более 800 000 бесплатных NAM-захватов усилителей и IR кабинетов от TONE3000, а AI FX Builder создаёт виртуальные педали по текстовому запросу. Версия для Windows обещана, для Android она в разработке.",
+    "price": "Core — $99 USD, включает 29 бесплатных эффектов и 30 запросов Preset Builder в месяц. All Access — 14 дней бесплатно для подходящих аккаунтов, далее $14.99 USD в месяц. Покупки в приложении на iPhone и iPad доступны только в американском App Store.",
+    "importance": 3,
+    "hashtags": [
+     "мультиэффекты",
+     "гитара",
+     "vst",
+     "au",
+     "ios"
+    ],
+    "brand": "chaos audio",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798712566.0716443
   }
  },
  "stats": {
@@ -3316,9 +3291,9 @@
    "posts": 7
   },
   "2026-12-31": {
-   "usd": 0.009584,
-   "calls": 13,
-   "posts": 0
+   "usd": 0.014121,
+   "calls": 18,
+   "posts": 2
   }
  },
  "last_stats": "2026-12-31",
@@ -3328,12 +3303,12 @@
    "lm": "Thu, 31 Dec 2026 00:28:32 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"4b67055c7d313fb99fe03457aec1b1b5f3f2f8fb9b44c9ec87283cc100acf2c6\"",
-   "lm": "Thu, 31 Dec 2026 04:45:00 GMT"
+   "etag": "W/\"48102459bce2dec7874cad5d59b22ea6b502411ee09baae76f3547ebdf51aaee\"",
+   "lm": "Thu, 31 Dec 2026 08:45:44 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"99f6e526a0bb97eeb9db884574e66e6c\"",
-   "lm": "Thu, 31 Dec 2026 07:00:02 GMT"
+   "etag": "W/\"56ddd3078dede4ed4c589f950267bd37\"",
+   "lm": "Thu, 31 Dec 2026 09:28:41 GMT"
   },
   "CDM": {
    "etag": "\"411d6345e6dd52ded2a5f75d719b0081\"",
@@ -3344,8 +3319,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798691523-0\"",
-   "lm": "Thu, 31 Dec 2026 04:32:03 GMT"
+   "etag": "\"1798702333-0\"",
+   "lm": "Thu, 31 Dec 2026 07:32:13 GMT"
   },
   "Production Expert": {
    "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
@@ -3364,16 +3339,16 @@
    "lm": "Wed, 30 Dec 2026 15:23:02 GMT"
   },
   "Rekkerd": {
-   "etag": "\"3a91803cee03abd7d9fea2158cf6fb8b\"",
-   "lm": "Thu, 31 Dec 2026 06:22:31 GMT"
+   "etag": "\"5103c7dbee5ed7f3d2d03d8b6c1f6cf5\"",
+   "lm": "Thu, 31 Dec 2026 10:17:43 GMT"
   },
   "Bedroom Producers Blog": {
-   "etag": "W/\"08da80e473a0a9b2f7ae77cd00b3e756\"",
-   "lm": "Wed, 30 Dec 2026 18:10:58 GMT"
+   "etag": "W/\"9c60bf854c56210a6f531786e686c721\"",
+   "lm": "Thu, 31 Dec 2026 08:13:19 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"68c233406c10cd433baab75c02d1a0a0\"",
-   "lm": "Wed, 30 Dec 2026 16:17:16 GMT"
+   "etag": "W/\"81ddfadd5d122031ae1d9adb6a912cff\"",
+   "lm": "Thu, 31 Dec 2026 09:44:40 GMT"
   }
  },
  "soft_brands": {
