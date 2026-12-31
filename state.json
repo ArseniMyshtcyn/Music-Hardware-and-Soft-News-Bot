@@ -681,7 +681,13 @@
   "cab9033addcb9744": 1798668294.709764,
   "d7a380477ef75afb": 1798668294.709764,
   "afc85c7ca0d9789b": 1798668294.709764,
-  "29f5540fdd7d1c94": 1798668294.709764
+  "29f5540fdd7d1c94": 1798668294.709764,
+  "54c74684be7268a8": 1798684845.1543138,
+  "98b184c3267ebd53": 1798684845.1543138,
+  "b051fe5862131d5d": 1798684845.1543138,
+  "e75eba59c661479c": 1798684845.1543138,
+  "87e6299b4b1344f7": 1798684845.1543138,
+  "c8f373b1ec6d2342": 1798684845.1543138
  },
  "recent": [
   {
@@ -962,37 +968,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "9ee2824dd69327db": {
-   "id": "9ee2824dd69327db",
-   "title": "Get Your Hands on Kai Tracid’s TB-303 as a Free Plugin",
-   "url": "https://www.gearnews.com/kai-tracids-tb-303-synth/",
-   "source": "Gearnews",
-   "summary": "What could be better than a free Roland TB-303 plugin? How about one that models acid trance artist Kai Tracid’s TB-303? Kai Tracid’s TB-303 Looks like Santa’s come twice this year. Once on December 25 and again on the 28th, when he arrived in a bright yellow smiley face T-shirt, fractal-print hat and with pupils the size of dinner plates. I’m talking, of course, about Kai Tracid’s TB-303 , a freeware plugin that models not only Roland’s famous bassline synthesizer but the personal unit owned by acid trance artist Kai Tracid . Kai Tracid’s TB-303 · Source: Kai Tracid TB-303: Freeware Emulation",
-   "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/kai-tracid-tb-303-T.jpg",
-   "ts": 1798419546,
-   "reason": "ИИ-проект неизвестного разработчика",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "lemus kai tracid tb-303",
-    "title": "Kai Tracid TB-303: бесплатный эмулятор TB-303 от Lemus",
-    "summary": "Бесплатный плагин ro-303-mono от проекта Lemus моделирует Roland TB-303 и включает модель личного инструмента диджея и артиста Kai Tracid. Kai Tracid модифицировал свой аппарат синие светодиоды, подстроечные резисторы и новые резисторы, а его замеры добавлены в плагин. Плагин работает в AU, VST3, LV2 и standalone на Mac, Windows и Linux, а ROM для секвенсора необязателен.",
-    "price": "бесплатно",
-    "importance": 2,
-    "hashtags": [
-     "vst",
-     "бесплатно",
-     "синтезатор",
-     "tb303",
-     "эмуляция"
-    ],
-    "reason": "ИИ-проект неизвестного разработчика"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798423735.9108703
-  },
   "2b63b9bcd580d692": {
    "id": "2b63b9bcd580d692",
    "title": "Six Channel Chorus Effect",
@@ -3210,6 +3185,101 @@
    "reported": true,
    "approved": false,
    "at": 1798668348.948428
+  },
+  "54c74684be7268a8": {
+   "id": "54c74684be7268a8",
+   "title": "WeatherGen Turns Live Weather Into Generative Ambient Music",
+   "url": "https://www.synthtopia.com/content/2026/12/30/weathergen-turns-live-weather-into-generative-ambient-music/",
+   "source": "Synthtopia",
+   "summary": "WeatherGen is an iPhone app that turns live weather into generative ambient music, using temperature, wind, humidity and radar data to shape melodies, rhythms and sound design.… Read More WeatherGen Turns Live Weather Into Generative Ambient Music",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/weathergen.jpg",
+   "ts": 1798671044,
+   "reason": "неизвестный разработчик приложения",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "weathergen",
+    "brand": "alegant",
+    "title": "WeatherGen — генеративный эмбиент из живой погоды для iPhone",
+    "summary": "Приложение WeatherGen для iPhone превращает текущую погоду в генеративную эмбиент-музыку: температура влияет на мелодию, ветер на темп, влажность на реверберацию. Для US-регионов погодный радар переводится в музыкальные фразы, а в настройках доступны колокола, пэды, бас, струнные и хор. Приложение построено на правилах и случайности, а не на нейросетевой генерации.",
+    "price": "$4.99",
+    "importance": 2,
+    "hashtags": [
+     "генеративная музыка",
+     "эмбиент",
+     "iphone",
+     "приложение"
+    ],
+    "reason": "неизвестный разработчик приложения"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798684856.3173199
+  },
+  "98b184c3267ebd53": {
+   "id": "98b184c3267ebd53",
+   "title": "The Usual Suspects Opens BlueGiant, Goldfinger Synth Emulators To Public Beta",
+   "url": "https://www.synthtopia.com/content/2026/12/30/usual-suspects-bluegiant-goldfinger-synth-emulators-public-beta/",
+   "source": "Synthtopia",
+   "summary": "The Usual Suspects has opened public beta downloads for BlueGiant and Goldfinger, free hardware-level emulators of the Novation Supernova II and Waldorf Q that run their original firmware.… Read More The Usual Suspects Opens BlueGiant, Goldfinger Synth Emulators To Public Beta",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/bluegiant-supernova-ii-emulator.jpg",
+   "ts": 1798672557,
+   "reason": "альфа/бета, не релиз",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "the usual suspects bluegiant",
+    "title": "BlueGiant и Goldfinger: эмуляторы Supernova II и Waldorf Q в открытой бете",
+    "summary": "BlueGiant эмулирует Novation Supernova II, Goldfinger эмулирует Waldorf Q. Оба запускают оригинальную прошивку на эмулированных процессорах и воспроизводят архитектуру, мультитембральность, арпеджиаторы и эффекты оригиналов. Доступны версии-инструменты и версии-эффекты в форматах VST3, VST2, AU, CLAP, LV2 и standalone; распространяются бесплатно под GPLv3, но для работы нужна легально полученная прошивка.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "эмуляция",
+     "vst",
+     "бесплатно",
+     "waldorf"
+    ],
+    "brand": "the usual suspects",
+    "reason": "альфа/бета, не релиз"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798684860.3401525
+  },
+  "c8f373b1ec6d2342": {
+   "id": "c8f373b1ec6d2342",
+   "title": "STECKFELD Brings Modular Synthesis To TrimUI And Anbernic Handhelds",
+   "url": "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/",
+   "source": "Synthtopia",
+   "summary": "STECKFELD turns compatible Knulli gaming handhelds into patchable modular synths, with 47 modules, sample slicing, performance effects, MIDI support and a scrolling 18-slot patch field.… Read More STECKFELD Brings Modular Synthesis To TrimUI And Anbernic Handhelds",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/steckfeld-berliln-school-synthesizer.png",
+   "ts": 1798676912,
+   "reason": "музыкальное приложение для игровой консоли",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "grosserd steckfeld",
+    "brand": "grosserd",
+    "title": "STECKFELD: модульный синтезатор для портативных игровых консолей TrimUI и Anbernic",
+    "summary": "STECKFELD превращает совместимые игровые консоли в портативный модульный синтезатор на базе Knulli. В приложении 47 модулей (источники звука, сэмплер SCHNIPSL, модуляция, секвенсоры, фильтры, эффекты), поле на 18 слотов с виртуальными патч-кабелями и четыре канала send-эффектов по 43 эффекта в каждом. Управление идёт с стиков и плечевых кнопок консоли или через внешнюю MIDI-клавиатуру. Заявленная цена составляет 7 долларов.",
+    "price": "7 долларов, разовая оплата (по данным источника)",
+    "importance": 1,
+    "hashtags": [
+     "синтезатор",
+     "модульныйсинтез",
+     "миди",
+     "бесплатно",
+     "портативный"
+    ],
+    "reason": "музыкальное приложение для игровой консоли"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798684875.6055958
   }
  },
  "stats": {
@@ -3237,17 +3307,22 @@
    "usd": 0.040437,
    "calls": 51,
    "posts": 7
+  },
+  "2026-12-31": {
+   "usd": 0.004117,
+   "calls": 6,
+   "posts": 0
   }
  },
  "last_stats": "2026-12-30",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"c2e3fc9bf2d4dd70333d573ee1ef3dea\"",
-   "lm": "Wed, 30 Dec 2026 18:46:25 GMT"
+   "etag": "W/\"ac944d946a42f99b6ce4c2a33047c005\"",
+   "lm": "Thu, 31 Dec 2026 00:28:32 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"72c838ff1cbdd32801ff132604e775e5323613d61b78951c8ab683a88439af1f\"",
-   "lm": "Wed, 30 Dec 2026 21:29:26 GMT"
+   "etag": "W/\"3bd61473215b2fac01d2512e887e26b44877ef762fcc2a191e1baa68344ef493\"",
+   "lm": "Wed, 30 Dec 2026 23:57:00 GMT"
   },
   "Gearnews": {
    "etag": "W/\"e6bb9c36f35e124f8f0e34c357cf9fce\"",
@@ -3262,8 +3337,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798666470-0\"",
-   "lm": "Wed, 30 Dec 2026 21:34:30 GMT"
+   "etag": "\"1798680722-0\"",
+   "lm": "Thu, 31 Dec 2026 01:32:02 GMT"
   },
   "Production Expert": {
    "etag": "W/\"8866023ebeb7aae90e5b7512efb81c40\"",
