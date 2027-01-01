@@ -746,7 +746,9 @@
   "fbd7a51fbf1ef458": 1798771423.511426,
   "5a9d5b61a85a59d4": 1798771423.511426,
   "0ad7f69c726d1ae3": 1798771423.511426,
-  "4b83bbd8f093a160": 1798771423.511426
+  "4b83bbd8f093a160": 1798771423.511426,
+  "e76efd59568f0e98": 1798788127.5041945,
+  "5ac571e9c6ff4bc7": 1798788127.5041945
  },
  "recent": [
   {
@@ -985,41 +987,8 @@
    "ts": 1798723386.3754041
   }
  ],
- "deals": [
-  {
-   "id": "ac8b40e422500559",
-   "title": "Dan Dean Essential Bass Collection by Tracktion on sale for $19 USD",
-   "url": "https://rekkerd.org/dan-dean-essential-bass-collection-tracktion-sale/",
-   "source": "Rekkerd",
-   "summary": "Tracktion has launched a limited time Holiday Deal on its premium quality instrument which combines an advanced synthesis engine with a stunning array of sampled sounds from world famous electric bass guitars. The Dan Dean Essential Bass Collection virtual instrument is offered at an 80% discount for the next few days. Unlock the legendary sound [...] The post Dan Dean Essential Bass Collection by",
-   "ts": 1798708856
-  },
-  {
-   "id": "d2c33c780ed0be68",
-   "title": "Save 82% on Seance & 808 Lab instrument plugins by Brandon Chapa",
-   "url": "https://rekkerd.org/seance-808-lab-instrument-plugins-by-brandon-chapa-sale/",
-   "source": "Rekkerd",
-   "summary": "VST Alarm has launched a limited time promotion on a bundle of two virtual instruments by Brandon Chapa, offering over 80% off for the next few weeks. Brandon has produced for: Paramount Network, Vh1, TvOne, Soulja Boy, Frank Lini and lots of upcoming artists all over the world. The bundle includes: Seance: 107 dark, atmospheric [...] The post Save 82% on Seance & 808 Lab instrument plugins by Bra",
-   "ts": 1798706950
-  },
-  {
-   "id": "45cdba61e971514b",
-   "title": "Duovox synthesizer by Monosounds on sale for $39 USD",
-   "url": "https://rekkerd.org/duovox-software-polivoks-synthesizer-by-monosounds/",
-   "source": "Rekkerd",
-   "summary": "Plugin Boutique is offering a limited time discount on Monosounds’ virtual instrument that aims to bring the sounds of the 1982 Polivoks duophonic synthesizer. Rebuilt in code block by block, Duovox comes with the filter that screams. In 1982 a Soviet engineer built a filter out of two op-amp chips run without feedback. At low [...] The post Duovox synthesizer by Monosounds on sale for $39 USD app",
-   "ts": 1798719044
-  },
-  {
-   "id": "97e44b71c9c2be8d",
-   "title": "F.’em powerful FM synthesizer by Tracktion on sale for $39 USD",
-   "url": "https://rekkerd.org/tracktion-f-em-powerful-11-operator-fm-synthesizer-plugin-sale/",
-   "source": "Rekkerd",
-   "summary": "Tracktion has announced a limited time Holiday Deal on its versatile 11-operator FM synthesizer instrument F.’em, offering an 80% discount for the next few days. FM isn’t just a sound. It’s a whole universe. Ever chased that shimmering glow in Brian Eno’s ambient magic? Or felt the punch of Toto’s electric piano, the bite of [...] The post F.’em powerful FM synthesizer by Tracktion on sale for $39",
-   "ts": 1798717595
-  }
- ],
- "last_digest": "2026-12-31",
+ "deals": [],
+ "last_digest": "2027-01-01",
  "sources": [
   "Bedroom Producers Blog",
   "CDM",
@@ -3127,6 +3096,37 @@
    "reported": true,
    "approved": false,
    "at": 1798771448.9473348
+  },
+  "5ac571e9c6ff4bc7": {
+   "id": "5ac571e9c6ff4bc7",
+   "title": "Happy New Year!",
+   "url": "https://rekkerd.org/happy-new-year-2027/",
+   "source": "Rekkerd",
+   "summary": "Hey there, I hope you’ve had a good start to 2027! First of all, I want to thank all my regular visitors, contributors and supporters! I started this place 20+ years ago to share news about music-making tools, in the hope of helping you with your productions. Some of you might remember the early days [...] The post Happy New Year! appeared first on Rekkerd.org .",
+   "image": "https://cdn.rekkerd.org/wp-content/uploads/2026/12/Happy-New-Year-2027.jpg",
+   "ts": 1798785040,
+   "reason": "не анонс продукта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "",
+    "title": "Новогоднее обращение основателя сайта Rekkerd",
+    "summary": "Основатель сайта Rekkerd поздравляет читателей с Новым годом и рассказывает о работе ресурса, который существует более 20 лет. Он пишет о влиянии ИИ и софта, созданного с помощью vibe-coding, на рынок, а также просит поддержать проект покупками по партнёрским ссылкам или через Ko-fi.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "новости",
+     "rekkerd",
+     "музыкасофт",
+     "обращение"
+    ],
+    "brand": "rekkerd",
+    "reason": "не анонс продукта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798788143.8285637
   }
  },
  "stats": {
@@ -3161,24 +3161,24 @@
    "posts": 3
   },
   "2027-01-01": {
-   "usd": 0.004194,
-   "calls": 5,
+   "usd": 0.005411,
+   "calls": 7,
    "posts": 0
   }
  },
- "last_stats": "2026-12-31",
+ "last_stats": "2027-01-01",
  "feed_cache": {
   "Synthtopia": {
    "etag": "W/\"8da4e67b0801525b42726a69e186169c\"",
    "lm": "Thu, 31 Dec 2026 23:50:13 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"d57da09db3608abb6125504e24b356e1f3025b1cbd478e41727ea1d3ead126b2\"",
-   "lm": "Fri, 01 Jan 2027 02:37:49 GMT"
+   "etag": "W/\"10f5ce062fcfae9188a3f2dca1cc83e68e015f5069b4ea8e31b7fc971ecd01d7\"",
+   "lm": "Fri, 01 Jan 2027 07:15:32 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"f20f3b94cbeaa2adfc3035d908211a86\"",
-   "lm": "Thu, 31 Dec 2026 17:00:02 GMT"
+   "etag": "W/\"c52571b1c3f1bc540f9d3b19078dc7d8\"",
+   "lm": "Fri, 01 Jan 2027 07:00:02 GMT"
   },
   "CDM": {
    "etag": "\"411d6345e6dd52ded2a5f75d719b0081\"",
@@ -3189,8 +3189,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798767173-0\"",
-   "lm": "Fri, 01 Jan 2027 01:32:53 GMT"
+   "etag": "\"1798777977-0\"",
+   "lm": "Fri, 01 Jan 2027 04:32:57 GMT"
   },
   "Production Expert": {
    "etag": "W/\"78381be67e1a1115e53aa4cd31010bbe\"",
@@ -3209,8 +3209,8 @@
    "lm": "Thu, 31 Dec 2026 23:00:03 GMT"
   },
   "Rekkerd": {
-   "etag": "\"5856a28a3ee0453909883285c047b5fc\"",
-   "lm": "Thu, 31 Dec 2026 12:30:25 GMT"
+   "etag": "\"239b7baea82e0e1a882331f487ee7ea2\"",
+   "lm": "Fri, 01 Jan 2027 06:30:40 GMT"
   },
   "Bedroom Producers Blog": {
    "etag": "W/\"79132ac0c150856b211f97e6dd6d55c7\"",
