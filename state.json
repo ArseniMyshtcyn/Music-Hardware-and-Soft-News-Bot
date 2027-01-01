@@ -757,7 +757,10 @@
   "d08c0cf60e7047b6": 1798818566.663381,
   "f94719ddfbd11609": 1798818566.663381,
   "1ee949659de56ce5": 1798818566.663381,
-  "347eaa8b5f1f469b": 1798818566.663381
+  "347eaa8b5f1f469b": 1798818566.663381,
+  "910443432bd1f3af": 1798820512.9495385,
+  "f24467eadc580f97": 1798820512.9495385,
+  "e43e22765895023e": 1798820512.9495385
  },
  "recent": [
   {
@@ -999,6 +1002,11 @@
    "key": "discodsp discovery pro",
    "title": "discodsp updates discovery pro to 9 12 ob xd to 4 5",
    "ts": 1798818590.320194
+  },
+  {
+   "key": "arturia minilab 3",
+   "title": "openlab firmware arturia minilab 3 browser based emulator",
+   "ts": 1798820536.0944877
   }
  ],
  "deals": [],
@@ -3025,16 +3033,16 @@
    "posts": 3
   },
   "2027-01-01": {
-   "usd": 0.010243,
-   "calls": 13,
-   "posts": 1
+   "usd": 0.013018,
+   "calls": 16,
+   "posts": 2
   }
  },
  "last_stats": "2027-01-01",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"4f1b11d4eb779429b04eee083a4beac5\"",
-   "lm": "Fri, 01 Jan 2027 13:47:01 GMT"
+   "etag": "W/\"bb6bfaa10cedaa1634e53deb12f0c6b2\"",
+   "lm": "Fri, 01 Jan 2027 16:02:27 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"072984670a63dd6bc7b6b00f7bcc90586034698cdada2a41f2d3e6287cb09700\"",
