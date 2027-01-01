@@ -772,7 +772,21 @@
   "7919eb5d3a4387f7": 1798831324.6082387,
   "1db15a615e28bcab": 1798831324.6082387,
   "edb9776f887c647c": 1798831324.6082387,
-  "7f8946171f87330e": 1798831324.6082387
+  "7f8946171f87330e": 1798831324.6082387,
+  "13b9359faf80734b": 1798841707.1416342,
+  "0009af1b1d1f9684": 1798841707.1416342,
+  "1d94a05370d4fbd1": 1798841707.1416342,
+  "72ded728b8aa7592": 1798841707.1416342,
+  "75fb5f4f138a9847": 1798841707.1416342,
+  "6ea1688a0b548a2f": 1798841707.1416342,
+  "413fa73d24749eba": 1798841707.1416342,
+  "0a123e1878006151": 1798841707.1416342,
+  "d4f9a16cc7ae6b3f": 1798841707.1416342,
+  "7542eb4db1ee9110": 1798841707.1416342,
+  "69b5951b4b2c1bc2": 1798841707.1416342,
+  "4d77dc89c541bcfa": 1798841707.1416342,
+  "b2e914ab60711657": 1798841707.1416342,
+  "e43be7f59a14fe95": 1798841707.1416342
  },
  "recent": [
   {
@@ -1034,6 +1048,11 @@
    "key": "home bake instruments harmonics",
    "title": "harmonics v2 0 10種類の音色紹介 10 sound types demo home bake instruments",
    "ts": 1798831373.782499
+  },
+  {
+   "key": "midiphy loopa v3",
+   "title": "introducing midiphy loopa v3 expandable expression sequencer",
+   "ts": 1798841764.1233385
   }
  ],
  "deals": [],
@@ -1060,223 +1079,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "d89491c09b92daf3": {
-   "id": "d89491c09b92daf3",
-   "title": "13 synth engines in one app: TONAUT for iPhone, iPad and Mac",
-   "url": "https://www.matrixsynth.com/2026/12/13-synth-engines-in-one-app-tonaut-for.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Tonaut Tonaut Tutorials \"ONE PROJECT. EVERY DEVICE. Start a beat on your iPhone, build it out on your iPad, finish it on your Mac, then take it into your DAW. The same project opens everywhere Tonaut runs, synced over iCloud: every lane, pattern, sound and tape take, with nothing to rebuild. And when it’s time for Logic Pro, Tonaut hands over the song’s MIDI, its recorded",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uDHrO0lHDNJOY2g0QO76aUZQRPJokPwwpMjoXWifYtuJ1yVqmP_A1ZG-ZRPQCxKfVwb0toOHT9tGBEmloY_j3vF5CUIvKHffXtXOWFXf-X__yp=w1200-h630-n-k-no-nu",
-   "ts": 1798568370,
-   "reason": "неизвестный разработчик софта",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "tonaut",
-    "title": "TONAUT: 13 синтезаторных движков в одном приложении для iPhone, iPad и Mac",
-    "summary": "Приложение TONAUT объединяет 13 синтезаторных движков и работает на iPhone, iPad и Mac. Проект синхронизируется через iCloud между устройствами, а при переходе в Logic Pro передаёт MIDI песни и записанные дорожки.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "ios",
-     "mac",
-     "logicpro",
-     "музыкальноеприложение"
-    ],
-    "reason": "неизвестный разработчик софта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798572205.248522
-  },
-  "25066744764ac54a": {
-   "id": "25066744764ac54a",
-   "title": "Dubspot releases SM-208, a West Coast synth modeled on the Buchla Easel",
-   "url": "https://www.matrixsynth.com/2026/12/dubspot-releases-sm-208-west-coast.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Dubspot Apps and Plugins Buchla 208C vs SM-208 | Real Analog vs Virtual Analog (iOS AUv3, Mac/Win VST) video upload by Dubspot Apps and Plugins \"How close can SM-208 get to a Buchla 208C? Get SM-208 on the App Store https://apps.apple.com/app/sm-208-sem... Get SM-208 for Mac (AU, VST3) and Windows (VST3) https://www.dubspot.com/sm-208 We matched the playback volume levels",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vGUpp5XJhznaxwchIsT8rjNUlstH4DRMRG0MV9m_lGRLUz5VjD70lvqAhW1uP2tgKGFhA4Kdu-fP9AlLQCwO4apbsRaD60WKZHLL7zB1GfvpAclw=w1200-h630-n-k-no-nu",
-   "ts": 1798568725,
-   "reason": "неизвестный разработчик софта",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "dubspot sm-208",
-    "title": "Dubspot SM-208: софт-синт в стиле West Coast по образцу Buchla Easel",
-    "summary": "Dubspot выпустила SM-208, программный синтезатор в западном стиле (West Coast), смоделированный по образцу Buchla Easel. Доступен на iOS как AUv3 и на Mac (AU, VST3) и Windows (VST3). Разработчик опубликовал сравнение с аппаратным Buchla 208C.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "westcoast",
-     "vst",
-     "ios",
-     "эмуляция"
-    ],
-    "reason": "неизвестный разработчик софта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798572211.2725074
-  },
-  "ea0f2753673c3086": {
-   "id": "ea0f2753673c3086",
-   "title": "Thoughtgrain MAGPIE Update Adds More Synth Engines, Effects & 728 Presets To Akai MPC Sample",
-   "url": "https://www.synthtopia.com/content/2026/12/29/thoughtgrain-magpie-update-synth-engines-effects-presets-mpc-sample/",
-   "source": "Synthtopia",
-   "summary": "Thoughtgrain's free MAGPIE firmware for the Akai MPC Sample reaches v0.7.4 with 728 presets, new keyboard-style synth engines, expanded effects, drum kits and workflow improvements.… Read More Thoughtgrain MAGPIE Update Adds More Synth Engines, Effects & 728 Presets To Akai MPC Sample",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/thoughtgrain-magpie-interface.png",
-   "ts": 1798565356,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "update",
-    "category": "software",
-    "product_key": "thoughtgrain magpie",
-    "title": "MAGPIE 0.7.4 для Akai MPC Sample: новые синт-движки и 728 пресетов",
-    "summary": "Бесплатная открытая прошивка MAGPIE для Akai MPC Sample обновлена до версии 0.7.4. Добавлены движки TINES, REEDS и PIANO, которые генерируют звук в реальном времени, и PHASE BEND с ring-модуляцией, шумом и фазовой дисторсией в стиле Casio CZ. Библиотека выросла до 728 пресетов, добавлены девять драм-китов, включая два CR-78 и 606, а также 26 новых цепочек эффектов с ANALOG delay и SPRING reverb. Прошивка запускается с SD-карты без замены штатной прошивки и распространяется по лицензии MIT.",
-    "price": "",
-    "importance": 3,
-    "hashtags": [
-     "mpc",
-     "семплер",
-     "синтезатор",
-     "прошивка",
-     "бесплатно"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798572246.8466222
-  },
-  "50e796aedd5b531d": {
-   "id": "50e796aedd5b531d",
-   "title": "rncbc.org updates Qtractor to v1.7.2 for Linux",
-   "url": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70894",
-   "source": "KVR Audio (free)",
-   "summary": "rncbc.org has announced the End-of-Year'26 release of Qtractor version 1.7.2 , for GNU/Linux. Changes for this release : MIDI clip editor (aka. piano-roll) virtual keyboard now showing multi-note highlighting on real-time input (via MIDI Monitor; by G3N-es). A new custom theme preset manager has been added to the Options dialog (View/Options.../Display/Custom): a named theme preset bundles custom color palette, widget style, style sheet and icons theme into a portable .qth file, which can be saved, loaded and deleted from the theme preset manager. Fixed MIDI Bank MSB select mode not respected ",
-   "image": "https://static.kvraudio.com/i/b/qtractor-preflect19n.png",
-   "ts": 1798574400,
-   "reason": "обновление DAW без плагинов",
-   "a": {
-    "relevant": false,
-    "kind": "update",
-    "category": "software",
-    "product_key": "qtractor",
-    "title": "Qtractor 1.7.2: обновление Linux-секвенсора",
-    "summary": "Вышла версия Qtractor 1.7.2 для GNU/Linux, свободного секвенсора с открытым исходным кодом под GPL v2. В релизе добавлены подсветка нескольких нот на виртуальной клавиатуре редактора MIDI-клипов и менеджер пользовательских тем оформления. Также исправлены ошибки воспроизведения MIDI Bank MSB, перемотки MP3 и несколько падений в редакторе аудиоклипов.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "daw",
-     "linux",
-     "секвенсор",
-     "обновление",
-     "бесплатно"
-    ],
-    "reason": "обновление DAW без плагинов"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798582446.9175043
-  },
-  "9b37186b40f841ea": {
-   "id": "9b37186b40f841ea",
-   "title": "Agent Synth Is A New Open-Source Modular Music Environment With An AI Assistant",
-   "url": "https://www.synthtopia.com/content/2026/12/29/agent-synth-is-a-new-open-source-modular-music-environment-with-an-ai-assistant/",
-   "source": "Synthtopia",
-   "summary": "Agent Synth is a free, open-source modular music environment with a visual patching system and an optional AI assistant for building sounds, automation and arrangements.… Read More Agent Synth Is A New Open-Source Modular Music Environment With An AI Assistant",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/see-graph-editor.jpg",
-   "ts": 1798577117,
-   "reason": "неизвестный разработчик, дебютный софт",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "agent synth",
-    "title": "Agent Synth: открытая модульная среда с ИИ-ассистентом",
-    "summary": "Agent Synth — бесплатная модульная среда с открытым исходным кодом (лицензия MIT), где звуки, эффекты, миксы и аранжировки строятся соединением модулей в визуальном графе. Модули включают wavetable-осцилляторы, сэмплер, секвенсор, фильтры, EQ, реверберацию, дилей, компрессию и другие эффекты. Опциональный ИИ-ассистент создаёт патчи, автоматизацию и аранжировки по текстовому запросу, а в локальном режиме работает через Ollama.",
-    "price": "Инструмент бесплатный; Pro-план за $7 в месяц или $60 в год; локальный ИИ через Ollama бесплатно",
-    "importance": 2,
-    "hashtags": [
-     "модульный синтез",
-     "открытый код",
-     "бесплатно",
-     "vst",
-     "ии"
-    ],
-    "reason": "неизвестный разработчик, дебютный софт"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798582456.1307607
-  },
-  "5aaa7183a5010d50": {
-   "id": "5aaa7183a5010d50",
-   "title": "HB-80 Emulates The Yamaha CS-80 With MPE And 80+ Patches",
-   "url": "https://www.synthtopia.com/content/2026/12/29/hb-80-emulates-the-yamaha-cs-80-with-mpe-and-80-patches/",
-   "source": "Synthtopia",
-   "summary": "HB-80 is a new CS-80-inspired software synthesizer with MPE, a playable ribbon controller, more than 80 patches and VST3, AU and standalone versions.… Read More HB-80 Emulates The Yamaha CS-80 With MPE And 80+ Patches",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/hb-80.png",
-   "ts": 1798577395,
-   "reason": "неизвестный разработчик, дебютный плагин",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "brangwyn hb-80",
-    "title": "HB-80: VST/AU-эмуляция Yamaha CS-80 с MPE и 80+ патчами",
-    "summary": "Hugo Brangwyn выпустил HB-80, программный инструмент, вдохновлённый полифоническим аналоговым синтезатором Yamaha CS-80. Звуковой движок смоделирован по анализу нескольких аппаратных CS-80, есть 22 классических пресета и более 80 дополнительных патчей. Инструмент поддерживает MPE, имеет сенсорную ленту и слайдер модуляции на MIDI CC1, а также собственный реверб и дилей в духе цифровых эффектов 1980-х.",
-    "price": "Бесплатная ознакомительная версия; полная лицензия £49",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "vst",
-     "au",
-     "cs80",
-     "mpe"
-    ],
-    "reason": "неизвестный разработчик, дебютный плагин"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798582460.005441
-  },
-  "96f9c70c95ba7dd3": {
-   "id": "96f9c70c95ba7dd3",
-   "title": "DD3 Studio Releases Tangle, A Free Modular Synth For Ableton Live",
-   "url": "https://www.synthtopia.com/content/2026/12/29/dd3-studio-releases-tangle-a-free-modular-synth-for-ableton-live/",
-   "source": "Synthtopia",
-   "summary": "DD3 Studio has released Tangle, a free modular synthesizer for Ableton Live, alongside a 13-chapter browser-based course that teaches synthesis through interactive, playable modular racks.… Read More DD3 Studio Releases Tangle, A Free Modular Synth For Ableton Live",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/tangle.jpg",
-   "ts": 1798579742,
-   "reason": "дебютный софт неизвестного разработчика",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "dd3 studio tangle",
-    "title": "Tangle от DD3 Studio: бесплатный модульный синтезатор для Ableton Live",
-    "summary": "Tangle — бесплатный модульный синтезатор для Ableton Live с 212 модулями в двенадцати семействах и до 96 модулями в одной стойке. В комплекте 194 заводских патча, коммутация любого выхода с любым входом или ручкой, восемь макросов и 256 дополнительных параметров для MIDI-маппинга. Одновременно выходит бесплатный 13-главный онлайн-курс по модульному синтезу с интерактивными примерами в браузере. Для работы нужны Ableton Live 12.2 или новее и Max for Live.",
-    "price": "бесплатно",
-    "importance": 2,
-    "hashtags": [
-     "модульный синтезатор",
-     "ableton",
-     "бесплатно",
-     "vst",
-     "синтезатор"
-    ],
-    "reason": "дебютный софт неизвестного разработчика"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798582485.9247336
-  },
   "94740aa4f7da77ee": {
    "id": "94740aa4f7da77ee",
    "title": "Ziggy Calibration Choir",
@@ -3027,6 +2829,69 @@
    "reported": true,
    "approved": false,
    "at": 1798831357.1949763
+  },
+  "4d77dc89c541bcfa": {
+   "id": "4d77dc89c541bcfa",
+   "title": "Happy New Year 2027: a recap, I didn’t build a plugin and a look into the future",
+   "url": "https://synthanatomy.com/2027/01/happy-new-year-2027-a-recap-i-didnt-build-a-plugin-and-a-look-into-the-future.html",
+   "source": "Synth Anatomy",
+   "summary": "I wish you a happy New Year 2027: a recap, I didn’t build a plugin, and a look into the future of Synth Anatomy. 2026 is now history; the first day of 2026 has dawned. [...] The post Happy New Year 2027: a recap, I didn’t build a plugin and a look into the future appeared first on SYNTH ANATOMY .",
+   "image": "https://synthanatomy.com/wp-content/uploads/2027/01/2027-Synth-Anatomy.jpg",
+   "ts": 1798836255,
+   "reason": "колонка автора, не анонс продукта",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "synth anatomy",
+    "title": "Synth Anatomy: итоги 2026 года и планы на 2027",
+    "summary": "Автор сайта Synth Anatomy подводит итоги 2026 года: более 1000 статей, 62 видео и участие в NAMM, Superbooth и SynthFest France. Он рассказывает о влиянии ИИ на разработку плагинов и прошивок и о росте потока новостей. Дальше сайт сделает ставку на отбор наиболее значимых новостей и сократит объём материалов о менее интересных категориях.",
+    "price": "",
+    "importance": 1,
+    "brand": "synth anatomy",
+    "hashtags": [
+     "синтезатор",
+     "новости",
+     "плагины",
+     "ии"
+    ],
+    "reason": "колонка автора, не анонс продукта"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798841753.547426
+  },
+  "b2e914ab60711657": {
+   "id": "b2e914ab60711657",
+   "title": "Low Hiss Previews eSPi Mini SP-1200-Style Sampler Prototype",
+   "url": "https://www.synthtopia.com/content/2027/01/01/first-espi-mini-prototype-analog-filter-effects/",
+   "source": "Synthtopia",
+   "summary": "Low Hiss Systems has shown the first eSPi Mini hardware prototype, demonstrating an analog filter inspired by the Akai S950 and S900, live effects in development and planned per-channel processing.… Read More Low Hiss Previews eSPi Mini SP-1200-Style Sampler Prototype",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/espi-sampler-machine.jpg",
+   "ts": 1798838297,
+   "reason": "альфа/бета, не релиз",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "low hiss espi mini",
+    "brand": "low hiss",
+    "title": "Low Hiss показала прототип семплера eSPi Mini в стиле SP-1200",
+    "summary": "Low Hiss Systems показала первый прототип компактного аппаратного семплера eSPi Mini, вдохновлённого E-mu SP-1200. В новом видео демонстрируются встроенный аналоговый фильтр, который разработан по образцу фильтров Akai S950 и S900, и несколько живых эффектов. Производитель говорит, что конструкция ещё дорабатывается, а финальная версия получит больше эффектов и покандальную обработку, как в эффект-рэке программы eSPi Studio.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "семплер",
+     "sp1200",
+     "железо",
+     "прототип",
+     "аналоговыйфильтр"
+    ],
+    "reason": "альфа/бета, не релиз"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798841757.4997752
   }
  },
  "stats": {
@@ -3061,20 +2926,20 @@
    "posts": 3
   },
   "2027-01-01": {
-   "usd": 0.018307,
-   "calls": 23,
-   "posts": 5
+   "usd": 0.023841,
+   "calls": 31,
+   "posts": 6
   }
  },
  "last_stats": "2027-01-01",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"e81490143f8115bb6fa752fda8635c01\"",
-   "lm": "Fri, 01 Jan 2027 18:04:34 GMT"
+   "etag": "W/\"3cf363ca92e20c570d22d2a39508e475\"",
+   "lm": "Fri, 01 Jan 2027 21:18:17 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"130c05dbd696974c1d977711e9c44b951e133ce9346c99124cb5234d67119237\"",
-   "lm": "Fri, 01 Jan 2027 19:15:30 GMT"
+   "etag": "W/\"e735adf90c6b761dc0fb034972f6378cfeb5236c6fae7ded27e821abbf9385bd\"",
+   "lm": "Fri, 01 Jan 2027 21:49:43 GMT"
   },
   "Gearnews": {
    "etag": "W/\"fd906944713b7b8c20270728435de772\"",
@@ -3089,8 +2954,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798821193-0\"",
-   "lm": "Fri, 01 Jan 2027 16:33:13 GMT"
+   "etag": "\"1798831998-0\"",
+   "lm": "Fri, 01 Jan 2027 19:33:18 GMT"
   },
   "Production Expert": {
    "etag": "W/\"bd914de69cf2d2609e4f440597142742\"",
@@ -3102,11 +2967,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 15:15:02 GMT"
+   "lm": "Fri, 01 Jan 2027 19:28:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 15:15:02 GMT"
+   "lm": "Fri, 01 Jan 2027 19:28:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"239b7baea82e0e1a882331f487ee7ea2\"",
@@ -3117,8 +2982,8 @@
    "lm": "Fri, 01 Jan 2027 17:20:20 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"9e7b90bd8ff2171c9e17380315b0321a\"",
-   "lm": "Thu, 31 Dec 2026 15:41:38 GMT"
+   "etag": "W/\"3df91a947b8350462ff8a38df0accce6\"",
+   "lm": "Fri, 01 Jan 2027 21:07:02 GMT"
   }
  },
  "soft_brands": {
