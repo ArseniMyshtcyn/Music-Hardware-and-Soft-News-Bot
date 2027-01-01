@@ -748,7 +748,10 @@
   "0ad7f69c726d1ae3": 1798771423.511426,
   "4b83bbd8f093a160": 1798771423.511426,
   "e76efd59568f0e98": 1798788127.5041945,
-  "5ac571e9c6ff4bc7": 1798788127.5041945
+  "5ac571e9c6ff4bc7": 1798788127.5041945,
+  "44c96021fadf66db": 1798798922.5848672,
+  "713fb17793ff0ea8": 1798798922.5848672,
+  "1f7fbcf8832920ef": 1798798922.5848672
  },
  "recent": [
   {
@@ -3127,6 +3130,70 @@
    "reported": true,
    "approved": false,
    "at": 1798788143.8285637
+  },
+  "713fb17793ff0ea8": {
+   "id": "713fb17793ff0ea8",
+   "title": "Fryette launch the ZMACS 8X8",
+   "url": "https://www.soundonsound.com/news/fryette-launch-zmacs-8x8",
+   "source": "Sound On Sound",
+   "summary": "The ZMACS 8X8 doubles up on the capacity of the existing ZMACS 4X4, providing enough connectivity to hook up eight amps and eight cabinets.",
+   "image": "https://dt7v1i9vyp3mf.cloudfront.net/styles/thumbnail/s3/imagelibrary/f/fryette_zmacs_8x8-goO9PuRRnEttvXpHr0emjNmVbluKeBkb.jpg",
+   "ts": 1798788600,
+   "reason": "гитарное оборудование",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "hardware",
+    "product_key": "fryette zmacs 8x8",
+    "title": "Fryette ZMACS 8X8: восьмиканальный переключатель усилителей и кабинетов",
+    "summary": "Fryette анонсировала ZMACS 8X8, аналоговый переключатель на восемь усилителей и восемь кабинетов с программируемым согласованием импеданса. Управление возможно с панели, через MIDI или порт Power Station PS-100, переключение выполняется без щелчков и обрывов. Устройство рассчитано на 100 Вт непрерывной мощности усилителя.",
+    "price": "$1299, доступность пока не подтверждена",
+    "importance": 1,
+    "hashtags": [
+     "гитарное",
+     "усилители",
+     "midi",
+     "переключатель",
+     "fryette"
+    ],
+    "brand": "fryette",
+    "reason": "гитарное оборудование"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798798932.9846838
+  },
+  "1f7fbcf8832920ef": {
+   "id": "1f7fbcf8832920ef",
+   "title": "Jun Murakami Releases JmRemote Hub - Fully Control JM Plug-ins from a Smartphone or Tablet",
+   "url": "https://www.kvraudio.com/news/jun-murakami-releases-jmremote-hub---fully-control-jm-plug-ins-from-a-smartphone-or-tablet-70934?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70934",
+   "source": "KVR Audio (free)",
+   "summary": "Jun Murakami has released JmRemote Hub , a free hub app that lets users remotely control his plug-ins, including the Synth-80 and Synth81Z synthesizers and his free effect plug-ins, from a smartphone or tablet. Plug-ins launched in a DAW display the exact same UI on the smartphone side, and all parameters, including level meters and spectrum analyzers, provide real-time feedback. It is compatible with Windows, macOS, and Linux, and is available for free. YouTube/amGEFjrp39I Read More",
+   "image": "https://static.kvraudio.com/i/b/sc_jmremote.jpg",
+   "ts": 1798790400,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "free",
+    "category": "software",
+    "product_key": "jun murakami jmremote hub",
+    "title": "JmRemote Hub от Jun Murakami — бесплатное управление плагинами с телефона или планшета",
+    "summary": "Jun Murakami выпустил JmRemote Hub, бесплатное приложение-хаб для удалённого управления его плагинами, включая синтезаторы Synth-80 и Synth81Z и бесплатные эффекты. Плагины, запущенные в DAW, показывают на смартфоне тот же интерфейс, а все параметры, включая индикаторы уровня и анализаторы спектра, работают в реальном времени. Приложение совместимо с Windows, macOS и Linux.",
+    "price": "Бесплатно",
+    "importance": 3,
+    "brand": "jun murakami",
+    "reason": "",
+    "hashtags": [
+     "плагины",
+     "vst",
+     "бесплатно",
+     "синтезатор",
+     "jmremote"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798798937.7196248
   }
  },
  "stats": {
@@ -3161,8 +3228,8 @@
    "posts": 3
   },
   "2027-01-01": {
-   "usd": 0.005411,
-   "calls": 7,
+   "usd": 0.006924,
+   "calls": 9,
    "posts": 0
   }
  },
@@ -3173,8 +3240,8 @@
    "lm": "Thu, 31 Dec 2026 23:50:13 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"10f5ce062fcfae9188a3f2dca1cc83e68e015f5069b4ea8e31b7fc971ecd01d7\"",
-   "lm": "Fri, 01 Jan 2027 07:15:32 GMT"
+   "etag": "W/\"072984670a63dd6bc7b6b00f7bcc90586034698cdada2a41f2d3e6287cb09700\"",
+   "lm": "Fri, 01 Jan 2027 08:58:31 GMT"
   },
   "Gearnews": {
    "etag": "W/\"c52571b1c3f1bc540f9d3b19078dc7d8\"",
@@ -3189,11 +3256,11 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798777977-0\"",
-   "lm": "Fri, 01 Jan 2027 04:32:57 GMT"
+   "etag": "\"1798788781-0\"",
+   "lm": "Fri, 01 Jan 2027 07:33:01 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"78381be67e1a1115e53aa4cd31010bbe\"",
+   "etag": "W/\"bd914de69cf2d2609e4f440597142742\"",
    "lm": ""
   },
   "Mix": {
@@ -3202,11 +3269,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 23:00:02 GMT"
+   "lm": "Fri, 01 Jan 2027 09:31:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 23:00:03 GMT"
+   "lm": "Fri, 01 Jan 2027 09:31:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"239b7baea82e0e1a882331f487ee7ea2\"",
