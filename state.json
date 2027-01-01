@@ -753,7 +753,11 @@
   "713fb17793ff0ea8": 1798798922.5848672,
   "1f7fbcf8832920ef": 1798798922.5848672,
   "d25f811a6f63cedb": 1798809714.18583,
-  "84e4e510cc9b9928": 1798809714.18583
+  "84e4e510cc9b9928": 1798809714.18583,
+  "d08c0cf60e7047b6": 1798818566.663381,
+  "f94719ddfbd11609": 1798818566.663381,
+  "1ee949659de56ce5": 1798818566.663381,
+  "347eaa8b5f1f469b": 1798818566.663381
  },
  "recent": [
   {
@@ -990,6 +994,11 @@
    "key": "dubspot sm-208",
    "title": "dubspot sm 208 west coast synth modeled on buchla easel",
    "ts": 1798723386.3754041
+  },
+  {
+   "key": "discodsp discovery pro",
+   "title": "discodsp updates discovery pro to 9 12 ob xd to 4 5",
+   "ts": 1798818590.320194
   }
  ],
  "deals": [],
@@ -1010,166 +1019,12 @@
   "Synthtopia"
  ],
  "soft_day": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "count": 1
  },
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "91c8f34dcf08a63a": {
-   "id": "91c8f34dcf08a63a",
-   "title": "Morphoice Polymorph Recreates The Formanta Polivoks As A Plugin (Free Through Year-End)",
-   "url": "https://www.synthtopia.com/content/2026/12/29/morphoice-polymorph-recreates-the-formanta-polivoks-as-a-plugin-free-through-year-end/",
-   "source": "Synthtopia",
-   "summary": "Morphoice Polymorph models the Formanta Polivoks with two oscillators, duophonic operation and a circuit-modeled filter. A permanent license is free through December 31, before new licenses cost €49.… Read More Morphoice Polymorph Recreates The Formanta Polivoks As A Plugin (Free Through Year-End)",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/morphoice-polymorph-screenshot.webp",
-   "ts": 1798543754,
-   "reason": "неизвестный разработчик, дебютный плагин",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "morphoice polymorph",
-    "title": "Morphoice Polymorph: VST/AU-эмуляция Formanta Polivoks, бесплатно до конца 2026 года",
-    "summary": "Polymorph — программный синтезатор, смоделированный по схемотехнике советского дуофонического аналогового синта Formanta Polivoks Владимира Кузьмина. В нём два осциллятора с треугольной, пилообразной и прямоугольной формами, моделируемый фильтр с переключением ФНЧ и ПФ, два ADSR-огибающих и мультиволновой LFO, 96 пресетов. Формат VST3 для macOS, Windows и Linux, AU для macOS. Бесплатная лицензия действует до 31 декабря 2026 года, затем будет стоить 49 евро.",
-    "price": "бесплатно до 31 декабря 2026 года, далее 49 евро",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "vst",
-     "бесплатно",
-     "эмуляция",
-     "polivoks"
-    ],
-    "reason": "неизвестный разработчик, дебютный плагин"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798550535.2500196
-  },
-  "f7e519e334f60e0a": {
-   "id": "f7e519e334f60e0a",
-   "title": "Twenty47 Is A Software Recreation Of Rob Hordijk’s Original Synthesizer Prototype",
-   "url": "https://www.synthtopia.com/content/2026/12/29/twenty47-is-a-software-recreation-of-rob-hordijks-original-synthesizer-prototype/",
-   "source": "Synthtopia",
-   "summary": "Klangbureau’s Twenty47 recreates a synthesizer prototype Rob Hordijk built for circuit experiments. Its two oscillators, Rungler and dual filter deliver complex sounds between order and chance.… Read More Twenty47 Is A Software Recreation Of Rob Hordijk’s Original Synthesizer Prototype",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/twenty47-software.jpg",
-   "ts": 1798550205,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "klangbureau twenty47",
-    "title": "Twenty47: бесплатный софт-синт по прототипу Роба Хордийка (Klangbureau)",
-    "summary": "Twenty47 — программная реконструкция прототипа синтезатора, который сделал голландский дизайнер Роб Хордийк, автор схем, повлиявших на Blippoo Box и Benjolin. Разработал инструмент Joker Nies из Klangbureau: два кросс-модулируемых осциллятора, Rungler и двойной фильтр, 24 ручки и семь переключателей, как на оригинале. Работает как VST/AU-инструмент на macOS, Windows, Linux, в браузере и на контроллере M-VAVE FM-1, поддерживает 14-битный MIDI CC.",
-    "price": "бесплатно для личного и профессионального использования, версия 1.0.1",
-    "importance": 3,
-    "hashtags": [
-     "синтезатор",
-     "бесплатно",
-     "vst",
-     "eurorack",
-     "midi"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798550545.4391584
-  },
-  "3afdeda8497c34de": {
-   "id": "3afdeda8497c34de",
-   "title": "Home Records Label Introduces The Infinity GPU-Powered Hybrid Synth",
-   "url": "https://www.synthtopia.com/content/2026/12/29/home-records-label-introduces-the-infinity-gpu-powered-hybrid-synth/",
-   "source": "Synthtopia",
-   "summary": "The Infinity is a GPU-accelerated hybrid synthesizer for Windows, with two layers of partial-based sound, patch morphing, WAV spectral editing, MPE support and 1,775 presets.… Read More Home Records Label Introduces The Infinity GPU-Powered Hybrid Synth",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/infinity-synthesizer.jpg",
-   "ts": 1798550423,
-   "reason": "неизвестный разработчик софта",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "home records the infinity",
-    "title": "Home Records выпустила гибридный синт The Infinity с вычислениями на GPU NVIDIA",
-    "summary": "The Infinity — гибридный синтезатор для Windows 11 x64 в форматах VST3 и standalone. Двухслойный движок считает до 4096 партиалов на слой с помощью GPU NVIDIA RTX. Live Blend позволяет плавно переходить между двумя патчами во время игры с автоматизацией в DAW, а Source Studio анализирует WAV-файлы и редактирует их спектр по отдельным партиалам. Поддерживается MPE.",
-    "price": "US$149 до 31 декабря 2026 года, затем US$199; доступен бесплатный триал на 72 часа",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "vst",
-     "гибридный синтез",
-     "gpu",
-     "mpe"
-    ],
-    "reason": "неизвестный разработчик софта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798559198.2481167
-  },
-  "d4e921904fb66b30": {
-   "id": "d4e921904fb66b30",
-   "title": "ATUM Studio Brings Analogue-Inspired Recording And Mixing To macOS",
-   "url": "https://www.synthtopia.com/content/2026/12/29/atum-studio-brings-analogue-inspired-recording-and-mixing-to-macos/",
-   "source": "Synthtopia",
-   "summary": "ATUM Studio is an analogue-inspired macOS recording and mixing application with up to 64 mono channels, console-style processing, nine built-in effects and a measurement-based Mix Assistant.… Read More ATUM Studio Brings Analogue-Inspired Recording And Mixing To macOS",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/open-highway-console-motion.jpg",
-   "ts": 1798552068,
-   "reason": "DAW-приложение от неизвестного разработчика",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "atum studio",
-    "title": "ATUM Studio: многодорожечная запись и микширование в стиле аналоговой консоли для macOS",
-    "summary": "ATUM Studio — приложение для macOS с многодорожечной записью, редактированием и микшером в стиле аналоговой консоли. Полная версия поддерживает до 64 моно-каналов и включает девять встроенных эффектов, а также Mix Assistant, который предлагает уровни, панорамирование, EQ и обработку. Полная версия стоит £69 с единовременной оплатой без подписки.",
-    "price": "£69, единовременная покупка без подписки; ограниченная версия на 16 дорожек бесплатно при регистрации на рассылку",
-    "importance": 2,
-    "hashtags": [
-     "daw",
-     "запись",
-     "микширование",
-     "macos",
-     "бесплатно"
-    ],
-    "reason": "DAW-приложение от неизвестного разработчика"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798559203.1429584
-  },
-  "1627595a04ae1764": {
-   "id": "1627595a04ae1764",
-   "title": "1894 Salon Grand Piano: Free Virtual Instrument Samples A 130-Year-Old Blüthner Grand",
-   "url": "https://www.synthtopia.com/content/2026/12/29/1894-salon-grand-piano-free-virtual-instrument-samples-a-130-year-old-bluthner-grand/",
-   "source": "Synthtopia",
-   "summary": "Noah-Benedikt Hahn’s free 1894 Salon Grand Piano samples a restored Blüthner Model 6, with more than 1,300 samples, detailed performance controls and standalone operation.… Read More 1894 Salon Grand Piano: Free Virtual Instrument Samples A 130-Year-Old Blüthner Grand",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/fre-salon-grand-piano-vst.jpg",
-   "ts": 1798552805,
-   "reason": "неизвестный разработчик",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "noah-benedikt hahn 1894 salon grand piano",
-    "title": "1894 Salon Grand Piano: бесплатное виртуальное пианино по сэмплам Blüthner Model 6",
-    "summary": "Бесплатный виртуальный инструмент на основе сэмплов отреставрированного рояля Blüthner Model 6 1894 года выпуска из Лейпцига. Записан с сохранением струн Aliquot, которые добавляют симпатическое резонирование в верхнем регистре. Библиотека содержит более 1300 сэмплов 24 бит, пять слоёв динамики и три round robin, а также звуки молоточков, отпускания и педалей. Доступны VST3 (Windows, macOS), AU (macOS) и standalone. Для использования в личных и коммерческих проектах не требует роялти, перепродажа и распространение запрещены.",
-    "price": "бесплатно",
-    "importance": 2,
-    "hashtags": [
-     "vst",
-     "бесплатно",
-     "фортепиано",
-     "сэмплы"
-    ],
-    "reason": "неизвестный разработчик"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798559207.0538168
-  },
   "09ba05b6e731784f": {
    "id": "09ba05b6e731784f",
    "title": "RESON – six resonators, one keyboard | for TrimUI & Anbernic handhelds",
@@ -3072,6 +2927,70 @@
    "reported": true,
    "approved": false,
    "at": 1798798937.7196248
+  },
+  "f94719ddfbd11609": {
+   "id": "f94719ddfbd11609",
+   "title": "Live Sampling And Granular Processing On The FM-1 (Sneak Preview)",
+   "url": "https://www.synthtopia.com/content/2027/01/01/live-sampling-and-granular-processing-on-the-fm-1-sneak-preview/",
+   "source": "Synthtopia",
+   "summary": "RaspiAudio’s second MF2 Blue Board video demonstrates live sampling with SLOOP’s granulator and details the ESP32-S3 motherboard upgrade planned for the M-VAVE FM-1.… Read More Live Sampling And Granular Processing On The FM-1 (Sneak Preview)",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/raspiaudio-mf2-blue-board.jpg.webp",
+   "ts": 1798809245,
+   "reason": "прототип, не релиз",
+   "a": {
+    "relevant": false,
+    "reason": "прототип, не релиз",
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "raspiaudio mf2 blue board",
+    "brand": "raspiaudio",
+    "title": "RaspiAudio MF2 Blue Board: замена платы для M-VAVE FM-1 на ESP32-S3",
+    "summary": "Независимый проект RaspiAudio, плата-замена материнской платы мини-синтезатора M-VAVE FM-1 на платформу ESP32-S3. Обещаны 8 МБ PSRAM, 16 МБ флеш-памяти, microSD, Wi-Fi, Bluetooth LE, встроенный микрофон и акселерометр. В демонстрации показана запись звука и проигрывание через гранулятор SLOOP, но плата пока находится в стадии прототипа и не протестирована в корпусе FM-1.",
+    "price": "ориентировочно US$49.90 за плату без синтезатора, релиз ожидается в конце января 2027 года",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "семплер",
+     "миди",
+     "гранулятор",
+     "esp32"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798818580.320836
+  },
+  "1ee949659de56ce5": {
+   "id": "1ee949659de56ce5",
+   "title": "Starsky Carr Intros FOLD Bundle Of Prophet-6, OB-6 And Trigon-6 Software Synths",
+   "url": "https://www.synthtopia.com/content/2027/01/01/starsky-carr-fold-bundle-software-synths/",
+   "source": "Synthtopia",
+   "summary": "Starsky Carr’s FOLD Bundle pairs Prophet-6, OB-6 and Trigon-6-inspired software synths with patch generation, sequencing, librarian tools and SysEx transfer to compatible hardware.… Read More Starsky Carr Intros FOLD Bundle Of Prophet-6, OB-6 And Trigon-6 Software Synths",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/03-Threefold-OldSchool.webp",
+   "ts": 1798811221,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "kind": "release",
+    "category": "software",
+    "product_key": "starskyphonic fold bundle",
+    "title": "StarskyPhonic FOLD: эмуляции Prophet-6, OB-6 и Trigon-6 в одном пакете",
+    "summary": "Starsky Carr выпустил пакет FOLD Bundle из трёх виртуальных аналоговых синтезаторов: TwoFold (по мотивам Sequential Prophet-6), SixFold (по мотивам Oberheim OB-6) и ThreeFold (по мотивам Sequential Trigon-6). Инструменты основаны на измерениях и сравнении оригинального железа. Дополнительно есть генератор патчей, библиотекарь, редактор секвенсора, несколько вариантов раскладки интерфейса, до 12 голосов полифонии и передача патчей SysEx с совместимыми аппаратными синтезаторами. Разработка независимая, без связи с Sequential и Oberheim.",
+    "price": "£90 (обычная цена £120), продажа у Starsky Carr",
+    "importance": 3,
+    "hashtags": [
+     "синтезатор",
+     "vst",
+     "аналог",
+     "sequential",
+     "oberheim"
+    ],
+    "brand": "starskyphonic",
+    "reason": ""
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798818589.1983943
   }
  },
  "stats": {
@@ -3106,16 +3025,16 @@
    "posts": 3
   },
   "2027-01-01": {
-   "usd": 0.007703,
-   "calls": 10,
-   "posts": 0
+   "usd": 0.010243,
+   "calls": 13,
+   "posts": 1
   }
  },
  "last_stats": "2027-01-01",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"244aad1bb45084cf4a4d9ed52d59cee7\"",
-   "lm": "Fri, 01 Jan 2027 13:11:03 GMT"
+   "etag": "W/\"4f1b11d4eb779429b04eee083a4beac5\"",
+   "lm": "Fri, 01 Jan 2027 13:47:01 GMT"
   },
   "MATRIXSYNTH": {
    "etag": "W/\"072984670a63dd6bc7b6b00f7bcc90586034698cdada2a41f2d3e6287cb09700\"",
@@ -3134,8 +3053,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798799583-0\"",
-   "lm": "Fri, 01 Jan 2027 10:33:03 GMT"
+   "etag": "\"1798810384-0\"",
+   "lm": "Fri, 01 Jan 2027 13:33:04 GMT"
   },
   "Production Expert": {
    "etag": "W/\"bd914de69cf2d2609e4f440597142742\"",
@@ -3147,11 +3066,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 11:44:02 GMT"
+   "lm": "Fri, 01 Jan 2027 15:15:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 11:44:02 GMT"
+   "lm": "Fri, 01 Jan 2027 15:15:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"239b7baea82e0e1a882331f487ee7ea2\"",
@@ -3171,6 +3090,7 @@
   "ujam": "2026-12-30",
   "melatonin": "2026-12-30",
   "arturia": "2026-12-30",
-  "dubspot": "2026-12-31"
+  "dubspot": "2026-12-31",
+  "discodsp": "2027-01-01"
  }
 }
