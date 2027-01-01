@@ -740,7 +740,13 @@
   "22cf5913960c75ab": 1798753946.6807172,
   "2ad1c428e12cb7d8": 1798753946.6807172,
   "5419a25097ba7587": 1798753946.6807172,
-  "0b726bf8aa42df18": 1798753946.6807172
+  "0b726bf8aa42df18": 1798753946.6807172,
+  "3b0cd3aee0f618a7": 1798771423.511426,
+  "16a45b559b334678": 1798771423.511426,
+  "fbd7a51fbf1ef458": 1798771423.511426,
+  "5a9d5b61a85a59d4": 1798771423.511426,
+  "0ad7f69c726d1ae3": 1798771423.511426,
+  "4b83bbd8f093a160": 1798771423.511426
  },
  "recent": [
   {
@@ -1036,316 +1042,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "935adcdfa4613a74": {
-   "id": "935adcdfa4613a74",
-   "title": "Hens Hensen Intros SyncTune, An ARA Plug-In For Vocal Tuning, Timing And Comping",
-   "url": "https://www.synthtopia.com/content/2026/12/28/hens-hensen-intros-synctune-an-ara-plug-in-for-vocal-tuning-timing-and-comping/",
-   "source": "Synthtopia",
-   "summary": "Hens Hensen is developing SyncTune, an ARA vocal plug-in that combines pitch correction, timing alignment and comping, alongside separate tuning and choir tools.… Read More Hens Hensen Intros SyncTune, An ARA Plug-In For Vocal Tuning, Timing And Comping",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/see-graph-editor.jpg",
-   "ts": 1798490834,
-   "reason": "неизвестный разработчик, плагин в разработке",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "hens hensen synctune",
-    "title": "Hens Hensen SyncTune: ARA-плагин для вокала с питчингом, таймингом и комппингом",
-    "summary": "SyncTune анализирует несколько вокальных дублей, находит общие ноты и тайминг слогов, выравнивает записи и помогает выбрать лучшие фразы. Оставшиеся дубли можно использовать для создания вокальных дублей, а ИИ-процесс обучается строю певца. Работает как ARA-расширение в совместимых DAW, версия для Mac находится в разработке, поддержка Windows и Pro Tools запланирована.",
-    "price": "Набор SyncTune, FastTune и ChoirTune во время вводной цены 249 € (обычно 399 €), пробный период 14 дней; страница SyncTune пока указана как «скоро»",
-    "importance": 2,
-    "hashtags": [
-     "вокал",
-     "ara",
-     "питчкоррекция",
-     "vst",
-     "плагин"
-    ],
-    "reason": "неизвестный разработчик, плагин в разработке"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798496593.9800417
-  },
-  "4a5c24e89ded1049": {
-   "id": "4a5c24e89ded1049",
-   "title": "JIANT ROOM: Turn Your Phone Into an Instrument | Physical Modeling Groovebox",
-   "url": "https://www.matrixsynth.com/2026/12/jiant-room-turn-your-phone-into.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by JIANT \"JIANT ROOM is an instrument for Android: a physical modeling groovebox with a sampler and multitrack, where everything is played with your finger. 📱 JIANT ROOM: https://jiantsound.gumroad.com/l/xakqp 🆓 Try it for free: https://jiantsound.gumroad.com/l/otpvtq 🎁 Buy it now and get the Windows and Linux VST3 plugin free when it comes out. I spent years building hardware:",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vZDABxi575EQcWm_HKLAf5tBDne8iNECbPLf9urmUSklmH2gsxdcVxNGYe5zhNjcAtrAmABbHa-weM1tjT6eHFXdRdiZj4fCjyCxB0rrqJMZ1l1g=w1200-h630-n-k-no-nu",
-   "ts": 1798495343,
-   "reason": "дебютный софт неизвестного разработчика",
-   "a": {
-    "relevant": false,
-    "kind": "release",
-    "category": "software",
-    "product_key": "jiant room",
-    "title": "JIANT ROOM: физически моделируемый грувбокс с семплером для Android",
-    "summary": "JIANT ROOM — приложение для Android: грувбокс с физическим моделированием, семплером и мультитрекером, которым управляют пальцами на экране телефона. Для Windows и Linux обещан VST3-плагин, который получают бесплатно при покупке приложения. Есть бесплатная пробная версия.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "грувбокс",
-     "семплер",
-     "физмоделирование",
-     "android",
-     "vst"
-    ],
-    "reason": "дебютный софт неизвестного разработчика"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798496619.5299754
-  },
-  "839d09fc3f1ed7ce": {
-   "id": "839d09fc3f1ed7ce",
-   "title": "Zerosize Audio Gizmo: an Ensoniq Fizmo Synthesizer emulator",
-   "url": "https://synthanatomy.com/2026/12/zerosize-audio-gizmo-an-ensoniq-fizmo-synthesizer-emulator.html",
-   "source": "Synth Anatomy",
-   "summary": "Zerosize Audio Gizmo is a new ROM emulator plugin for the Ensoniq Fizmo Transwave Synthesizer for macOS, Linux, and Windows. At Christmas, The Usual Suspects (TUS) released three emulators. Along with the long-awaited Supernova II [...] The post Zerosize Audio Gizmo: an Ensoniq Fizmo Synthesizer emulator appeared first on SYNTH ANATOMY .",
-   "image": "https://synthanatomy.com/wp-content/uploads/2026/12/zerosize-audio-Gizmo.jpg",
-   "ts": 1798496184,
-   "reason": "дебютный плагин неизвестного разработчика",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "zerosize audio gizmo",
-    "title": "Zerosize Audio Gizmo: эмулятор синтезатора Ensoniq Fizmo в бета-версии",
-    "summary": "Zerosize Audio выпустила бесплатный бета-эмулятор Ensoniq Fizmo, синтезатора 1998 года с transwave-синтезом. Плагин работает как VST3, AU и CLAP на macOS, Linux и Windows и требует оригинальный ROM, а волновые таблицы в нём воссозданы. Функции повторяют оригинал: 48 голосов с 4 партиями, два осциллятора на голос, фильтр, LFO, три многосегментные огибающие, матрица модуляций, мульти-эффекты и арпеджиатор.",
-    "price": "бесплатно, бета-версия на GitHub",
-    "importance": 2,
-    "hashtags": [
-     "vst",
-     "бесплатно",
-     "синтезатор",
-     "эмулятор",
-     "ensoniq"
-    ],
-    "reason": "дебютный плагин неизвестного разработчика"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798496629.1548903
-  },
-  "d40d01dc968e3364": {
-   "id": "d40d01dc968e3364",
-   "title": "PlantsSystem-RHIZOME",
-   "url": "https://www.matrixsynth.com/2026/12/plantssystem-rhizome.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by plantssystem \"RHIZOME, a new instrument I made for the KORG nanoKONTROL2. It runs in the web browser. RHIZOME is built around eight resonating 'roots' connected in a ring, so each one can excite its neighbors. Sliders pour 'water' into the roots to make them sound Knobs set the pitch, snapped to one of five scales S plucks, and M switches between four behaviors: drops, rhythm,",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sYD80L0E8NuWnrekUbqCAVMPMZJhd2TFvG_x7XbiSu5667wqSpqd5S4RrfXrOFEOHJDGAsEo_8gXKOK3MLbrYXhoYwGU-Y4AF8pcy-1FOfm__9hg=w1200-h630-n-k-no-nu",
-   "ts": 1798496278,
-   "reason": "хобби-проект в браузере",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "software",
-    "product_key": "plantssystem rhizome",
-    "title": "PlantsSystem RHIZOME: браузерный инструмент на восьми резонирующих «корнях»",
-    "summary": "RHIZOME — браузерный инструмент, созданный автором PlantsSystem для контроллера KORG nanoKONTROL2. Основа инструмента — восемь резонирующих «корней», соединённых в кольцо, так что каждый может возбуждать соседние. Слайдеры подают «воду» в корни, ручки задают высоту, привязанную к одной из пяти шкал, кнопка S запускает щипок, а M переключает четыре режима поведения: капли, ритм и другие.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "браузер",
-     "экспериментальный",
-     "nanokontrol2",
-     "миди",
-     "бесплатно"
-    ],
-    "reason": "хобби-проект в браузере"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798496632.6894498
-  },
-  "d3633fc425f48ca1": {
-   "id": "d3633fc425f48ca1",
-   "title": "Dropshot Audio releases Smackbox v2.0 with Crossbreed for blending drum kits",
-   "url": "https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70672",
-   "source": "KVR Audio",
-   "summary": "Dropshot Audio has released version 2.0 of Smackbox , its 12-pad drum synth and sequencer, previously called Smackbox V2. The biggest addition is Crossbreed and a much richer factory library of presets. Get a beat going with an acoustic-sounding kit, put a really obnoxious rave kit in the other slot and move the fader. The fader changes the synth parameters of each drum as you go. If you find a snare you really like somewhere between the two kits, you can save just that snare. And you can start with two snares and leave the rest of the kit alone, of course. You can now generate rhythms and var",
-   "image": "https://static.kvraudio.com/i/b/smackbox-2-0-crossbreed.webp",
-   "ts": 1798455491,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "update",
-    "category": "software",
-    "product_key": "dropshot audio smackbox",
-    "title": "Smackbox 2.0 от Dropshot Audio: барабанный синт с режимом Crossbreed",
-    "summary": "Dropshot Audio выпустила версию 2.0 барабанного синтезатора и секвенсора Smackbox на 12 пэдов. Главное нововведение, Crossbreed, позволяет смешивать два кита фейдером, при этом параметры синтеза каждого звука меняются по ходу движения. Добавлены генерация ритмов с индивидуальными таймингом и велосити для каждого пэда, запись движений ручек с редактированием автоматизации и новый браузер. Фабричная библиотека расширена до 50 китов и 619 звуков.",
-    "price": "€79; macOS, Windows, Linux; форматы VST3, CLAP, standalone, AU на macOS. Демо без ограничения по времени, раз в три минуты на три секунды замолкает",
-    "importance": 3,
-    "hashtags": [
-     "драммашина",
-     "синтезатор",
-     "vst",
-     "бесплатно",
-     "секвенсор"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798496632.689571
-  },
-  "ba4408a1622619b3": {
-   "id": "ba4408a1622619b3",
-   "title": "Liquid Sky Sonic Weather Machine: ambient droning and processing in a single plugin (desktop/iPadOS)",
-   "url": "https://synthanatomy.com/2026/12/liquid-sky-sonic-weather-machine-ambient-droning-and-processing-in-a-single-plugin-desktop-ipados.html",
-   "source": "Synth Anatomy",
-   "summary": "Liquid Sky Sonic Weather Machine is a plugin that provides ambient droning and processing in a single plugin for macOS, Windows, and iPadOS. At the end of November, Liquid Sky released a completely overhauled version [...] The post Liquid Sky Sonic Weather Machine: ambient droning and processing in a single plugin (desktop/iPadOS) appeared first on SYNTH ANATOMY .",
-   "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Liquid-Sky-Sonic-Weather-Machine.jpg",
-   "ts": 1798481185,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "release",
-    "category": "software",
-    "product_key": "liquid sky sonic weather machine",
-    "title": "Liquid Sky Sonic Weather Machine: дроун-синт и ambient-процессор в одном плагине",
-    "summary": "Liquid Sky Sonic Weather Machine — синтезатор и эффект для ambient-музыки и дронов в форматах VST3 и AU (macOS, Windows) и как приложение для iPadOS. Встроенный синт UFO Drone имеет 12 независимо настраиваемых осцилляторов и генераторы шума, а процессор включает гранулярный движок, Freeze, Shimmer, реверб SPACE и модуляцию CHAOS. Плагин обрабатывает внешний сигнал или зацикливает файлы WAV, AIFF, FLAC и MP3.",
-    "price": "19,99 € за версию для macOS и Windows; 9,99 € за версию для iPadOS в App Store",
-    "importance": 3,
-    "hashtags": [
-     "vst",
-     "au",
-     "ambient",
-     "дроун",
-     "синтезатор"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798496632.6896198
-  },
-  "66f40216d35651e8": {
-   "id": "66f40216d35651e8",
-   "title": "Ocean Swift releases Pianina Simplistic, a free eclectic-electric piano for the DevOcean Player",
-   "url": "https://www.matrixsynth.com/2026/12/ocean-swift-releases-pianina-simplistic.html",
-   "source": "MATRIXSYNTH",
-   "summary": "\"Ocean Swift has released Pianina Simplistic, a free electric piano for its DevOcean Player. It's modeled from the hammer up, tine or reed, pickup and damper, with no samples, and it plays by touch: soft notes stay round and warm, hard notes bark and bite. Everything sits on one page, with three characters (tine, bell and bass), a sustain pedal and a chorus with a wide Dimension setting. Its 27",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaTeAg7S9EtsKHpmYj9OQ31hzSkERHoJNX-aVWRl-EngRW2Qig2-5LvPTc1aiDh6WlQCOsiT3_D9xWd_TaKsG8s40lU4l7Xh93Y0T_u9nSWshiKpnnrK0V4u8iTGfVWeUP9Da4zW1gnALZfV_F6mi3rmNZYmqTLmRD8XHsZviMINhsaoJrQmCJ/s72-c/OS%20Pianina%20Simplistic%20-%20Face%203840x2140.png",
-   "ts": 1798494272,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "free",
-    "category": "software",
-    "product_key": "ocean swift pianina simplistic",
-    "title": "Ocean Swift выпустила Pianina Simplistic, бесплатное электропиано для DevOcean Player",
-    "summary": "Бесплатное электропиано, смоделированное от молоточка до звукоснимателя и демпфера, без сэмплов. Инструмент реагирует на силу удара: мягкие ноты звучат округло и тепло, жёсткие становятся резкими. На одной странице интерфейса три тембра (tine, bell, bass), педаль сустейна и хорус с широкой настройкой Dimension.",
-    "price": "бесплатно",
-    "importance": 3,
-    "hashtags": [
-     "электропиано",
-     "бесплатно",
-     "vst",
-     "физическоемоделирование",
-     "ocean swift"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798496632.6896617
-  },
-  "68da6aeaa0f823c2": {
-   "id": "68da6aeaa0f823c2",
-   "title": "Free Alternative Firmware Brings New Features To Behringer’s PRO-800 Synth",
-   "url": "https://www.synthtopia.com/content/2026/12/28/free-alternative-firmware-brings-new-features-to-behringers-pro-800-synth/",
-   "source": "Synthtopia",
-   "summary": "An experimental, unofficial firmware project adds two-layer operation, MPE, polyphonic aftertouch, expanded modulation and sequencing to Behringer’s PRO-800 synthesizer, with a browser-based editor and patch tools.… Read More Free Alternative Firmware Brings New Features To Behringer’s PRO-800 Synth",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2023/10/behringer-pro-800.jpg",
-   "ts": 1798497361,
-   "reason": "хобби-проект, неофициальная прошивка",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "hardware",
-    "product_key": "behringer pro-800",
-    "title": "PRO-8000: неофициальная прошивка для Behringer PRO-800 с MPE и двумя слоями",
-    "summary": "Неофициальная бесплатная прошивка PRO-8000 для восьмиголосного аналогового синтезатора Behringer PRO-800, написанная с нуля автором Klaine. Добавляет два слоя с режимами split, stack и MIDI-каналами, поддержку MPE и полифонического эфтертача, секвенсор до 64 шагов и 128 ячеек патчей. Есть браузерный WebMIDI-редактор и банк из 73 пресетов.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "прошивка",
-     "behringer",
-     "midi",
-     "бесплатно"
-    ],
-    "reason": "хобби-проект, неофициальная прошивка"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798511090.7623026
-  },
-  "f72d125aff65714f": {
-   "id": "f72d125aff65714f",
-   "title": "Free Browser Tool Manages Roland TR-8S Samples, Kits & Patterns Over USB",
-   "url": "https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/",
-   "source": "Synthtopia",
-   "summary": "Lihuel Sosa's free WebMIDI tool transfers samples to the Roland TR-8S over USB and adds tools for organizing, backing up and moving Kits and Patterns.… Read More Free Browser Tool Manages Roland TR-8S Samples, Kits & Patterns Over USB",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2019/06/roland-tr-8s.png",
-   "ts": 1798499898,
-   "reason": "утилита неизвестного автора",
-   "a": {
-    "relevant": false,
-    "kind": "free",
-    "category": "software",
-    "product_key": "lihuel sosa tr-8s sample manager",
-    "title": "Бесплатный браузерный менеджер семплов для Roland TR-8S: Kits и Patterns по USB",
-    "summary": "Lihuel Sosa обновил бесплатную браузерную утилиту TR-8S Sample Manager для драм-машины Roland TR-8S. Теперь она умеет создавать резервные копии, упорядочивать и переносить Kits и Patterns, а также загружать семплы по USB без извлечения SD-карты. Работает в Chrome, Edge или Brave локально, без аккаунта и загрузки аудио на сервер.",
-    "price": "Бесплатно",
-    "importance": 2,
-    "hashtags": [
-     "roland",
-     "tr8s",
-     "драммашина",
-     "семплы",
-     "бесплатно"
-    ],
-    "reason": "утилита неизвестного автора"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798511099.11501
-  },
-  "96469739f4119ad4": {
-   "id": "96469739f4119ad4",
-   "title": "Behringer Pro-800 Alternative Firmware Adds MPE & Layers!",
-   "url": "https://www.gearnews.com/behringer-pro-800-synth/",
-   "source": "Gearnews",
-   "summary": "Own a Behringer Pro-800? Then you’re in luck, as Klaine’s Pro-8000 firmware turns it into a powerful beast of a synth. An even beastlier synth! Behringer Pro-800 Behringer Pro-800 Alternative Firmware Clone of Prophet-600 Now Shipping! Pro-800 More Information Behringer Pro-800 Alternative Firmware Earlier this year, Behringer announced that it was making some future products open source . What it didn’t really advertise was that it had already done it for some existing instruments, including the extremely popular Pro-800 . An eight-voice remake of the Sequential Circuits Prophet-600 boosted w",
-   "image": "https://cdn-uploads.gearnews.com/uploads/2023/04/klaine-pro-8000-T.jpg",
-   "ts": 1798507380,
-   "reason": "хобби-проект, неизвестный автор",
-   "a": {
-    "relevant": false,
-    "kind": "update",
-    "category": "software",
-    "product_key": "behringer pro-800",
-    "title": "Прошивка Pro-8000 для Behringer PRO-800: MPE и слои",
-    "summary": "Открытая экспериментальная прошивка Pro-8000 от разработчика Klaine добавляет Behringer PRO-800 два LFO на слой с восемью формами, включая trance gate, и четыре огибающие на голос (ADSR или DAHDSR). Также поддерживаются MPE и полифоническое послекасание. Прошивка доступна бесплатно на GitHub, автор предупреждает о возможном риске для инструмента.",
-    "price": "",
-    "importance": 2,
-    "hashtags": [
-     "синтезатор",
-     "behringer",
-     "прошивка",
-     "mpe",
-     "бесплатно"
-    ],
-    "reason": "хобби-проект, неизвестный автор"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798511110.6055694
-  },
   "9aad818ed490102b": {
    "id": "9aad818ed490102b",
    "title": "XRL Records updates Vox Shine 2 to v2.5.0",
@@ -3367,6 +3063,70 @@
    "reported": true,
    "approved": false,
    "at": 1798753975.6789725
+  },
+  "16a45b559b334678": {
+   "id": "16a45b559b334678",
+   "title": "Patch Grid Adds Visual Patch Editing For Sequential ProphetX And AS-1",
+   "url": "https://www.synthtopia.com/content/2026/12/30/patch-grid-adds-visual-patch-editing-for-sequential-prophetx-and-as-1/",
+   "source": "Synthtopia",
+   "summary": "Patch Grid is a visual patch editor for Sequential ProphetX and AS-1, with customizable grids, sound morphing and randomization, MIDI recall, and optional AI-agent integration.… Read More Patch Grid Adds Visual Patch Editing For Sequential ProphetX And AS-1",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/prophet-editor.jpg",
+   "ts": 1798671589,
+   "reason": "дебютный софт неизвестного разработчика",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "apeirophobe patch grid",
+    "title": "Patch Grid: визуальный редактор патчей для Sequential ProphetX и AS-1",
+    "summary": "Patch Grid — отдельное приложение и плагин для синтезаторов Sequential ProphetX и AS-1. Патчи отображаются как глифы на настраиваемых сетках, с инструментами морфинга, смешивания, мутации и рандомизации. Есть полный редактор, вызов патчей по MIDI-нотам и необязательный MCP-сервер для взаимодействия с ИИ-агентами. Доступен для Mac по принципу «плати сколько хочешь».",
+    "price": "pay-what-you-like, только для Mac",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "плагин",
+     "prophetx",
+     "as1",
+     "бесплатно"
+    ],
+    "brand": "apeirophobe",
+    "reason": "дебютный софт неизвестного разработчика"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798771433.931566
+  },
+  "0ad7f69c726d1ae3": {
+   "id": "0ad7f69c726d1ae3",
+   "title": "ChilledPunks releases CP Studio 2027 - free DAW for Windows",
+   "url": "https://www.kvraudio.com/news/chilledpunks-releases-cp-studio-2027---free-daw-for-windows-70844?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70844",
+   "source": "KVR Audio (free)",
+   "summary": "ChilledPunks has released CP Studio 2027 , Our Brand new DAW for Windows with instruments and effects built in. It is aimed at beatmakers and producers working in styles such as lo-fi, afro, house and reggaeton. CP Studio records, edits and mixes audio and MIDI on an unlimited number of tracks, and it hosts third-party VST3 and CLAP plug-ins. Key Features Linear arrangement and a Session View for working with loops. Step sequencer and pad-based sampler for building beats. Piano roll with a scale mode that highlights the notes of the chosen key. Built-in Lite versions of CP Sound Box, CP Drum B",
+   "image": "https://static.kvraudio.com/i/b/chilledpunks-cp-studio-daw.jpg",
+   "ts": 1798758000,
+   "reason": "дебютный софт неизвестного разработчика",
+   "a": {
+    "relevant": false,
+    "reason": "дебютный софт неизвестного разработчика",
+    "kind": "release",
+    "category": "software",
+    "brand": "chilledpunks",
+    "product_key": "chilledpunks cp studio 2027",
+    "title": "CP Studio 2027 — бесплатная DAW для Windows от ChilledPunks",
+    "summary": "ChilledPunks выпустила CP Studio 2027, DAW для Windows со встроенными инструментами и эффектами, ориентированную на битмейкеров и продюсеров в стилях lo-fi, afro, house и reggaeton. Программа записывает и сводит аудио и MIDI на неограниченном количестве дорожек и поддерживает сторонние плагины VST3 и CLAP. Есть линейная аранжировка, Session View, степ-секвенсор, сэмплер на пэдах, piano roll с режимом подсветки нот выбранной гаммы, а также Lite-версии CP Sound Box, CP Drum Box и 13 эффектов.",
+    "price": "Бесплатно; Premium — EUR 129, Complete — EUR 199 (с учётом НДС); пробный период 3 дня",
+    "importance": 2,
+    "hashtags": [
+     "daw",
+     "секвенсор",
+     "битмейкинг",
+     "windows",
+     "бесплатно"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798771448.9473348
   }
  },
  "stats": {
@@ -3399,17 +3159,22 @@
    "usd": 0.032447,
    "calls": 43,
    "posts": 3
+  },
+  "2027-01-01": {
+   "usd": 0.004194,
+   "calls": 5,
+   "posts": 0
   }
  },
  "last_stats": "2026-12-31",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"14a7bd7f354d468eb725ab8b3e42e6a4\"",
-   "lm": "Thu, 31 Dec 2026 20:40:36 GMT"
+   "etag": "W/\"8da4e67b0801525b42726a69e186169c\"",
+   "lm": "Thu, 31 Dec 2026 23:50:13 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"73017a4222d558969ba6159e878aae18c4c6ceeae6f94cdcf77acad1a85fa840\"",
-   "lm": "Thu, 31 Dec 2026 21:43:47 GMT"
+   "etag": "W/\"d57da09db3608abb6125504e24b356e1f3025b1cbd478e41727ea1d3ead126b2\"",
+   "lm": "Fri, 01 Jan 2027 02:37:49 GMT"
   },
   "Gearnews": {
    "etag": "W/\"f20f3b94cbeaa2adfc3035d908211a86\"",
@@ -3424,8 +3189,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798745548-0\"",
-   "lm": "Thu, 31 Dec 2026 19:32:28 GMT"
+   "etag": "\"1798767173-0\"",
+   "lm": "Fri, 01 Jan 2027 01:32:53 GMT"
   },
   "Production Expert": {
    "etag": "W/\"78381be67e1a1115e53aa4cd31010bbe\"",
@@ -3437,11 +3202,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 16:41:02 GMT"
+   "lm": "Thu, 31 Dec 2026 23:00:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Thu, 31 Dec 2026 16:41:02 GMT"
+   "lm": "Thu, 31 Dec 2026 23:00:03 GMT"
   },
   "Rekkerd": {
    "etag": "\"5856a28a3ee0453909883285c047b5fc\"",
