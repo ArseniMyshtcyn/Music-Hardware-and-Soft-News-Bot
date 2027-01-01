@@ -760,7 +760,19 @@
   "347eaa8b5f1f469b": 1798818566.663381,
   "910443432bd1f3af": 1798820512.9495385,
   "f24467eadc580f97": 1798820512.9495385,
-  "e43e22765895023e": 1798820512.9495385
+  "e43e22765895023e": 1798820512.9495385,
+  "3dbefc762bb8c294": 1798831324.6082387,
+  "109598b8f7f362f8": 1798831324.6082387,
+  "b4c644b959bea53e": 1798831324.6082387,
+  "9069bb81cd54d089": 1798831324.6082387,
+  "7d0052711f8e281c": 1798831324.6082387,
+  "c56c23be46f57e31": 1798831324.6082387,
+  "a1b9f66c0a0135df": 1798831324.6082387,
+  "52583e7599043112": 1798831324.6082387,
+  "7919eb5d3a4387f7": 1798831324.6082387,
+  "1db15a615e28bcab": 1798831324.6082387,
+  "edb9776f887c647c": 1798831324.6082387,
+  "7f8946171f87330e": 1798831324.6082387
  },
  "recent": [
   {
@@ -1007,6 +1019,21 @@
    "key": "arturia minilab 3",
    "title": "openlab firmware arturia minilab 3 browser based emulator",
    "ts": 1798820536.0944877
+  },
+  {
+   "key": "m-vave fm-1",
+   "title": "tapes brings steve reich inspired phasing to m vave fm 1",
+   "ts": 1798831364.57384
+  },
+  {
+   "key": "hell modular east coast vco",
+   "title": "modules from hell look awesome sound massive",
+   "ts": 1798831369.0826983
+  },
+  {
+   "key": "home bake instruments harmonics",
+   "title": "harmonics v2 0 10種類の音色紹介 10 sound types demo home bake instruments",
+   "ts": 1798831373.782499
   }
  ],
  "deals": [],
@@ -1033,37 +1060,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "09ba05b6e731784f": {
-   "id": "09ba05b6e731784f",
-   "title": "RESON – six resonators, one keyboard | for TrimUI & Anbernic handhelds",
-   "url": "https://www.matrixsynth.com/2026/12/reson-six-resonators-one-keyboard-for.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by grosserd You can find the Trimui Brick on Amazon One melody, six different bodies. RESON hands every note to the next of its six voices, and each voice can be something else: a low bowl in the middle, a plucked string on the left, an FM bell on the right, a harp, a string chord, a string with reverb. All at the same time, each with its own sound and its own place in the stereo",
-   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sPL5NLSxqwj3xwTHtJsZw1QFSxQIxyrYXb2nBNxcZqw6FdJc7Ww2_mZXmOuuJA59TNzfVZOGMIThIBCn50vxCVxRxtc4O37ToCwfJU_Df9Z3nA=w1200-h630-n-k-no-nu",
-   "ts": 1798564963,
-   "reason": "музыкальное приложение для игровой консоли",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "software",
-    "product_key": "reson trimui brick",
-    "title": "RESON – six resonators, one keyboard для TrimUI и Anbernic",
-    "summary": "RESON распределяет каждую ноту между шестью голосами, и каждый голос может звучать по-своему: низкая чаша, щипковая струна, FM-колокол, арфа, струнный аккорд или струна с реверберацией. Голоса звучат одновременно, каждый занимает своё место в стерео.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "синтезатор",
-     "приложение",
-     "консоль",
-     "резонаторы",
-     "TrimUI"
-    ],
-    "reason": "музыкальное приложение для игровой консоли"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798572162.1689014
-  },
   "d89491c09b92daf3": {
    "id": "d89491c09b92daf3",
    "title": "13 synth engines in one app: TONAUT for iPhone, iPad and Mac",
@@ -2999,6 +2995,38 @@
    "reported": true,
    "approved": false,
    "at": 1798818589.1983943
+  },
+  "edb9776f887c647c": {
+   "id": "edb9776f887c647c",
+   "title": "Flokt Sequin Glints - Short grains sewn over sound plugin",
+   "url": "https://www.matrixsynth.com/2027/01/flokt-sequin-glints-short-grains-sewn.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by e y l v y https://apps.apple.com/us/app/flokt-s... Flokt: Sequin Glints\",\"description\":\"Flokt sews sequins over your sound. Short grains of what you play glint whenever your playing moves the fabric: an arpeggio showers glitter, a held chord shimmers now and then.Open the Flokt app on iPhone or iPad and play an instrument or a microphone through it, or use it as an Audio Unit (",
+   "image": "https://img.youtube.com/vi/1x1q-jaw8HE/default.jpg",
+   "ts": 1798829667,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "flokt sequin glints",
+    "title": "Flokt Sequin Glints: гранулярный эффект для iOS и Audio Unit",
+    "summary": "Flokt Sequin Glints превращает звук в короткие гранулы, которые вспыхивают при игре: арпеджио рассыпает блёстки, удерживаемый аккорд мерцает время от времени. Работает как приложение для iPhone и iPad с инструментом или микрофоном на входе, а также как Audio Unit-плагин.",
+    "price": "",
+    "importance": 2,
+    "hashtags": [
+     "гранулярный",
+     "эффект",
+     "ios",
+     "audiounit",
+     "плагин"
+    ],
+    "brand": "flokt",
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798831357.1949763
   }
  },
  "stats": {
@@ -3033,24 +3061,24 @@
    "posts": 3
   },
   "2027-01-01": {
-   "usd": 0.013018,
-   "calls": 16,
-   "posts": 2
+   "usd": 0.018307,
+   "calls": 23,
+   "posts": 5
   }
  },
  "last_stats": "2027-01-01",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"bb6bfaa10cedaa1634e53deb12f0c6b2\"",
-   "lm": "Fri, 01 Jan 2027 16:02:27 GMT"
+   "etag": "W/\"e81490143f8115bb6fa752fda8635c01\"",
+   "lm": "Fri, 01 Jan 2027 18:04:34 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"072984670a63dd6bc7b6b00f7bcc90586034698cdada2a41f2d3e6287cb09700\"",
-   "lm": "Fri, 01 Jan 2027 08:58:31 GMT"
+   "etag": "W/\"130c05dbd696974c1d977711e9c44b951e133ce9346c99124cb5234d67119237\"",
+   "lm": "Fri, 01 Jan 2027 19:15:30 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"c52571b1c3f1bc540f9d3b19078dc7d8\"",
-   "lm": "Fri, 01 Jan 2027 07:00:02 GMT"
+   "etag": "W/\"fd906944713b7b8c20270728435de772\"",
+   "lm": "Fri, 01 Jan 2027 17:00:02 GMT"
   },
   "CDM": {
    "etag": "\"411d6345e6dd52ded2a5f75d719b0081\"",
@@ -3061,8 +3089,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798810384-0\"",
-   "lm": "Fri, 01 Jan 2027 13:33:04 GMT"
+   "etag": "\"1798821193-0\"",
+   "lm": "Fri, 01 Jan 2027 16:33:13 GMT"
   },
   "Production Expert": {
    "etag": "W/\"bd914de69cf2d2609e4f440597142742\"",
@@ -3085,8 +3113,8 @@
    "lm": "Fri, 01 Jan 2027 06:30:40 GMT"
   },
   "Bedroom Producers Blog": {
-   "etag": "W/\"66abaf7f3524b0a651684e2ae95ca56b\"",
-   "lm": "Fri, 01 Jan 2027 11:17:54 GMT"
+   "etag": "W/\"99a20efcd9f2e64c83dd2b18c91cbd9f\"",
+   "lm": "Fri, 01 Jan 2027 17:20:20 GMT"
   },
   "Synth Anatomy": {
    "etag": "W/\"9e7b90bd8ff2171c9e17380315b0321a\"",
