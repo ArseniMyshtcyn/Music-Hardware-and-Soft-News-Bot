@@ -786,29 +786,18 @@
   "69b5951b4b2c1bc2": 1798841707.1416342,
   "4d77dc89c541bcfa": 1798841707.1416342,
   "b2e914ab60711657": 1798841707.1416342,
-  "e43be7f59a14fe95": 1798841707.1416342
+  "e43be7f59a14fe95": 1798841707.1416342,
+  "72bf71835b60a181": 1798857762.0888615,
+  "3a20bb836c23a04e": 1798857762.0888615,
+  "6fff01fb33527e05": 1798857762.0888615,
+  "f66f173efbd9bca8": 1798857762.0888615,
+  "ce75832bae454c53": 1798857762.0888615,
+  "37b2deaf538b711f": 1798857762.0888615,
+  "3d886c4923b382b3": 1798857762.0888615,
+  "37dbf75a30ca758a": 1798857762.0888615,
+  "e7c8574f161c8d83": 1798857762.0888615
  },
  "recent": [
-  {
-   "key": "pointless audio dustglass",
-   "title": "dustglass free granular delay built code from mutable instruments beads",
-   "ts": 1798242626.455307
-  },
-  {
-   "key": "felipe leitão evolving string chords",
-   "title": "play string chords one finger in filipe leitão s free kontakt player library",
-   "ts": 1798242634.4739015
-  },
-  {
-   "key": "surge xt",
-   "title": "surge xt synthesizer updated 551 patches two effects",
-   "ts": 1798242646.1003478
-  },
-  {
-   "key": "xfer shrub",
-   "title": "shrub xfer s free alternative to serum back as vst3 plugin",
-   "ts": 1798242653.3342886
-  },
   {
    "key": "behringer mutator",
    "title": "behringer mutator dual analog filter to preorder",
@@ -1053,6 +1042,11 @@
    "key": "midiphy loopa v3",
    "title": "introducing midiphy loopa v3 expandable expression sequencer",
    "ts": 1798841764.1233385
+  },
+  {
+   "key": "mysynthesizers minixpander",
+   "title": "minixpander puts five classic synths in usb c stick",
+   "ts": 1798857807.6088004
   }
  ],
  "deals": [],
@@ -1079,100 +1073,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "94740aa4f7da77ee": {
-   "id": "94740aa4f7da77ee",
-   "title": "Ziggy Calibration Choir",
-   "url": "https://www.matrixsynth.com/2026/12/ziggy-calibration-choir.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Joel Davel \"Is this an alien invasion? Many Ziggy production units are currently going through built in calibration routines to contain the energy in these analog electronics to the levels and frequencies that mere humans can handle. This is what that sounds like. I call it the Ziggy Calibration Choir ©Dan McAnulty 2026 (Since Dan wrote the calibration firmware) arr. Joel Davel",
-   "image": "https://img.youtube.com/vi/rPyk0i5BENw/default.jpg",
-   "ts": 1798593021,
-   "reason": "видео без описания продукта",
-   "a": {
-    "relevant": false,
-    "kind": "other",
-    "category": "hardware",
-    "product_key": "ziggy",
-    "title": "Ziggy Calibration Choir: запись калибровочных процедур аналоговых устройств Ziggy",
-    "summary": "Видео показывает звучание встроенных процедур калибровки, которые проходят многие устройства Ziggy. Калибровка приводит энергию аналоговой электроники к заданным уровням и частотам. Прошивку калибровки написал Dan McAnulty, аранжировка Joel Davel.",
-    "price": "",
-    "importance": 1,
-    "hashtags": [
-     "ziggy",
-     "аналог",
-     "видео",
-     "калибровка"
-    ],
-    "brand": "ziggy",
-    "reason": "видео без описания продукта"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798598573.987377
-  },
-  "f3065df4ba6e8b8e": {
-   "id": "f3065df4ba6e8b8e",
-   "title": "COPRIMIA Pairs Subharmonic Synthesis With Polyrhythmic Sequencing On iPhone And iPad",
-   "url": "https://www.synthtopia.com/content/2026/12/29/coprimia-pairs-subharmonic-synthesis-with-polyrhythmic-sequencing-on-iphone-and-ipad/",
-   "source": "Synthtopia",
-   "summary": "Trambustissimo’s COPRIMIA combines six-tone subharmonic synthesis, two four-step pitch sequencers and four clock dividers in a patchable iPhone and iPad instrument, with standalone and AUv3 support.… Read More COPRIMIA Pairs Subharmonic Synthesis With Polyrhythmic Sequencing On iPhone And iPad",
-   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/COPRIMIA-iPad-jam-main-panel.jpg",
-   "ts": 1798585303,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "release",
-    "category": "software",
-    "product_key": "trambustissimo coprimia",
-    "title": "COPRIMIA: патчевый синтезатор с субгармониками и полиритмами для iPhone и iPad",
-    "summary": "COPRIMIA — патчевый синтезатор для iPhone и iPad от Alessandro Guardascione (Trambustissimo), вдохновлённый Moog Subharmonicon. Два осциллятора формируют шесть тонов за счёт двух субгармонических голосов на каждый, два независимых четырёхшаговых секвенсора управляют нотами, а четыре генератора ритма делят общий клок до 1–16 и могут направляться на любой секвенсор. Коммутация на 32 гнезда, фильтр, семь слотов полного состояния и AUv3-формат.",
-    "price": "Для iPhone и iPad (standalone и AUv3) — $7.99; отдельная версия VST3 и standalone для macOS и Windows доступна, цена в тексте не указана",
-    "importance": 3,
-    "hashtags": [
-     "синтезатор",
-     "полиритмы",
-     "ios",
-     "au",
-     "плагин"
-    ],
-    "brand": "trambustissimo",
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798598588.0879235
-  },
-  "5187f80026067491": {
-   "id": "5187f80026067491",
-   "title": "Dhrone: Drone Synth Plugin for Ableton Live | 14 Engines for Techno & Ambient",
-   "url": "https://www.matrixsynth.com/2026/12/dhrone-drone-synth-plugin-for-ableton.html",
-   "source": "MATRIXSYNTH",
-   "summary": "video upload by Thoow \"Thoow Dhrone is a drone synthesizer plugin for techno, ambient and experimental music. One note becomes a living sound: it drifts, breathes and tears open, over seconds or many minutes.▶ Get Dhrone: https://www.thoow.com/plugins/dhrone/Introductory price €49 until January 15, 2027. After that €59.What you get:• 14 engines, from soft pads and choirs to harsh, distorted",
-   "image": "https://img.youtube.com/vi/mgNN7CFgCes/default.jpg",
-   "ts": 1798592903,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "release",
-    "category": "software",
-    "product_key": "thoow dhrone",
-    "brand": "thoow",
-    "title": "Dhrone — drone-синт (VST/AU) с 14 движками для техно и эмбиента",
-    "summary": "Dhrone — плагин-синтезатор для дроновых звуков в техно, эмбиенте и экспериментальной музыке. Одна нота превращается в живой звук, который дрейфует, «дышит» и раскрывается за секунды или несколько минут. В наборе 14 движков: от мягких пэдов и хоров до жёстких искажённых тембров.",
-    "price": "Вводная цена €49 до 15 января 2027 года, далее €59",
-    "importance": 3,
-    "hashtags": [
-     "синтезатор",
-     "vst",
-     "техно",
-     "эмбиент"
-    ],
-    "reason": ""
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798598588.088003
-  },
   "282af3e81babf999": {
    "id": "282af3e81babf999",
    "title": "APU Software updates Loudness Series to v7.0.1",
@@ -2892,6 +2792,229 @@
    "reported": true,
    "approved": false,
    "at": 1798841757.4997752
+  },
+  "3a20bb836c23a04e": {
+   "id": "3a20bb836c23a04e",
+   "title": "Wavsen Mix Delivery and Approval Platform updated to v2.4.2",
+   "url": "https://www.kvraudio.com/news/wavsen-mix-delivery-and-approval-platform-updated-to-v2-4-2-70950?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70950",
+   "source": "KVR Audio (free)",
+   "summary": "Wavsen , the mix delivery and client intake / approval platform for music producers and engineers, has been updated to version 2.4.2. With Boombox.io no longer available, we're offering a new place for artists, producers, and engineers to collaborate, share files, and get more out of their storage. Updates in version 2.4.2 Added project collaboration drive features to the user dashboard under the new Collab tab. Added lossless WAV playback as an option for track versions on Pro and Studio plans. Redesigned user dashboard navigation, replacing horizontal main tabs with a sidebar on desktop and ",
+   "image": "https://static.kvraudio.com/i/b/social-og.jpg",
+   "ts": 1798831081,
+   "reason": "веб-сервис, не плагин и не инструмент",
+   "a": {
+    "relevant": false,
+    "kind": "update",
+    "category": "software",
+    "product_key": "wavsen mix delivery and approval platform",
+    "title": "Wavsen Mix Delivery and Approval Platform обновлена до v2.4.2",
+    "summary": "Wavsen, веб-платформа для передачи миксов и согласования работ с клиентами, получила версию 2.4.2. В обновлении добавлены раздел Collab с общим диском для проектов, воспроизведение без потерь WAV для версий треков на тарифах Pro и Studio и новая навигация в личном кабинете. Также обновлён дизайн карточек в каталоге исполнителей и страниц портфолио.",
+    "price": "",
+    "importance": 1,
+    "hashtags": [
+     "веб-сервис",
+     "обновление",
+     "миксы",
+     "студия"
+    ],
+    "brand": "wavsen",
+    "reason": "веб-сервис, не плагин и не инструмент"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798857772.523693
+  },
+  "6fff01fb33527e05": {
+   "id": "6fff01fb33527e05",
+   "title": "Gnomad 2.0 Turns The M-VAVE FM-1 Into A Kid-Friendly Synth",
+   "url": "https://www.synthtopia.com/content/2027/01/01/gnomad-2-0-turns-the-m-vave-fm-1-into-a-kid-friendly-synth/",
+   "source": "Synthtopia",
+   "summary": "Gnomad 2.0 gives the M-VAVE FM-1 a playful, picture-driven interface, a singing gnome, 57 sounds, built-in grooves and looping tools.… Read More Gnomad 2.0 Turns The M-VAVE FM-1 Into A Kid-Friendly Synth",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/gnomad-synthesizer-for-kids.jpg",
+   "ts": 1798843225,
+   "reason": "хобби-проект от неизвестного разработчика",
+   "a": {
+    "relevant": false,
+    "kind": "free",
+    "category": "software",
+    "product_key": "m-vave fm-1 gnomad 2.0",
+    "title": "Gnomad 2.0: бесплатная прошивка для M-VAVE FM-1 с детской визуальной подачей",
+    "summary": "Gnomad 2.0 — открытая бесплатная прошивка от Kyle Palaniuk для FM-синтезатора M-VAVE FM-1 с упрощённым интерфейсом. В прошивке 57 звуков, пять встроенных грувов, анимированная визуализация барабанов и лупер. Прошивка распространяется под GPL-3.0 и построена на открытой прошивке Felucca от Hügelton Instruments.",
+    "price": "Бесплатно, загрузка со страницы релиза на GitHub; браузерная версия доступна на gnomad.cc",
+    "brand": "palaniuk",
+    "importance": 2,
+    "hashtags": [
+     "прошивка",
+     "синтезатор",
+     "fm",
+     "бесплатно",
+     "opensource"
+    ],
+    "reason": "хобби-проект от неизвестного разработчика"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798857778.5933285
+  },
+  "f66f173efbd9bca8": {
+   "id": "f66f173efbd9bca8",
+   "title": "NoriSynth Offers 124 Free Synthesizers And Audio Tools In Your Web Browser",
+   "url": "https://www.synthtopia.com/content/2027/01/01/norisynth-offers-124-free-synthesizers-and-audio-tools-in-your-web-browser/",
+   "source": "Synthtopia",
+   "summary": "NoriSynth is a free browser-based music studio with 124 synthesizers, drum machines, sequencers and audio tools, generating sound locally with the Web Audio API.… Read More NoriSynth Offers 124 Free Synthesizers And Audio Tools In Your Web Browser",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/norisynth.jpg",
+   "ts": 1798845195,
+   "reason": "неизвестный разработчик, веб-сборка",
+   "a": {
+    "relevant": false,
+    "reason": "неизвестный разработчик, веб-сборка",
+    "kind": "free",
+    "category": "software",
+    "product_key": "norisynth",
+    "brand": "norisynth",
+    "title": "NoriSynth: 124 бесплатных синтезатора и аудиоинструмента в браузере",
+    "summary": "NoriSynth — бесплатная браузерная студия из 124 синтезаторов, драм-машин, секвенсоров и аудиоинструментов. Звук генерируется локально через Web Audio API, установка и регистрация не нужны. В наборе есть субтрактивный, FM, wavetable, гранулярный синтез и физическое моделирование, а также басслайн в стиле TB-303, луппер и инструменты для тренировки слуха.",
+    "price": "бесплатно",
+    "importance": 2,
+    "hashtags": [
+     "синтезатор",
+     "бесплатно",
+     "vst",
+     "драммашина",
+     "браузер"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798857782.0879657
+  },
+  "37b2deaf538b711f": {
+   "id": "37b2deaf538b711f",
+   "title": "STEREO WAVETABLE FILTER - Upcoming EAR Model 11 Evil Twin MKII",
+   "url": "https://www.matrixsynth.com/2027/01/stereo-wavetable-filter-upcoming-ear.html",
+   "source": "MATRIXSYNTH",
+   "summary": "video upload by Peter Grenader \"Dem of my digital stereo wavetable filter\" Peter Grenader is the man behind EAR (Electro Acoustic Research) and formerly Plan b. He has the wavetable filter loaded on the Electrosmith Daisy patch.Init() Programmable Eurorack Module, introduced back in 2022.",
+   "image": "https://img.youtube.com/vi/Sy4W_b0POCM/default.jpg",
+   "ts": 1798847404,
+   "reason": "альфа/бета, не релиз",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "hardware",
+    "product_key": "ear model 11 evil twin mkii",
+    "title": "EAR Model 11 Evil Twin MKII: стерео вейвтейбл-фильтр в демо-видео",
+    "summary": "Питер Гренадер, создатель EAR (Electro Acoustic Research) и бывший Plan B, опубликовал видео с демонстрацией стерео вейвтейбл-фильтра Model 11 Evil Twin MKII. Прототип работает на программируемом Eurorack-модуле Electrosmith Daisy Patch.Init(), который представлен в 2022 году.",
+    "price": "",
+    "importance": 2,
+    "brand": "ear",
+    "reason": "альфа/бета, не релиз",
+    "hashtags": [
+     "вейвтейбл",
+     "фильтр",
+     "eurorack",
+     "EAR",
+     "стерео"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798857792.1889422
+  },
+  "3d886c4923b382b3": {
+   "id": "3d886c4923b382b3",
+   "title": "Sound code skill-up: a sprawling new free Csound website",
+   "url": "https://cdm.link/new-free-csound-website/",
+   "source": "CDM",
+   "summary": "No tool is interwoven with the history of computer music and DSP like Csound and its predecessor MUSIC by Max Mathews. Dr. B's Csound Instrument Library brings together a mind-boggling number of tutorials, compositions, and sound examples. You can start from absolutely zero knowledge and start learning and playing. It all runs in the browser, and it's all free. The post Sound code skill-up: a sprawling new free Csound website appeared first on CDM Create Digital Music .",
+   "image": "https://cdm.link/app/uploads/2027/01/hero-1.jpg",
+   "ts": 1798848506,
+   "reason": "образовательный ресурс, не инструмент",
+   "a": {
+    "relevant": false,
+    "kind": "other",
+    "category": "software",
+    "product_key": "csound instrument library",
+    "title": "Dr. B's Csound Instrument Library: бесплатный сайт с инструментами и уроками по Csound",
+    "summary": "Сайт Dr. B's Csound Instrument Library собирает около 5000 инструментов Csound в классическом и функциональном синтаксисе, с блок-схемами, пояснениями и примерами кода. Есть уроки по методам синтеза, полный текст The Csound Book в интерактивном виде и плагины с GUI, которые можно запускать в браузере или экспортировать как VST3/AU. Всё работает в браузере и доступно бесплатно.",
+    "price": "бесплатно",
+    "importance": 1,
+    "hashtags": [
+     "csound",
+     "обучение",
+     "синтез",
+     "бесплатно",
+     "софт"
+    ],
+    "brand": "csound",
+    "reason": "образовательный ресурс, не инструмент"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798857796.8365302
+  },
+  "37dbf75a30ca758a": {
+   "id": "37dbf75a30ca758a",
+   "title": "Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
+   "url": "https://www.synthtopia.com/content/2027/01/01/fig-sequencer-is-an-eight-track-midi-performance-sequencer-for-ios/",
+   "source": "Synthtopia",
+   "summary": "Fig Sequencer is an eight-track MIDI performance sequencer for iPhone and iPad, with AUv3 support, polymetric patterns, 110 scales, Launchpad integration and tools for arranging complete performances.… Read More Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
+   "image": "https://www.synthtopia.com/wp-content/uploads/2026/12/fig-sequencer-ios.webp",
+   "ts": 1798851078,
+   "reason": "неизвестный разработчик",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "fig audio fig sequencer",
+    "title": "Fig Sequencer: восьмидорожечный MIDI-секвенсор для iOS и iPadOS",
+    "summary": "Fig Sequencer — восьмидорожечный MIDI-секвенсор для iPhone и iPad с поддержкой Mac на Apple silicon. Он совмещает пошаговое редактирование, запуск паттернов и аранжировку песни, работает как отдельное приложение или как AUv3 MIDI-расширение. В каждой из восьми дорожек до 16 паттернов разной длины, с разными направлениями воспроизведения и делениями. Доступны 110 встроенных строев, ties и управляемые через MIDI CC глиссандо.",
+    "price": "$24.99, разовая покупка без подписки и встроенных покупок",
+    "importance": 2,
+    "hashtags": [
+     "секвенсор",
+     "midi",
+     "ios",
+     "auv3",
+     "софт"
+    ],
+    "brand": "fig audio",
+    "reason": "неизвестный разработчик"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798857802.367836
+  },
+  "ce75832bae454c53": {
+   "id": "ce75832bae454c53",
+   "title": "FMJ-Software releases Awave Studio v13.0",
+   "url": "https://www.kvraudio.com/news/fmj-software-releases-awave-studio-v13-0-70951?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70951",
+   "source": "KVR Audio",
+   "summary": "FMJ-Software has updated Awave Studio , their editor and format converter for sampled instruments and all types of audio files. Version 13.0 is a major update, with plenty of new features: New file formats: Reading and writing Steinberg HALion VST 3 programs (.VSTPRESET). Reading HALion 1/2 VST 2 programs and banks (.FXP/.FXB). Reading Propellerheads ReCycle slice formats (.RCY/.REX/.RX2). Reading Yamaha LPC8 compressed waveforms (.Sxx/.Wxx/.Xxx/.Yxx). Reading Korg PA-series compressed waveforms (.PCM). Reading Olympus Standard Play files (.DSS). Reading RealAudio files (.RA/.RM/.RMVB). Readin",
+   "image": "https://static.kvraudio.com/i/b/awmain.1773337690.png",
+   "ts": 1798847188,
+   "reason": "софт, важность 3/5",
+   "a": {
+    "relevant": true,
+    "reason": "",
+    "kind": "update",
+    "category": "software",
+    "product_key": "fmj-software awave studio",
+    "title": "Awave Studio 13.0 — редактор и конвертер сэмплов от FMJ-Software",
+    "summary": "Awave Studio — редактор и конвертер форматов для сэмплированных инструментов и аудиофайлов. Версия 13.0 добавляет поддержку множества новых форматов, включая VST 3 программы HALion, Ableton Sampler и Simpler, MPC, Maschine, Elektron Tonverk и Roland MV-8000. Появились инструментальные эффекты Lo-fi, Stereo width и Rotary speaker, второй фильтр и раздельные настройки LFO, а также поддержка плагинов VST 3.",
+    "price": "",
+    "importance": 3,
+    "hashtags": [
+     "семплер",
+     "конвертер",
+     "vst",
+     "сэмплы",
+     "обновление"
+    ],
+    "brand": "fmj-software"
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798857807.1044323
   }
  },
  "stats": {
@@ -2929,33 +3052,38 @@
    "usd": 0.023841,
    "calls": 31,
    "posts": 6
+  },
+  "2027-01-02": {
+   "usd": 0.006494,
+   "calls": 8,
+   "posts": 1
   }
  },
  "last_stats": "2027-01-01",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"3cf363ca92e20c570d22d2a39508e475\"",
-   "lm": "Fri, 01 Jan 2027 21:18:17 GMT"
+   "etag": "W/\"ccaf4f043b886fabb346bd636f82784e\"",
+   "lm": "Sat, 02 Jan 2027 02:14:50 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"e735adf90c6b761dc0fb034972f6378cfeb5236c6fae7ded27e821abbf9385bd\"",
-   "lm": "Fri, 01 Jan 2027 21:49:43 GMT"
+   "etag": "W/\"d46d986a2e0c1577c49c19b54b234fc2dcbed2b800368da94dc0a0a442b268f6\"",
+   "lm": "Fri, 01 Jan 2027 23:51:49 GMT"
   },
   "Gearnews": {
    "etag": "W/\"fd906944713b7b8c20270728435de772\"",
    "lm": "Fri, 01 Jan 2027 17:00:02 GMT"
   },
   "CDM": {
-   "etag": "\"411d6345e6dd52ded2a5f75d719b0081\"",
-   "lm": "Thu, 31 Dec 2026 03:29:54 GMT"
+   "etag": "\"b8818c4f0e72455a8a3c2ac0be55b611\"",
+   "lm": "Sat, 02 Jan 2027 00:08:27 GMT"
   },
   "MusicRadar": {
    "etag": "",
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798831998-0\"",
-   "lm": "Fri, 01 Jan 2027 19:33:18 GMT"
+   "etag": "\"1798853605-0\"",
+   "lm": "Sat, 02 Jan 2027 01:33:25 GMT"
   },
   "Production Expert": {
    "etag": "W/\"bd914de69cf2d2609e4f440597142742\"",
@@ -2967,11 +3095,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 19:28:02 GMT"
+   "lm": "Fri, 01 Jan 2027 23:49:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 19:28:02 GMT"
+   "lm": "Fri, 01 Jan 2027 23:49:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"239b7baea82e0e1a882331f487ee7ea2\"",
@@ -2982,8 +3110,8 @@
    "lm": "Fri, 01 Jan 2027 17:20:20 GMT"
   },
   "Synth Anatomy": {
-   "etag": "W/\"3df91a947b8350462ff8a38df0accce6\"",
-   "lm": "Fri, 01 Jan 2027 21:07:02 GMT"
+   "etag": "W/\"2ed7bae7986754a09187cba1ba4a178c\"",
+   "lm": "Sat, 02 Jan 2027 01:08:32 GMT"
   }
  },
  "soft_brands": {
