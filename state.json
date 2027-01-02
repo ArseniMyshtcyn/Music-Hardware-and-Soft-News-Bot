@@ -795,7 +795,11 @@
   "37b2deaf538b711f": 1798857762.0888615,
   "3d886c4923b382b3": 1798857762.0888615,
   "37dbf75a30ca758a": 1798857762.0888615,
-  "e7c8574f161c8d83": 1798857762.0888615
+  "e7c8574f161c8d83": 1798857762.0888615,
+  "de67c8a4eb561b7f": 1798874521.5916018,
+  "d9a8710f19a6cf61": 1798874521.5916018,
+  "545211ff8e71731a": 1798874521.5916018,
+  "c923f55281522d20": 1798874521.5916018
  },
  "recent": [
   {
@@ -1047,10 +1051,15 @@
    "key": "mysynthesizers minixpander",
    "title": "minixpander puts five classic synths in usb c stick",
    "ts": 1798857807.6088004
+  },
+  {
+   "key": "modor dr-2",
+   "title": "modor dr 2 os 16 justin maxwell firmware instrument voliakis",
+   "ts": 1798874548.3733234
   }
  ],
  "deals": [],
- "last_digest": "2027-01-01",
+ "last_digest": "2027-01-02",
  "sources": [
   "Bedroom Producers Blog",
   "CDM",
@@ -1073,39 +1082,6 @@
  "tg_offset": 929627172,
  "admin_chat": 344333742,
  "rejected": {
-  "282af3e81babf999": {
-   "id": "282af3e81babf999",
-   "title": "APU Software updates Loudness Series to v7.0.1",
-   "url": "https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v7-0-1-70901?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70901",
-   "source": "KVR Audio",
-   "summary": "APU Software has updated Loudness Sync , Loudness Leveler , TrueGain , Loudness Contour , Spectrum Analyzer , Loudness Meter , Loudness Compressor , Dynamics Optimizer , and Loudness Limiter to version 7.0.1. Changes in this update Fix Track processing being lost when a DAW saves ARA clips separately (leveler/optimizer). Remember the selected ARA level (Clip, Source or Track) when switching clips and reopening projects (leveler/optimizer). Disable the limiter by default in ARA versions and their factory presets, preserving existing project settings (leveler/optimizer). Redesigned user interfac",
-   "image": "https://static.kvraudio.com/i/b/demo-compressor-720p.1798122933.jpg",
-   "ts": 1798566036,
-   "reason": "софт, важность 3/5",
-   "a": {
-    "relevant": true,
-    "kind": "update",
-    "category": "software",
-    "product_key": "apu software loudness series",
-    "title": "APU Software Loudness Series 7.0.1: новый интерфейс и обновления ARA",
-    "summary": "APU Software выпустила версию 7.0.1 для набора Loudness Series, куда входят Loudness Leveler, Dynamics Optimizer, Loudness Meter, Loudness Limiter и другие плагины. Обновление добавляет переработанный интерфейс со светлой и темной темами, вкладки под дисплеем и более четкие гистограммы. В ARA-версиях исправлены ошибки обработки треков и сохранения проектов, а также добавлена поддержка Ableton Live 13 Beta. Пакетный экспорт теперь проверяет имена файлов и дубликаты и защищает исходные файлы от перезаписи.",
-    "price": "",
-    "importance": 3,
-    "hashtags": [
-     "мастеринг",
-     "громкость",
-     "vst",
-     "ara",
-     "плагин"
-    ],
-    "brand": "apu software",
-    "reason": "",
-    "title_check": "ok"
-   },
-   "reported": true,
-   "approved": false,
-   "at": 1798615348.2757676
-  },
   "7cb1094ed7dad3de": {
    "id": "7cb1094ed7dad3de",
    "title": "TCB Music Media releases TCB SL Guitar Amp and free TCB H3R-M35 Preamp Plug-ins",
@@ -3054,24 +3030,24 @@
    "posts": 6
   },
   "2027-01-02": {
-   "usd": 0.006494,
-   "calls": 8,
-   "posts": 1
+   "usd": 0.00954,
+   "calls": 12,
+   "posts": 2
   }
  },
- "last_stats": "2027-01-01",
+ "last_stats": "2027-01-02",
  "feed_cache": {
   "Synthtopia": {
-   "etag": "W/\"ccaf4f043b886fabb346bd636f82784e\"",
-   "lm": "Sat, 02 Jan 2027 02:14:50 GMT"
+   "etag": "W/\"165f52ce1bed6d76d2e700860c8c2be3\"",
+   "lm": "Sat, 02 Jan 2027 03:14:06 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"d46d986a2e0c1577c49c19b54b234fc2dcbed2b800368da94dc0a0a442b268f6\"",
-   "lm": "Fri, 01 Jan 2027 23:51:49 GMT"
+   "etag": "W/\"095bff7db34afddd2d1d6a64a39bce2f22afd1a0f9f25d127554e0faea5f3f58\"",
+   "lm": "Sat, 02 Jan 2027 07:11:16 GMT"
   },
   "Gearnews": {
-   "etag": "W/\"fd906944713b7b8c20270728435de772\"",
-   "lm": "Fri, 01 Jan 2027 17:00:02 GMT"
+   "etag": "W/\"97a9f2af15681c8c1ef54367e60ab4e8\"",
+   "lm": "Sat, 02 Jan 2027 07:00:03 GMT"
   },
   "CDM": {
    "etag": "\"b8818c4f0e72455a8a3c2ac0be55b611\"",
@@ -3082,8 +3058,8 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798853605-0\"",
-   "lm": "Sat, 02 Jan 2027 01:33:25 GMT"
+   "etag": "\"1798864408-0\"",
+   "lm": "Sat, 02 Jan 2027 04:33:28 GMT"
   },
   "Production Expert": {
    "etag": "W/\"bd914de69cf2d2609e4f440597142742\"",
