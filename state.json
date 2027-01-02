@@ -799,14 +799,13 @@
   "de67c8a4eb561b7f": 1798874521.5916018,
   "d9a8710f19a6cf61": 1798874521.5916018,
   "545211ff8e71731a": 1798874521.5916018,
-  "c923f55281522d20": 1798874521.5916018
+  "c923f55281522d20": 1798874521.5916018,
+  "55bafdde52d6cbc3": 1798885318.3617694,
+  "946b6268cf48e746": 1798885318.3617694,
+  "96941c6fee52e79d": 1798885318.3617694,
+  "d808d7d07a5cae9f": 1798885318.3617694
  },
  "recent": [
-  {
-   "key": "behringer mutator",
-   "title": "behringer mutator dual analog filter to preorder",
-   "ts": 1798279063.112441
-  },
   {
    "key": "grosserd steckfeld",
    "title": "steckfeld modular synth you patch cables on handheld trimui brick rg40xx h",
@@ -1056,6 +1055,11 @@
    "key": "modor dr-2",
    "title": "modor dr 2 os 16 justin maxwell firmware instrument voliakis",
    "ts": 1798874548.3733234
+  },
+  {
+   "key": "vsl vienna lyrics choir tenors",
+   "title": "vsl release vienna lyrics choir tenors",
+   "ts": 1798885338.3266644
   }
  ],
  "deals": [],
@@ -1076,7 +1080,7 @@
   "Synthtopia"
  ],
  "soft_day": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "count": 1
  },
  "tg_offset": 929627172,
@@ -2991,6 +2995,38 @@
    "reported": true,
    "approved": false,
    "at": 1798857807.1044323
+  },
+  "96941c6fee52e79d": {
+   "id": "96941c6fee52e79d",
+   "title": "Dystopian Waves releases Ledger MIDI",
+   "url": "https://www.kvraudio.com/news/dystopian-waves-releases-ledger-midi-70952?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70952",
+   "source": "KVR Audio",
+   "summary": "Dystopian Waves has released Ledger MIDI , a MIDI library browser, harmonic analyzer and real-time audition plug-in designed to help music producers browse, organize, analyze and preview large MIDI collections. Ledger MIDI automatically scans watched folders and indexes MIDI files without requiring manual tagging. It detects musical categories, keys, scales, tempo, time signatures, bar lengths, chord progressions and Roman numerals, making even large MIDI libraries easy to search and explore. Key features Automatic MIDI Indexing : Recursively scans MIDI folders and automatically analyzes and c",
+   "image": "https://static.kvraudio.com/i/b/ledger-midi-full-2.png",
+   "ts": 1798847234,
+   "reason": "утилита для MIDI-библиотек, не инструмент и не эффект",
+   "a": {
+    "relevant": false,
+    "kind": "release",
+    "category": "software",
+    "product_key": "dystopian waves ledger midi",
+    "title": "Ledger MIDI — браузер и анализатор MIDI-библиотек от Dystopian Waves",
+    "summary": "Dystopian Waves выпустила Ledger MIDI, плагин для просмотра, организации и анализа больших MIDI-коллекций. Он автоматически индексирует файлы из отслеживаемых папок, определяет тональность, лад, темп, размер, аккорды и римские цифры, а также позволяет предпрослушивать MIDI встроенным движком с семью мелодическими пресетами и барабанным синтезатором. Доступен в форматах VST3, AU и standalone для Windows 10/11 и macOS 10.13 и новее.",
+    "price": "$24.99, вступительная цена $9.99 (скидка 60%) до 1 февраля 2027 года",
+    "importance": 2,
+    "brand": "dystopian waves",
+    "reason": "утилита для MIDI-библиотек, не инструмент и не эффект",
+    "hashtags": [
+     "vst",
+     "midi",
+     "плагин",
+     "библиотека",
+     "секвенирование"
+    ]
+   },
+   "reported": true,
+   "approved": false,
+   "at": 1798885331.6895308
   }
  },
  "stats": {
@@ -3030,9 +3066,9 @@
    "posts": 6
   },
   "2027-01-02": {
-   "usd": 0.00954,
-   "calls": 12,
-   "posts": 2
+   "usd": 0.011355,
+   "calls": 14,
+   "posts": 3
   }
  },
  "last_stats": "2027-01-02",
@@ -3042,8 +3078,8 @@
    "lm": "Sat, 02 Jan 2027 03:14:06 GMT"
   },
   "MATRIXSYNTH": {
-   "etag": "W/\"095bff7db34afddd2d1d6a64a39bce2f22afd1a0f9f25d127554e0faea5f3f58\"",
-   "lm": "Sat, 02 Jan 2027 07:11:16 GMT"
+   "etag": "W/\"52e06ca416eed3d2debf9f8cd9630c9dcbcf5a0efdd5499472648d5936256416\"",
+   "lm": "Sat, 02 Jan 2027 07:53:22 GMT"
   },
   "Gearnews": {
    "etag": "W/\"97a9f2af15681c8c1ef54367e60ab4e8\"",
@@ -3058,11 +3094,11 @@
    "lm": ""
   },
   "Sound On Sound": {
-   "etag": "\"1798864408-0\"",
-   "lm": "Sat, 02 Jan 2027 04:33:28 GMT"
+   "etag": "\"1798875212-0\"",
+   "lm": "Sat, 02 Jan 2027 07:33:32 GMT"
   },
   "Production Expert": {
-   "etag": "W/\"bd914de69cf2d2609e4f440597142742\"",
+   "etag": "W/\"07b702825fa0a40dc0d8223ad966b1d0\"",
    "lm": ""
   },
   "Mix": {
@@ -3071,11 +3107,11 @@
   },
   "KVR Audio": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 23:49:02 GMT"
+   "lm": "Sat, 02 Jan 2027 08:28:02 GMT"
   },
   "KVR Audio (free)": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 23:49:02 GMT"
+   "lm": "Sat, 02 Jan 2027 08:28:02 GMT"
   },
   "Rekkerd": {
    "etag": "\"239b7baea82e0e1a882331f487ee7ea2\"",
@@ -3096,6 +3132,7 @@
   "melatonin": "2026-12-30",
   "arturia": "2026-12-30",
   "dubspot": "2026-12-31",
-  "discodsp": "2027-01-01"
+  "discodsp": "2027-01-01",
+  "vsl": "2027-01-02"
  }
 }
